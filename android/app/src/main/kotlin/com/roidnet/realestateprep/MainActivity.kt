@@ -1,4 +1,4 @@
-package com.roidnet.hesia2prep
+package com.roidnet.realestateprep
 
 import io.flutter.embedding.android.FlutterActivity
 
