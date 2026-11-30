@@ -1,0 +1,173 @@
+{
+  "category": "ownership",
+  "questions": [
+    {
+      "id": "ow-001",
+      "category": "ownership",
+      "q": "The most complete form of real property ownership, with unconditional power to sell or leave it to heirs, is called:",
+      "choices": [
+        "An easement",
+        "A fee simple estate",
+        "A life estate",
+        "A long-term leasehold estate"
+      ],
+      "answer": 1,
+      "explanation": "A fee simple estate is the highest and most complete form of ownership: the owner holds the entire property with unconditional power of disposition during life, and it passes to heirs at death.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fee-simple' — thelawdictionary.org/fee-simple/"
+    },
+    {
+      "id": "ow-002",
+      "category": "ownership",
+      "q": "A life estate ends automatically when:",
+      "choices": [
+        "The mortgage is paid off",
+        "The taxes are paid",
+        "The measuring life ends",
+        "The property is sold"
+      ],
+      "answer": 2,
+      "explanation": "A life estate lasts only while the beneficiary (or other measuring life) lives. It terminates at that person's death, so the holder cannot sell the property outright or pass it to heirs.",
+      "source": "thelawdictionary.org, 'Life Estate' (Bouvier's, public domain) — thelawdictionary.org/life-estate/"
+    },
+    {
+      "id": "ow-003",
+      "category": "ownership",
+      "q": "In a lease, the 'lessor' is the party who:",
+      "choices": [
+        "Conveys the property for a term in exchange for rent",
+        "Receives the right to occupy the property",
+        "Insures the property",
+        "Appraises the property and sets its official market value"
+      ],
+      "answer": 0,
+      "explanation": "The lessor conveys land for life, years, or at will in exchange for rent; the lessee receives it. A lease always conveys less than the lessor's whole interest, otherwise it is an assignment.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
+    },
+    {
+      "id": "ow-004",
+      "category": "ownership",
+      "q": "An easement is best described as:",
+      "choices": [
+        "A type of building permit",
+        "Full ownership of a portion of a neighbor's land",
+        "A right to use another's land for a specific purpose",
+        "A debt that is formally secured by the property itself"
+      ],
+      "answer": 2,
+      "explanation": "An easement is a right held by the owner of one parcel to use another's land for a special purpose, such as a driveway or a water line, without owning that land.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
+    },
+    {
+      "id": "ow-005",
+      "category": "ownership",
+      "q": "In an easement, the parcel that BENEFITS from the right is called the:",
+      "choices": [
+        "Dominant tenement",
+        "Remainder",
+        "Servient tenement",
+        "Fee simple"
+      ],
+      "answer": 0,
+      "explanation": "The land burdened by the easement is the servient tenement; the land it serves is the dominant tenement. The dominant owner's right runs with the benefited land.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
+    },
+    {
+      "id": "ow-006",
+      "category": "ownership",
+      "q": "A deed, in its ordinary modern meaning, is:",
+      "choices": [
+        "A government tax record",
+        "A type of mortgage",
+        "A written instrument by which one person conveys land to another",
+        "A verbal promise between the parties to sell the land someday"
+      ],
+      "answer": 2,
+      "explanation": "A deed is a written agreement, signed and delivered, by which one person conveys land to another. It is the document that actually transfers ownership.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Deed' — thelawdictionary.org/deed/"
+    },
+    {
+      "id": "ow-007",
+      "category": "ownership",
+      "q": "A quitclaim deed transfers:",
+      "choices": [
+        "A full and complete ownership interest transferred in every case",
+        "A fully guaranteed clear and marketable title",
+        "Whatever interest the grantor may have, with no promise it is valid",
+        "Only mineral rights"
+      ],
+      "answer": 2,
+      "explanation": "A quitclaim passes whatever claim, right, or title the maker may have in the property. The grantor may not actually hold absolute title, and the deed promises nothing about it.",
+      "source": "thelawdictionary.org, 'Quitclaim Deed' (Bouvier's, public domain) — thelawdictionary.org/quitclaim-deed/"
+    },
+    {
+      "id": "ow-008",
+      "category": "ownership",
+      "q": "A tenant who leases an apartment holds which kind of estate?",
+      "choices": [
+        "A leasehold estate",
+        "A remainder estate",
+        "A freehold estate",
+        "Fee simple"
+      ],
+      "answer": 0,
+      "explanation": "A lease creates a leasehold: the right to occupy for a defined term in exchange for rent. The tenant holds no ownership, only the right of use for the lease period.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
+    },
+    {
+      "id": "ow-009",
+      "category": "ownership",
+      "q": "Two people own a home as joint tenants. When one dies, that owner's share passes:",
+      "choices": [
+        "Into probate for division",
+        "To the state",
+        "To the deceased owner's heirs through the will",
+        "To the surviving joint tenant automatically"
+      ],
+      "answer": 3,
+      "explanation": "Joint tenancy carries the right of survivorship: the last surviving joint tenant retains absolute ownership. The share does not pass through the deceased owner's will.",
+      "source": "thelawdictionary.org, 'Right of Survivorship' — thelawdictionary.org/right-of-survivorship/"
+    },
+    {
+      "id": "ow-010",
+      "category": "ownership",
+      "q": "Tenancy in common differs from joint tenancy mainly because a tenant in common:",
+      "choices": [
+        "Cannot ever sell or transfer their share to anyone else",
+        "Must always own an exactly equal share",
+        "Holds a share that can pass to their own heirs",
+        "Pays no property tax"
+      ],
+      "answer": 2,
+      "explanation": "Tenancy in common is joint ownership in equal or unequal shares, without survivorship: each owner's share belongs to their estate and can pass to their heirs.",
+      "source": "thelawdictionary.org, 'Tenancy in Common' — thelawdictionary.org/tenancy-in-common/"
+    },
+    {
+      "id": "ow-011",
+      "category": "ownership",
+      "q": "A chandelier bolted to the ceiling and sold with the house is an example of a:",
+      "choices": [
+        "Fixture",
+        "Easement",
+        "Chattel",
+        "Emblement"
+      ],
+      "answer": 0,
+      "explanation": "A fixture is personal property (a chattel) that has been physically attached to the real estate so that it becomes part of it, like built-in cabinets or a bolted chandelier, and transfers with the land.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fixture' — thelawdictionary.org/fixture/"
+    },
+    {
+      "id": "ow-012",
+      "category": "ownership",
+      "q": "An encumbrance on real estate is:",
+      "choices": [
+        "A type of ownership deed",
+        "A third party's right or interest in the land that reduces the owner's value",
+        "A government survey map describing the parcel lines",
+        "An official increase in the property's assessed tax value over time"
+      ],
+      "answer": 1,
+      "explanation": "An encumbrance (incumbrance) is a right or interest in the land held by a third party, such as a lien or easement, that diminishes the owner's estate while ownership still passes.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Incumbrance' — thelawdictionary.org/incumbrance/"
+    }
+  ]
+}

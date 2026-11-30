@@ -1,0 +1,173 @@
+{
+  "category": "valuation",
+  "questions": [
+    {
+      "id": "vf-001",
+      "category": "valuation",
+      "q": "The loan-to-value ratio (LTV) compares:",
+      "choices": [
+        "The purchase price to the annual property tax",
+        "The tenant's monthly rent payment to their monthly gross income",
+        "The amount financed to the appraised value of the property",
+        "Two interest rates"
+      ],
+      "answer": 2,
+      "explanation": "LTV compares the amount you are financing with the appraised value of the property. A larger down payment means a lower LTV, which usually gets better loan terms.",
+      "source": "CFPB: What is a loan-to-value ratio? — consumerfinance.gov/ask-cfpb/what-is-a-loan-to-value-ratio-and-how-does-it-relate-to-my-costs-en-121/"
+    },
+    {
+      "id": "vf-002",
+      "category": "valuation",
+      "q": "Home equity equals:",
+      "choices": [
+        "Current property value minus the remaining mortgage",
+        "The original down payment made at the time of purchase",
+        "The original purchase price of the property",
+        "The annual tax bill"
+      ],
+      "answer": 0,
+      "explanation": "Equity is what your property is currently worth minus the amount of any existing mortgage on it. It grows as you pay down the loan and as the value rises.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-003",
+      "category": "valuation",
+      "q": "A mortgage escrow account is used to:",
+      "choices": [
+        "Store the deed",
+        "Invest the borrower's spare funds in stocks and bonds for growth",
+        "Pay the buyer's agent commission at the closing table",
+        "Pay property taxes and homeowner's insurance from your monthly payment"
+      ],
+      "answer": 3,
+      "explanation": "The lender sets up an escrow account and a portion of each monthly payment goes into it to pay property-related expenses like property taxes and homeowner's insurance.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-004",
+      "category": "valuation",
+      "q": "With a fixed-rate mortgage, the interest rate:",
+      "choices": [
+        "Adjusts every year following the stock market index",
+        "Is set at loan origination and does not change during the term",
+        "Is set by the seller",
+        "Adjusts upward or downward once every calendar year of the term"
+      ],
+      "answer": 1,
+      "explanation": "A fixed-rate mortgage's interest rate is set when you take out the loan and stays the same for the whole term, so the principal and interest payment is predictable.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-005",
+      "category": "valuation",
+      "q": "With an adjustable-rate mortgage (ARM), the interest rate:",
+      "choices": [
+        "Can change over time in relation to an index interest rate",
+        "Is set by the buyer",
+        "Is locked in forever and can never rise above its starting level",
+        "Is always lower than fixed rates"
+      ],
+      "answer": 0,
+      "explanation": "An ARM's rate can change, usually tied to an index rate. Payments may start lower than a fixed-rate loan but both the rate and the monthly payment can increase substantially.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-006",
+      "category": "valuation",
+      "q": "In a 5/1 ARM, the '5' and the '1' mean:",
+      "choices": [
+        "5 years with the initial fixed rate, then adjustments every 1 year",
+        "5 payments due each calendar year on a single shared loan",
+        "5 percent down payment with 1 percent lender fees",
+        "5 lenders, 1 borrower"
+      ],
+      "answer": 0,
+      "explanation": "In a 5/1 ARM the initial rate stays fixed for five years, and the '1' is how often the rate adjusts after that: once per year. Common fixed periods are 3, 5, 7 and 10 years.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-007",
+      "category": "valuation",
+      "q": "Why is a loan's APR usually higher than its interest rate?",
+      "choices": [
+        "APR is simply another name for the note's base interest rate",
+        "APR also includes the annual property taxes paid",
+        "APR is set by the seller",
+        "APR also reflects points, broker fees, and other loan charges"
+      ],
+      "answer": 3,
+      "explanation": "APR is a broader measure of borrowing cost: it reflects the interest rate plus points, mortgage broker fees, and other charges you pay to get the loan.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-008",
+      "category": "valuation",
+      "q": "Amortization means:",
+      "choices": [
+        "Refinancing the loan with a brand new lender every single year",
+        "Renting instead of buying",
+        "Paying off a loan with regular payments so the balance decreases",
+        "Making interest-only payments for the entire term"
+      ],
+      "answer": 2,
+      "explanation": "Amortizing loans are paid off with regular payments over time so the amount owed decreases with each payment. Loans that do not fully amortize leave a balance due at the end.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-009",
+      "category": "valuation",
+      "q": "Negative amortization happens when:",
+      "choices": [
+        "Taxes go unpaid",
+        "The rate is fixed",
+        "Payments are less than the interest due, so the balance grows",
+        "The home itself steadily loses its market value over a long time"
+      ],
+      "answer": 2,
+      "explanation": "If a payment is smaller than the interest due that month, the unpaid interest is added to the loan, so the mortgage balance grows instead of shrinking.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-010",
+      "category": "valuation",
+      "q": "A home appraisal provides:",
+      "choices": [
+        "An independent written opinion of the property's value",
+        "A zoning variance approved by the local planning department board",
+        "A legally binding guarantee of the final sale price",
+        "A home warranty"
+      ],
+      "answer": 0,
+      "explanation": "An appraisal is a written document giving an independent assessment of what a property is worth, describing what makes it valuable and often comparing it with nearby properties.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-011",
+      "category": "valuation",
+      "q": "The Closing Disclosure is:",
+      "choices": [
+        "The recorded deed that transfers the property title",
+        "The agent's marketing flyer",
+        "An optional one-page summary the lender may skip entirely if busy",
+        "A required five-page form with final loan terms, payments, and costs"
+      ],
+      "answer": 3,
+      "explanation": "The Closing Disclosure is a required five-page form giving the final details of the selected mortgage: loan terms, projected monthly payments, and all fees and costs.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "vf-012",
+      "category": "valuation",
+      "q": "One discount point on a mortgage equals:",
+      "choices": [
+        "One percent of the home's agreed purchase price",
+        "One dollar",
+        "One month of interest",
+        "One percent of the loan amount"
+      ],
+      "answer": 3,
+      "explanation": "One point equals one percent of the loan amount, paid at closing. On a $100,000 loan, one point is $1,000.",
+      "source": "CFPB: Lender credits and points — consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/"
+    }
+  ]
+}

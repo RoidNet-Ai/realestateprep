@@ -1,0 +1,9 @@
+{
+  "categories": [
+    {"id": "ownership", "title": "Ownership & Rights", "subtitle": "Estates, deeds, title, encumbrances", "icon": "home", "endorsement": false},
+    {"id": "contracts", "title": "Contracts & Agency", "subtitle": "Contract essentials, listings, fiduciary duties", "icon": "handshake", "endorsement": false},
+    {"id": "law", "title": "Fair Housing & Law", "subtitle": "Federal fair housing, disclosure, land use", "icon": "gavel", "endorsement": false},
+    {"id": "valuation", "title": "Valuation & Finance", "subtitle": "Appraisal approaches, mortgages, lending terms", "icon": "paid", "endorsement": false},
+    {"id": "math", "title": "Real Estate Math", "subtitle": "Area, commission, proration, loan ratios", "icon": "calculate", "endorsement": false}
+  ]
+}

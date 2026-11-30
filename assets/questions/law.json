@@ -1,0 +1,173 @@
+{
+  "category": "law",
+  "questions": [
+    {
+      "id": "lw-001",
+      "category": "law",
+      "q": "How many protected classes does the federal Fair Housing Act list?",
+      "choices": [
+        "Five",
+        "Seven",
+        "Ten",
+        "Three"
+      ],
+      "answer": 1,
+      "explanation": "Seven: race, color, national origin, religion, sex, familial status, and disability. State and local laws may add more, but seven is the federal floor.",
+      "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
+    },
+    {
+      "id": "lw-002",
+      "category": "law",
+      "q": "The Fair Housing Act applies to which activities?",
+      "choices": [
+        "Renting, buying, getting a mortgage, and other housing-related activities",
+        "Only the renting of apartments in large city buildings and nothing else",
+        "Only newly built construction housing units",
+        "Only public housing"
+      ],
+      "answer": 0,
+      "explanation": "The Act covers discrimination when renting or buying a home, getting a mortgage, seeking housing assistance, or other housing-related activities, not just apartment rentals.",
+      "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
+    },
+    {
+      "id": "lw-003",
+      "category": "law",
+      "q": "Guiding home seekers toward or away from certain neighborhoods because of their race is called:",
+      "choices": [
+        "Steering",
+        "Proration",
+        "Escrow",
+        "Appraising"
+      ],
+      "answer": 0,
+      "explanation": "Steering is channeling homeseekers to or from certain areas based on race or another protected class. The Justice Department has brought many cases against it, and it violates the Fair Housing Act even when the buyer never realizes it happened.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-004",
+      "category": "law",
+      "q": "Under 'familial status', the Fair Housing Act protects:",
+      "choices": [
+        "Only single parents",
+        "Households with three or more people",
+        "Only married couples",
+        "Families with children under 18"
+      ],
+      "answer": 3,
+      "explanation": "Familial status protects families with children under 18. With narrow exceptions, a housing provider may not refuse to rent or sell to them.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-005",
+      "category": "law",
+      "q": "Which of these would VIOLATE the Fair Housing Act's familial status protections?",
+      "choices": [
+        "Locating all families with children in one portion of a complex",
+        "Selling a home to a parent with two children",
+        "Charging standard rent to a family",
+        "Offering a family a lease"
+      ],
+      "answer": 0,
+      "explanation": "The Act prevents special requirements or conditions on tenants with children, such as confining them to one section of a complex, unreasonable occupancy limits, or denying them amenities other tenants get.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-006",
+      "category": "law",
+      "q": "A 'reasonable accommodation' for a person with a disability means:",
+      "choices": [
+        "Completely waiving all rent payments for every tenant in the building",
+        "Adjusting a rule or policy when needed for equal housing opportunity",
+        "Guaranteeing ground-floor units to everyone",
+        "Charging a higher deposit for service animals"
+      ],
+      "answer": 1,
+      "explanation": "Housing providers must make reasonable accommodations in rules, policies, and practices when needed to give a person with a disability equal opportunity to use and enjoy housing. What is reasonable is decided case by case.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-007",
+      "category": "law",
+      "q": "Housing that legally may refuse families with children is:",
+      "choices": [
+        "Qualified housing for older persons, such as 55+ communities",
+        "Any luxury building that simply prefers adult residents in its ads",
+        "Any older building that has no elevator at all",
+        "Converted lofts"
+      ],
+      "answer": 0,
+      "explanation": "Facilities designated as Housing for Older Persons (for example 55+) that meet the Housing for Older Persons Act standards may operate as senior housing. Nearly all other housing must accept families with children.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-008",
+      "category": "law",
+      "q": "The federal Lead-Based Paint Disclosure Rule applies to most housing built:",
+      "choices": [
+        "Before 1978",
+        "Only in cities",
+        "Before 1990",
+        "After 2000"
+      ],
+      "answer": 0,
+      "explanation": "Lead-based paint for homes was banned in the US in 1978, so the disclosure rule covers most pre-1978 private, public, and federally assisted housing.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+    },
+    {
+      "id": "lw-009",
+      "category": "law",
+      "q": "Under the Lead-Based Paint Disclosure Rule, known lead paint information must be given:",
+      "choices": [
+        "Before the buyer or renter signs the contract or lease",
+        "Only when the buyer or renter specifically asks for it in writing",
+        "Only for cash sales",
+        "Within thirty days after the lease has been signed"
+      ],
+      "answer": 0,
+      "explanation": "Sellers, landlords, agents, and property managers must provide known lead-based paint and hazard information before a prospective buyer or renter signs the contract or lease.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+    },
+    {
+      "id": "lw-010",
+      "category": "law",
+      "q": "Eminent domain is the power of:",
+      "choices": [
+        "Tenants to withhold their rent until repairs are made",
+        "Lenders to foreclose",
+        "Private HOAs to fine property owners",
+        "Government to take private property for public use"
+      ],
+      "answer": 3,
+      "explanation": "Eminent domain is the right of the government to take private property for public use, such as roads or schools, with compensation to the owner.",
+      "source": "thelawdictionary.org, 'Eminent Domain' (Bouvier's, public domain) — thelawdictionary.org/eminent-domain/"
+    },
+    {
+      "id": "lw-011",
+      "category": "law",
+      "q": "Zoning is best described as:",
+      "choices": [
+        "A federal tax on land",
+        "A private contract between neighbors",
+        "A legislative process dividing land into zones for different uses",
+        "A special type of home insurance policy required by the state"
+      ],
+      "answer": 2,
+      "explanation": "Zoning divides land into zones designated for different uses, such as residential, industrial, or open space, controlling what may be built where.",
+      "source": "thelawdictionary.org, 'Zoning' — thelawdictionary.org/zoning/"
+    },
+    {
+      "id": "lw-012",
+      "category": "law",
+      "q": "Telling a buyer a home is unavailable when it actually is, because of the buyer's protected class, is:",
+      "choices": [
+        "A routine local zoning matter handled by the city council",
+        "A legal sales tactic",
+        "Allowed whenever the seller privately agrees to it",
+        "Prohibited discrimination under the Fair Housing Act"
+      ],
+      "answer": 3,
+      "explanation": "Giving false information about availability is a disguised form of discrimination the Justice Department prosecutes. The victim may never know the home was actually available.",
+      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    }
+  ]
+}

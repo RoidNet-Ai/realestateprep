@@ -1,0 +1,173 @@
+{
+  "category": "math",
+  "questions": [
+    {
+      "id": "ma-001",
+      "category": "math",
+      "q": "A home sells for $250,000 and the total commission is 6%. The commission amount is:",
+      "choices": [
+        "$15,000",
+        "$25,000",
+        "$1,500",
+        "$6,000"
+      ],
+      "answer": 0,
+      "explanation": "Commission = price x rate: $250,000 x 0.06 = $15,000. Move the percent's decimal two places left (6% = 0.06) and multiply.",
+      "source": "Worked example; commission = sale price x commission rate"
+    },
+    {
+      "id": "ma-002",
+      "category": "math",
+      "q": "A seller nets the sale price minus a 5% commission on a $300,000 sale. The seller's net before other costs is:",
+      "choices": [
+        "$315,000",
+        "$295,000",
+        "$250,000",
+        "$285,000"
+      ],
+      "answer": 3,
+      "explanation": "Commission: $300,000 x 0.05 = $15,000. Seller net: $300,000 - $15,000 = $285,000. Or directly: keep 95% of the price, $300,000 x 0.95.",
+      "source": "Worked example; seller net = price x (1 - commission rate)"
+    },
+    {
+      "id": "ma-003",
+      "category": "math",
+      "q": "A rectangular lot measures 60 feet by 90 feet. Its area is:",
+      "choices": [
+        "5,400 sq ft",
+        "1,500 sq ft",
+        "10,800 sq ft",
+        "300 sq ft"
+      ],
+      "answer": 0,
+      "explanation": "Area = length x width: 60 x 90 = 5,400 square feet. Break it up if it helps: 6 x 9 = 54, then add the two zeros.",
+      "source": "Worked example; rectangle area = length x width"
+    },
+    {
+      "id": "ma-004",
+      "category": "math",
+      "q": "One acre equals 43,560 square feet. A 130,680 sq ft parcel is:",
+      "choices": [
+        "2 acres",
+        "1.5 acres",
+        "3 acres",
+        "4 acres"
+      ],
+      "answer": 2,
+      "explanation": "130,680 / 43,560 = 3 acres. Estimate first: 43,560 is about 43.5 thousand, and 130.68 / 43.5 is about 3.",
+      "source": "Acre = 43,560 sq ft (Bouvier's, public domain, thelawdictionary.org/acre/); worked example"
+    },
+    {
+      "id": "ma-005",
+      "category": "math",
+      "q": "A buyer borrows $280,000 on a home appraised at $350,000. The LTV ratio is:",
+      "choices": [
+        "80%",
+        "70%",
+        "125%",
+        "85%"
+      ],
+      "answer": 0,
+      "explanation": "LTV = amount financed / appraised value: $280,000 / $350,000 = 0.8 = 80%. Divide first, then convert the decimal to a percent.",
+      "source": "CFPB LTV definition — consumerfinance.gov/ask-cfpb/what-is-a-loan-to-value-ratio-and-how-does-it-relate-to-my-costs-en-121/; worked example"
+    },
+    {
+      "id": "ma-006",
+      "category": "math",
+      "q": "A home is worth $400,000 and the mortgage balance is $250,000. The owner's equity is:",
+      "choices": [
+        "$250,000",
+        "$150,000",
+        "$100,000",
+        "$650,000"
+      ],
+      "answer": 1,
+      "explanation": "Equity = current value - mortgage balance: $400,000 - $250,000 = $150,000.",
+      "source": "CFPB equity definition — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/; worked example"
+    },
+    {
+      "id": "ma-007",
+      "category": "math",
+      "q": "A borrower pays $1,800 in monthly debts and earns $6,000 gross per month. The DTI ratio is:",
+      "choices": [
+        "33.3%",
+        "30%",
+        "18%",
+        "60%"
+      ],
+      "answer": 1,
+      "explanation": "DTI = monthly debt payments / gross monthly income: $1,800 / $6,000 = 0.3 = 30%.",
+      "source": "CFPB DTI definition — consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/; worked example"
+    },
+    {
+      "id": "ma-008",
+      "category": "math",
+      "q": "A lender charges 2 discount points on a $200,000 loan. The points cost at closing is:",
+      "choices": [
+        "$4,000",
+        "$400",
+        "$2,000",
+        "$20,000"
+      ],
+      "answer": 0,
+      "explanation": "One point is 1% of the loan amount, so 2 points = 2% x $200,000 = $4,000.",
+      "source": "CFPB: one point = 1% of loan amount — consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/; worked example"
+    },
+    {
+      "id": "ma-009",
+      "category": "math",
+      "q": "A buyer puts 20% down on a $450,000 home. The down payment is:",
+      "choices": [
+        "$22,500",
+        "$90,000",
+        "$120,000",
+        "$45,000"
+      ],
+      "answer": 1,
+      "explanation": "Down payment = price x percent: $450,000 x 0.20 = $90,000. The remaining $360,000 is the loan.",
+      "source": "CFPB down payment definition — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/; worked example"
+    },
+    {
+      "id": "ma-010",
+      "category": "math",
+      "q": "Annual property tax is $3,650. Using a 365-day year, the tax for exactly 100 days is:",
+      "choices": [
+        "$730",
+        "$365",
+        "$1,000",
+        "$3,650"
+      ],
+      "answer": 2,
+      "explanation": "Daily rate: $3,650 / 365 = $10 per day. For 100 days: $10 x 100 = $1,000.",
+      "source": "Worked example; proration = annual amount / 365 x days"
+    },
+    {
+      "id": "ma-011",
+      "category": "math",
+      "q": "The loan balance is $240,000 at 6% annual interest. The first month's interest portion is:",
+      "choices": [
+        "$14,400",
+        "$600",
+        "$2,400",
+        "$1,200"
+      ],
+      "answer": 3,
+      "explanation": "Annual interest: $240,000 x 0.06 = $14,400. One month: $14,400 / 12 = $1,200.",
+      "source": "Worked example; monthly interest = balance x annual rate / 12"
+    },
+    {
+      "id": "ma-012",
+      "category": "math",
+      "q": "A home bought for $200,000 is now worth $230,000. The appreciation is:",
+      "choices": [
+        "10%",
+        "13%",
+        "15%",
+        "30%"
+      ],
+      "answer": 2,
+      "explanation": "Gain: $230,000 - $200,000 = $30,000. Appreciation rate: $30,000 / $200,000 = 0.15 = 15%. Always divide the gain by the ORIGINAL value.",
+      "source": "Worked example; appreciation % = gain / original value"
+    }
+  ]
+}

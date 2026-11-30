@@ -1,0 +1,173 @@
+{
+  "category": "contracts",
+  "questions": [
+    {
+      "id": "ca-001",
+      "category": "contracts",
+      "q": "At its core, a legally binding contract is:",
+      "choices": [
+        "A spoken handshake agreement between two longtime friends",
+        "Any written document signed by both sides",
+        "An agreement, upon sufficient consideration, to do or not do something",
+        "A notarized letter"
+      ],
+      "answer": 2,
+      "explanation": "The classic definition: an agreement, upon sufficient consideration, to do or not to do a particular thing. Consideration and agreement are the heart of every enforceable contract.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Contract' — thelawdictionary.org/contract/"
+    },
+    {
+      "id": "ca-002",
+      "category": "contracts",
+      "q": "In contract law, 'consideration' means:",
+      "choices": [
+        "Polite and respectful behavior between the two parties",
+        "The length of the contract",
+        "Something of value given as the inducement for a promise",
+        "A routine court filing fee paid later"
+      ],
+      "answer": 2,
+      "explanation": "Consideration is a benefit conferred or a burden suffered as the inducement for a promise: money, property, a service, or a promise. Without it, a bare promise is usually unenforceable.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Consideration' — thelawdictionary.org/consideration/"
+    },
+    {
+      "id": "ca-003",
+      "category": "contracts",
+      "q": "The statute of frauds affects real estate contracts by requiring them to be:",
+      "choices": [
+        "Recorded on video with two adult witnesses",
+        "Approved by a court first",
+        "Signed in blood",
+        "In writing and properly executed"
+      ],
+      "answer": 3,
+      "explanation": "The statute of frauds requires certain contracts, including real estate agreements, to be in writing and properly executed to prevent perjury and fraud. Oral land deals generally cannot be enforced.",
+      "source": "thelawdictionary.org, 'Statute of Frauds' (Bouvier's, public domain) — thelawdictionary.org/statute-of-frauds/"
+    },
+    {
+      "id": "ca-004",
+      "category": "contracts",
+      "q": "Earnest money in a home purchase is:",
+      "choices": [
+        "The down payment itself",
+        "The agent's full commission paid up front",
+        "A mandatory government transfer tax on the sale",
+        "A good-faith deposit by the buyer on a signed contract"
+      ],
+      "answer": 3,
+      "explanation": "Earnest money is a deposit the buyer pays to show good faith on a signed purchase contract. It is held by the seller or a third party, may be applied to closing costs or the down payment, and can be forfeited if the buyer does not perform in good faith.",
+      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    },
+    {
+      "id": "ca-005",
+      "category": "contracts",
+      "q": "When a court orders a breaching party to carry out the contract's exact terms, that remedy is called:",
+      "choices": [
+        "Arbitration",
+        "Specific performance",
+        "Liquidated money damages awarded",
+        "Rescission"
+      ],
+      "answer": 1,
+      "explanation": "Specific performance is a mandatory court order requiring a party to fulfill its contractual obligations according to the exact terms of the contract, common in real estate because every parcel is unique.",
+      "source": "thelawdictionary.org, 'Specific Performance' — thelawdictionary.org/specific-performance/"
+    },
+    {
+      "id": "ca-006",
+      "category": "contracts",
+      "q": "In a real estate brokerage relationship, the 'agent' is the person who:",
+      "choices": [
+        "Lends the purchase money for the transaction",
+        "Represents and acts for another under the agency agreement",
+        "The person who sets the loan's interest rate for the buyer",
+        "Inspects the title"
+      ],
+      "answer": 1,
+      "explanation": "An agent is one who represents and acts for another (the principal) under the contract of agency. A real estate agent acts for the buyer or seller who engaged them.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Agent' — thelawdictionary.org/agent/"
+    },
+    {
+      "id": "ca-007",
+      "category": "contracts",
+      "q": "The difference between a void and a voidable contract is that a voidable contract:",
+      "choices": [
+        "Can never be enforced by anyone at all, ever",
+        "Is automatically invalid because it has no consideration at all",
+        "Must be in writing",
+        "Is binding unless the party with the defect chooses to void it"
+      ],
+      "answer": 3,
+      "explanation": "A void contract is so defective nothing can cure it. A voidable one has a defect that can be cured by the act or confirmation of the party who could take advantage of it, so it stands until that party rejects it.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Voidable' — thelawdictionary.org/voidable/"
+    },
+    {
+      "id": "ca-008",
+      "category": "contracts",
+      "q": "A real estate option gives the buyer:",
+      "choices": [
+        "Free and unlimited use of the property for as long as desired",
+        "An obligation to buy at any price",
+        "A guaranteed loan",
+        "A paid-for right to buy within an agreed period at a fixed price"
+      ],
+      "answer": 3,
+      "explanation": "An option is a privilege the holder paid for: the right, but not the obligation, to buy a specified property within an agreed period at a fixed price. The owner must sell if the option is exercised.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Option' — thelawdictionary.org/option/"
+    },
+    {
+      "id": "ca-009",
+      "category": "contracts",
+      "q": "A fiduciary relationship between agent and client is built on:",
+      "choices": [
+        "A government-issued license and nothing more at all",
+        "Trust and confidence, with duties owed to the client",
+        "Personal friendship",
+        "Equal bargaining power between the parties only"
+      ],
+      "answer": 1,
+      "explanation": "A fiduciary holds a position of trust and confidence and exercises rights and powers for the benefit of another. An agent owes the client scrupulous good faith and candor.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fiduciary' — thelawdictionary.org/fiduciary/"
+    },
+    {
+      "id": "ca-010",
+      "category": "contracts",
+      "q": "A purchase contract signed last week but not yet closed is best described as:",
+      "choices": [
+        "Rescinded",
+        "Executed",
+        "Void",
+        "Executory"
+      ],
+      "answer": 3,
+      "explanation": "An executory contract is one that remains to be carried out: important performances are still due, like closing the sale. Once all terms are performed, the contract is executed.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Executory' — thelawdictionary.org/executory/"
+    },
+    {
+      "id": "ca-011",
+      "category": "contracts",
+      "q": "In contract law, an 'offer' is:",
+      "choices": [
+        "A court order",
+        "A binding contract the moment it is spoken",
+        "A type of deed recorded with the county recorder's office",
+        "A proposal presented for acceptance or rejection"
+      ],
+      "answer": 3,
+      "explanation": "An offer presents something for acceptance or rejection. Only when it is accepted does it become part of a binding agreement; until then the offeror's proposal alone binds no one.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Offer' — thelawdictionary.org/offer/"
+    },
+    {
+      "id": "ca-012",
+      "category": "contracts",
+      "q": "A bilateral contract is one in which:",
+      "choices": [
+        "The government must approve it",
+        "A contract in which only one of the parties makes any promise",
+        "Both parties are bound to obligations toward each other",
+        "It covers exactly two properties"
+      ],
+      "answer": 2,
+      "explanation": "In a bilateral contract both parties exchange promises and are bound reciprocally, like a sale where one must deliver the property and the other must pay the price. A unilateral contract has a promise from only one side.",
+      "source": "Bouvier's Law Dictionary (1856, public domain), 'Bilateral Contract' — thelawdictionary.org/bilateral-contract/"
+    }
+  ]
+}
