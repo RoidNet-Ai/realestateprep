@@ -6,6 +6,7 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:realestateprep/core/l10n/strings.dart';
 import 'package:realestateprep/features/exam/exam_page.dart';
 import 'package:realestateprep/features/home/home_page.dart';
 import 'package:realestateprep/features/quiz/quiz_page.dart';
@@ -147,7 +148,7 @@ void main() {
 
       final qs = general.take(5).toList();
       final quiz = QuizConfig(
-        title: 'Mathematics',
+        title: Strings.debugTable[lang]!['cat_ownership']!,
         questions: qs,
         mode: QuizMode.practice,
         categoryId: 'ownership',
@@ -168,7 +169,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'Science',
+                  title: Strings.debugTable[lang]!['cat_law']!,
                   questions: hq,
                   mode: QuizMode.practice,
                   categoryId: 'law')),
@@ -180,7 +181,7 @@ void main() {
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const SearchPage(), prefs);
-      await tester.enterText(find.byType(TextField), 'brake');
+      await tester.enterText(find.byType(TextField), 'mortgage');
       await tester.runAsync(
           () => Future<void>.delayed(const Duration(milliseconds: 400)));
       await tester.pumpAndSettle();
@@ -193,7 +194,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'Mathematics',
+                  title: Strings.debugTable[lang]!['cat_ownership']!,
                   questions: dq,
                   mode: QuizMode.practice,
                   categoryId: 'daily')),

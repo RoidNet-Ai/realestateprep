@@ -39,4 +39,4 @@ metadata en-US + iOS text, AdMob and RevenueCat placeholders
 (pro_weekly / pro_monthly / pro_yearly / pro_lifetime).
 
 Disclaimer in-app: state law varies; not legal or financial advice.
-Honest v1: 60 questions is a working start; bank growth is queued.
+Bank is 84 questions; further growth is queued.
