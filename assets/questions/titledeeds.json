@@ -1,0 +1,173 @@
+{
+ "category": "titledeeds",
+ "questions": [
+  {
+   "id": "td-001",
+   "category": "titledeeds",
+   "q": "In the rectangular survey system, a township is, for the most part:",
+   "choices": [
+    "1 square mile, the same as one section",
+    "36 square miles, or 6 miles square",
+    "640 square miles",
+    "10 miles square"
+   ],
+   "answer": 1,
+   "explanation": "The BLM legal-descriptions page states townships are for the most part 36 square miles, or 6 miles square.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-002",
+   "category": "titledeeds",
+   "q": "Each township in the rectangular survey system is broken down into how many sections?",
+   "choices": [
+    "12",
+    "24",
+    "36",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page states each township is broken down into 36 sections.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-003",
+   "category": "titledeeds",
+   "q": "A standard section in the rectangular survey system contains:",
+   "choices": [
+    "160 acres",
+    "320 acres",
+    "640 acres",
+    "1,000 acres"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page states each section is usually 640 acres, and describes a section as one square mile of land.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-004",
+   "category": "titledeeds",
+   "q": "Sections within a township are numbered beginning:",
+   "choices": [
+    "With 1 in the northeast corner, ending with 36 in the southeast",
+    "With number 1 in the southwest corner, moving straight north",
+    "Alphabetically from the center outward",
+    "Randomly as each parcel sells"
+   ],
+   "answer": 0,
+   "explanation": "The BLM page explains sections are numbered consecutively starting with 1 in the northeast corner, counting right to left then left to right, ending with 36 in the southeast corner.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-005",
+   "category": "titledeeds",
+   "q": "In a legal land description such as 'the SE1/4 of Section 14, Township 14 South, Range 34 East, Willamette Meridian,' the parcel described is:",
+   "choices": [
+    "640 acres, a full section",
+    "160 acres total",
+    "40 acres",
+    "36 acres"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page gives this exact example: the SE1/4 of Section 14 in Township 14 South, Range 34 East, Willamette Meridian, is a 160-acre parcel (a quarter of a 640-acre section).",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-006",
+   "category": "titledeeds",
+   "q": "When writing the section portion of a legal description, the BLM says to always start with:",
+   "choices": [
+    "The largest piece of land first, working inward",
+    "The state name first",
+    "The smallest piece of land first",
+    "The year of the survey"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page instructs that when writing the description of the section, you always start with the smallest piece of land first and graduate to the largest piece.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-007",
+   "category": "titledeeds",
+   "q": "If a 640-acre section is divided into 16 equal pieces (quarter-quarters), each piece is:",
+   "choices": [
+    "10 acres",
+    "40 acres",
+    "80 acres",
+    "160 acres"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page notes that when a section is broken into 16 pieces, each piece is 40 acres, since each section is 640 acres.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-008",
+   "category": "titledeeds",
+   "q": "In Oregon and Washington, rectangular survey descriptions are referenced to the:",
+   "choices": [
+    "The Principal Meridian of the State of Texas",
+    "The Willamette Meridian and Base Line",
+    "Greenwich Meridian",
+    "Pacific Coast Baseline"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page states that in Oregon and Washington the rectangular survey system is referenced to the north-south Willamette Meridian and the east-west Willamette Base Line, crossing at the Willamette Stone.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-009",
+   "category": "titledeeds",
+   "q": "A chain of title is:",
+   "choices": [
+    "A fence marking the legal boundary between two adjoining properties",
+    "The series of conveyances down to the present holder",
+    "A list of unpaid property taxes",
+    "A surveyor's measuring tool"
+   ],
+   "answer": 1,
+   "explanation": "Bouvier's Law Dictionary defines chain of title as the series of conveyances or other forms of alienation affecting a parcel of land, arranged consecutively from the government or original source of title down to the present holder, each instrument a 'link.'",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Chain of Title' - thelawdictionary.org/chain-of-title/"
+  },
+  {
+   "id": "td-010",
+   "category": "titledeeds",
+   "q": "A marketable title is one that is:",
+   "choices": [
+    "Registered with the county tax assessor's office",
+    "Insured for at least $1,000",
+    "Defect-free, claim-free, and lien-free",
+    "Held for more than 12 years"
+   ],
+   "answer": 2,
+   "explanation": "The law dictionary describes marketable title as defect-free, claim-free, and lien-free, so the owner can freely sell it; it is also known as good title.",
+   "source": "The Law Dictionary (public domain), 'Marketable Title' - thelawdictionary.org/marketable-title/"
+  },
+  {
+   "id": "td-011",
+   "category": "titledeeds",
+   "q": "Adverse possession allows a party to claim ownership of property based on:",
+   "choices": [
+    "A forged deed filed quickly",
+    "Long, unchallenged possession of the property",
+    "Paying a neighbor's utility bills one single time",
+    "A verbal promise from the seller"
+   ],
+   "answer": 1,
+   "explanation": "The law dictionary describes adverse possession as claiming ownership of property a party has been in for a long period (its entry says more than 12 years), unchallenged by the actual owner; state statutes set the required period.",
+   "source": "The Law Dictionary (public domain), 'Adverse Possession' - thelawdictionary.org/adverse-possession/"
+  },
+  {
+   "id": "td-012",
+   "category": "titledeeds",
+   "q": "A standard section under the rectangular survey system equals:",
+   "choices": [
+    "One square mile",
+    "Ten square miles",
+    "One hundred square feet",
+    "One township"
+   ],
+   "answer": 0,
+   "explanation": "The BLM page describes a section as one square mile of land containing 640 acres.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  }
+ ]
+}

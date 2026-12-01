@@ -6,10 +6,25 @@ UI in English and Arabic.
 
 ## Content
 
-- 60 original questions in 5 sections (12 each): Ownership & Rights,
+- 84 original questions in 7 sections (12 each): Ownership & Rights,
   Contracts & Agency, Fair Housing & Law, Valuation & Finance, Real Estate
-  Math. 4 choices, worked explanation and a citable public source on every
+  Math, RESPA & Settlement, Title & Land Description. 4 choices, worked explanation and a citable public source on every
   question; explanations translated to Arabic.
+
+- The RESPA & Settlement section cites 12 CFR 1024.14 (ecfr.gov, fetched
+  2026-12-01): no referral fees, no split charges except for actual
+  services, unearned fees, the broad 'thing of value' definition,
+  agreements by course of conduct, required use as a referral, permitted
+  cooperative-brokerage splits, promotional/educational and employer
+  payments, high prices not alone proof, and actual/necessary/distinct
+  multiple services.
+- The Title & Land Description section cites the BLM Oregon/Washington
+  legal-descriptions page (or.blm.gov, fetched 2026-12-01) for the
+  rectangular survey (townships of 36 square miles, 36 sections of 640
+  acres, numbering from the northeast corner, smallest-piece-first
+  descriptions, the Willamette Meridian) and Bouvier's / The Law
+  Dictionary (public domain) for chain of title, marketable title, and
+  adverse possession.
 - Sources: HUD and DOJ fair housing pages, EPA lead-paint disclosure, CFPB
   mortgage key terms and LTV/DTI/points explainers, Bouvier's public-domain
   law dictionary for definitional property and contract law. Math items are
