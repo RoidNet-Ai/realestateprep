@@ -168,6 +168,90 @@
       "answer": 3,
       "explanation": "Giving false information about availability is a disguised form of discrimination the Justice Department prosecutes. The victim may never know the home was actually available.",
       "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+    },
+    {
+      "id": "lw-013",
+      "category": "law",
+      "q": "Which housing is NOT covered by the federal Lead-Based Paint Disclosure Rule?",
+      "choices": [
+        "Most private housing built before 1978",
+        "Public housing built before 1978",
+        "Federally owned housing built before 1978",
+        "Housing built after 1977"
+      ],
+      "answer": 3,
+      "explanation": "EPA: the rule applies to most pre-1978 housing and does not apply to housing built after 1977, among other exceptions.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+    },
+    {
+      "id": "lw-014",
+      "category": "law",
+      "q": "The Lead-Based Paint Disclosure Rule does NOT apply to:",
+      "choices": [
+        "leases of 100 days or less, such as short-term rentals with no renewal or extension",
+        "a lease of one year for a pre-1978 apartment",
+        "a pre-1978 home sold by a private seller",
+        "a pre-1978 rental managed by a property manager"
+      ],
+      "answer": 0,
+      "explanation": "EPA lists leases for 100 days or less, where no lease renewal or extension can occur, as exempt, along with foreclosure sales and housing built after 1977.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+    },
+    {
+      "id": "lw-015",
+      "category": "law",
+      "q": "Before signing a contract to buy pre-1978 housing, buyers must be given an opportunity of how long to conduct a lead paint inspection or risk assessment?",
+      "choices": [
+        "24 hours",
+        "10 days",
+        "30 days",
+        "90 days"
+      ],
+      "answer": 1,
+      "explanation": "EPA: sellers must give buyers a 10-day period for a paint inspection or risk assessment; the parties may agree in writing to lengthen or shorten it, and the buyer may waive it.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+    },
+    {
+      "id": "lw-016",
+      "category": "law",
+      "q": "How long must sellers, landlords and agents keep a signed copy of the lead-based paint disclosures?",
+      "choices": [
+        "Six months",
+        "One year",
+        "Three years",
+        "Ten years"
+      ],
+      "answer": 2,
+      "explanation": "EPA: keep a signed copy of the disclosures for three years after the sale is completed or the lease begins.",
+      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+    },
+    {
+      "id": "lw-017",
+      "category": "law",
+      "q": "Under the Fair Housing Act, newly constructed multifamily dwellings must meet accessibility requirements if they have:",
+      "choices": [
+        "two or more units built before 1968",
+        "any number of units built before 1978",
+        "ten or more units built after 2010",
+        "four or more units and were first occupied after March 13, 1991"
+      ],
+      "answer": 3,
+      "explanation": "DOJ: the Act requires newly constructed multifamily dwellings of four or more units intended for first occupancy after March 13, 1991 to have certain accessibility features.",
+      "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
+    },
+    {
+      "id": "lw-018",
+      "category": "law",
+      "q": "Someone who believes they were a victim of an illegal housing practice may:",
+      "choices": [
+        "file a complaint with HUD or file their own lawsuit in federal or state court",
+        "only wait for the Department of Justice to start a case",
+        "only contact the local real estate board",
+        "only file a claim with the seller's insurer"
+      ],
+      "answer": 0,
+      "explanation": "DOJ: individuals may file a complaint with the Department of Housing and Urban Development or file their own lawsuit in federal or state court.",
+      "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
     }
   ]
 }

@@ -168,6 +168,90 @@
       "answer": 3,
       "explanation": "One point equals one percent of the loan amount, paid at closing. On a $100,000 loan, one point is $1,000.",
       "source": "CFPB: Lender credits and points — consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/"
+    },
+    {
+      "id": "vf-013",
+      "category": "valuation",
+      "q": "The four basic elements of a monthly mortgage payment, known as PITI, are:",
+      "choices": [
+        "price, income, title, and inspection",
+        "points, interest, taxes, and interest rate caps",
+        "principal, index, term, and insurance",
+        "principal, interest, taxes, and insurance"
+      ],
+      "answer": 3,
+      "explanation": "CFPB: Principal, Interest, Taxes, and Insurance, known as PITI, are the four basic elements of a monthly mortgage payment.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "vf-014",
+      "category": "valuation",
+      "q": "Private mortgage insurance (PMI) may be required on a conventional loan when:",
+      "choices": [
+        "the down payment is less than 20 percent of the property value",
+        "the borrower chooses a fixed-rate loan rather than an ARM",
+        "the home is a new construction only",
+        "the down payment is more than 20 percent"
+      ],
+      "answer": 0,
+      "explanation": "CFPB: you might be required to pay PMI if your down payment is less than 20 percent of the property value and you have a conventional loan; it benefits the lender.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "vf-015",
+      "category": "valuation",
+      "q": "A prepayment penalty is a fee some lenders charge if you:",
+      "choices": [
+        "make your payments on time every month",
+        "pay off all or part of your mortgage early",
+        "refinance after the third business day",
+        "buy owner's title insurance"
+      ],
+      "answer": 1,
+      "explanation": "CFPB: a prepayment penalty is a fee some lenders charge if you pay off all or part of your mortgage early; not all mortgages have one.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "vf-016",
+      "category": "valuation",
+      "q": "On an adjustable-rate mortgage, the margin is:",
+      "choices": [
+        "the maximum rate increase allowed in any single year",
+        "the first interest-only period",
+        "the number of percentage points the lender adds to the index to set your rate",
+        "the total interest paid over the loan life"
+      ],
+      "answer": 2,
+      "explanation": "CFPB: the margin is the number of percentage points added to the index by the lender to set your ARM rate after the initial period; it is set in the loan agreement and does not change after closing.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "vf-017",
+      "category": "valuation",
+      "q": "A lifetime adjustment cap on an ARM determines:",
+      "choices": [
+        "how much the rate can increase in the first month only",
+        "how many years the loan can last",
+        "how much the lender may charge in origination fees",
+        "how much the interest rate can increase in total over the life of the loan"
+      ],
+      "answer": 3,
+      "explanation": "CFPB: a lifetime adjustment cap determines how much the interest rate can increase in total over the life of the loan; for example, a 5 percent cap means the rate can never be five points above the initial rate.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "vf-018",
+      "category": "valuation",
+      "q": "A balloon loan has:",
+      "choices": [
+        "a larger-than-usual one-time payment, typically at the end of the loan term",
+        "a rate that never changes",
+        "payments that are always lower each month",
+        "a down payment of exactly 20 percent"
+      ],
+      "answer": 0,
+      "explanation": "CFPB: a balloon loan has a larger-than-usual, one-time payment, typically at the end of the term. If you cannot pay it you might have to refinance, sell your home, or face foreclosure.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
     }
   ]
 }

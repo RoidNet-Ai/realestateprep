@@ -168,6 +168,90 @@
       "answer": 2,
       "explanation": "Gain: $230,000 - $200,000 = $30,000. Appreciation rate: $30,000 / $200,000 = 0.15 = 15%. Always divide the gain by the ORIGINAL value.",
       "source": "Worked example; appreciation % = gain / original value"
+    },
+    {
+      "id": "ma-013",
+      "category": "math",
+      "q": "A loan of $150,000 has a 4% interest rate. How much interest is charged per year on the full balance?",
+      "choices": [
+        "$600",
+        "$6,000",
+        "$4,000",
+        "$60,000"
+      ],
+      "answer": 1,
+      "explanation": "CFPB: the interest rate is the yearly cost of borrowing as a percentage. $150,000 x 0.04 = $6,000 per year.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ma-014",
+      "category": "math",
+      "q": "A borrower with a $1,200 monthly payment switches to bi-weekly payments of half that amount, giving 26 payments a year. How much more is paid per year than with 12 monthly payments?",
+      "choices": [
+        "$600",
+        "$2,400",
+        "$1,200",
+        "$0"
+      ],
+      "answer": 2,
+      "explanation": "CFPB: bi-weekly payments total 26 half-payments, equal to one extra monthly payment per year. 26 x $600 = $15,600 versus 12 x $1,200 = $14,400, a difference of $1,200.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ma-015",
+      "category": "math",
+      "q": "A monthly payment has principal and interest of $1,100, taxes of $300, and insurance of $100. What is the PITI payment?",
+      "choices": [
+        "$1,200",
+        "$1,400",
+        "$1,100",
+        "$1,500"
+      ],
+      "answer": 3,
+      "explanation": "CFPB: PITI is principal, interest, taxes, and insurance. $1,100 + $300 + $100 = $1,500.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ma-016",
+      "category": "math",
+      "q": "A buyer borrows $270,000 on a home appraised at $300,000. What is the loan-to-value ratio?",
+      "choices": [
+        "90%",
+        "80%",
+        "10%",
+        "111%"
+      ],
+      "answer": 0,
+      "explanation": "CFPB: LTV compares the mortgage amount with the appraised value. $270,000 / $300,000 = 0.90, or 90%.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ma-017",
+      "category": "math",
+      "q": "A home is worth $360,000 and the existing mortgage is $210,000. How much equity does the owner have?",
+      "choices": [
+        "$570,000",
+        "$150,000",
+        "$210,000",
+        "$60,000"
+      ],
+      "answer": 1,
+      "explanation": "CFPB: equity is the amount the property is worth minus the amount of any existing mortgage. $360,000 - $210,000 = $150,000.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ma-018",
+      "category": "math",
+      "q": "A borrower pays $2,100 in monthly debts and earns $7,000 gross per month. What is the debt-to-income ratio?",
+      "choices": [
+        "33%",
+        "21%",
+        "30%",
+        "70%"
+      ],
+      "answer": 2,
+      "explanation": "CFPB: DTI is all monthly debt payments divided by gross monthly income. $2,100 / $7,000 = 0.30, or 30%.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
     }
   ]
 }

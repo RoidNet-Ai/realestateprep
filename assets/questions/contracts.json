@@ -168,6 +168,90 @@
       "answer": 2,
       "explanation": "In a bilateral contract both parties exchange promises and are bound reciprocally, like a sale where one must deliver the property and the other must pay the price. A unilateral contract has a promise from only one side.",
       "source": "Bouvier's Law Dictionary (1856, public domain), 'Bilateral Contract' — thelawdictionary.org/bilateral-contract/"
+    },
+    {
+      "id": "ca-013",
+      "category": "contracts",
+      "q": "Rescission of a contract means the contract is:",
+      "choices": [
+        "extended automatically for one more year with the same terms",
+        "canceled, annulled, or abrogated by the parties or one of them",
+        "transferred to a new buyer without consent",
+        "enforced by a court exactly as written"
+      ],
+      "answer": 1,
+      "explanation": "Rescission is the act of rescinding: the contract is canceled, annulled, or abrogated by the parties, or one of them.",
+      "source": "thelawdictionary.org, 'Rescission' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/rescission/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ca-014",
+      "category": "contracts",
+      "q": "A power of attorney is a written instrument:",
+      "choices": [
+        "that transfers ownership of land by itself",
+        "that guarantees a loan to the lender only",
+        "authorizing a person to act as the agent or attorney of the person granting it",
+        "that fixes the price of a home for every future buyer"
+      ],
+      "answer": 2,
+      "explanation": "A power of attorney is a written authority for a person to act as the agent or attorney of the person who grants it.",
+      "source": "thelawdictionary.org, 'Power of Attorney' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/power-of-attorney/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ca-015",
+      "category": "contracts",
+      "q": "Who may hold earnest money while a home sale is pending?",
+      "choices": [
+        "Only the buyer's lender, which holds it as loan collateral",
+        "Only a county tax office",
+        "Only the buyer personally",
+        "The seller or a third party such as a real estate agent or title company"
+      ],
+      "answer": 3,
+      "explanation": "CFPB: earnest money is a deposit held by a seller or a third party like a real estate agent or title company.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ca-016",
+      "category": "contracts",
+      "q": "If a buyer's contract is terminated for a permissible reason, the earnest money is:",
+      "choices": [
+        "returned to the buyer",
+        "always kept by the seller",
+        "paid to the real estate agent",
+        "split equally between buyer and seller"
+      ],
+      "answer": 0,
+      "explanation": "CFPB: if the home sale closes, earnest money may be applied to closing costs or the down payment; if the contract is terminated for a permissible reason, it is returned to the buyer.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ca-017",
+      "category": "contracts",
+      "q": "Under a loan assumption, the buyer:",
+      "choices": [
+        "receives a brand-new loan at a new interest rate and term",
+        "takes over the seller's mortgage balance on the original loan terms",
+        "pays the seller's loan off in full at closing",
+        "becomes a co-signer on a second mortgage"
+      ],
+      "answer": 1,
+      "explanation": "CFPB: in a loan assumption the buyer takes over the remaining balance of the seller's mortgage on the original terms, and usually must qualify through a review of credit and income.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ca-018",
+      "category": "contracts",
+      "q": "Seller financing is a loan that:",
+      "choices": [
+        "a government agency guarantees to the seller",
+        "a title company makes to the lender",
+        "the seller of the home makes to the buyer",
+        "the buyer makes to the real estate agent"
+      ],
+      "answer": 2,
+      "explanation": "CFPB defines seller financing as a loan that the seller of your home makes to you.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
     }
   ]
 }

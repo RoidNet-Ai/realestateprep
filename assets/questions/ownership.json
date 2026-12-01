@@ -168,6 +168,90 @@
       "answer": 1,
       "explanation": "An encumbrance (incumbrance) is a right or interest in the land held by a third party, such as a lien or easement, that diminishes the owner's estate while ownership still passes.",
       "source": "Bouvier's Law Dictionary (1856, public domain), 'Incumbrance' — thelawdictionary.org/incumbrance/"
+    },
+    {
+      "id": "ow-013",
+      "category": "ownership",
+      "q": "A lien is best described as:",
+      "choices": [
+        "a right to use a neighbor's land for a footpath or driveway",
+        "the full ownership of land for life only",
+        "a document that transfers title by quitclaim",
+        "a right a creditor has over specific property as security for a debt or duty"
+      ],
+      "answer": 3,
+      "explanation": "Black's Law Dictionary (2nd Ed.): a lien is a qualified right of property that a creditor has in or over specific property of the debtor as security for the debt or charge.",
+      "source": "thelawdictionary.org, 'Lien' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/lien/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ow-014",
+      "category": "ownership",
+      "q": "A reversion is:",
+      "choices": [
+        "the residue of an estate left in the grantor or heirs when a particular estate ends",
+        "the right of a creditor to seize a home after default",
+        "a payment made by a tenant at lease end",
+        "a boundary line between two parcels"
+      ],
+      "answer": 0,
+      "explanation": "Black's Law Dictionary (2nd Ed.): a reversion is the residue of an estate left by operation of law in the grantor or his heirs on the determination of a particular estate granted.",
+      "source": "thelawdictionary.org, 'Reversion' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/reversion/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ow-015",
+      "category": "ownership",
+      "q": "An appurtenance is something that:",
+      "choices": [
+        "is removed from land before the sale",
+        "belongs to another thing and passes with it, such as a right of way over land",
+        "is removed from the land before the sale closes and kept by the seller",
+        "is a mortgage lien on the buyer's equity"
+      ],
+      "answer": 1,
+      "explanation": "Black's Law Dictionary (2nd Ed.): an appurtenance belongs to something else, is annexed to a principal thing, and passes as incident to it, as a right of way or other easement to land.",
+      "source": "thelawdictionary.org, 'Appurtenance' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/appurtenance/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ow-016",
+      "category": "ownership",
+      "q": "In a lease conveyance, the person to whom the lands or tenements are conveyed is called the:",
+      "choices": [
+        "lessor",
+        "grantor",
+        "lessee",
+        "mortgagee"
+      ],
+      "answer": 2,
+      "explanation": "Black's Law Dictionary (2nd Ed.): the person who conveys the lands is the lessor and the person to whom they are conveyed is the lessee.",
+      "source": "thelawdictionary.org, 'Leasehold' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/leasehold/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ow-017",
+      "category": "ownership",
+      "q": "A homeowners' association (HOA) is typically formed to:",
+      "choices": [
+        "insure the lender against any defects found in the title",
+        "set property tax rates for the county",
+        "record deeds with the state",
+        "manage shared expenses such as landscaping and maintenance in a planned community"
+      ],
+      "answer": 3,
+      "explanation": "CFPB: an HOA is typically formed to manage shared expenses such as landscaping and other maintenance costs for a planned subdivision or organized community.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+    },
+    {
+      "id": "ow-018",
+      "category": "ownership",
+      "q": "Compared with a typical HOA, a condominium HOA usually takes on more responsibilities, such as maintaining:",
+      "choices": [
+        "driveways, shared structures, and roofs",
+        "the mortgage balances and payments of each owner in the community",
+        "the credit reports of each owner",
+        "the property tax assessments of each owner"
+      ],
+      "answer": 0,
+      "explanation": "CFPB: condominium HOAs take on more responsibilities, including maintenance of driveways, shared structures, and roofs.",
+      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
     }
   ]
 }
