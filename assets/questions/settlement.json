@@ -1,243 +1,579 @@
 {
-  "category": "settlement",
-  "questions": [
-    {
-      "id": "rs-001",
-      "category": "settlement",
-      "q": "Under RESPA section 8 (12 CFR 1024.14), paying or accepting a fee for referring settlement-service business on a federally related mortgage loan is:",
-      "choices": [
-        "Prohibited, oral or written",
-        "Allowed if the fee is under $50",
-        "Allowed between any two brokers",
-        "Prohibited only on Sundays"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(b) says no person shall give or accept any fee, kickback or other thing of value under any agreement or understanding, oral or otherwise, for referring settlement-service business involving a federally related mortgage loan.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-002",
-      "category": "settlement",
-      "q": "Under 12 CFR 1024.14(c), splitting a settlement-service charge with another person is permitted only when:",
-      "choices": [
-        "The other person is a family member",
-        "The split is documented after closing",
-        "The charge is small",
-        "For services actually performed"
-      ],
-      "answer": 3,
-      "explanation": "12 CFR 1024.14(c) prohibits giving or accepting any portion, split, or percentage of a settlement-service charge other than for services actually performed.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-003",
-      "category": "settlement",
-      "q": "A charge for which no services, or only nominal services, are performed is, under the regulation:",
-      "choices": [
-        "An unearned fee",
-        "A marketing allowance",
-        "A permitted referral bonus",
-        "A discount point"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(c) defines a charge for which no or nominal services are performed, or for which duplicative fees are charged, as an unearned fee that violates the section.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-004",
-      "category": "settlement",
-      "q": "Under RESPA's 'thing of value' definition, which of these counts as a prohibited payment for referrals?",
-      "choices": [
-        "Only cash over $1,000",
-        "Only checks payable to a company",
-        "Trips or paid-for expenses",
-        "Nothing non-cash counts"
-      ],
-      "answer": 2,
-      "explanation": "12 CFR 1024.14(d) defines 'thing of value' broadly, expressly including trips and payment of another person's expenses, discounts, commissions, and more.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-005",
-      "category": "settlement",
-      "q": "Under 12 CFR 1024.14(e), a referral agreement can be established even without anything written or said, through:",
-      "choices": [
-        "A practice or course of conduct",
-        "A handshake witnessed by a notary",
-        "A state license application",
-        "A social media connection"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(e) states an agreement or understanding for referrals need not be written or verbalized; it may be established by a practice, pattern, or course of conduct.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-006",
-      "category": "settlement",
-      "q": "Requiring a borrower to use a particular settlement-service provider counts under the regulation as:",
-      "choices": [
-        "A courtesy recommendation",
-        "A referral under the rule",
-        "A standard underwriting step",
-        "An escrow instruction"
-      ],
-      "answer": 1,
-      "explanation": "12 CFR 1024.14(f)(2) provides that a referral also occurs whenever a person paying for a settlement service is required to use a particular provider.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-007",
-      "category": "settlement",
-      "q": "Which payment is permitted under 12 CFR 1024.14(g)?",
-      "choices": [
-        "A co-op brokerage split between agents",
-        "Cash from a title company to a lender for referrals",
-        "A lender's gift card to an agent per closed loan",
-        "A builder's monthly retainer for buyer referrals"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(g)(1)(v) permits payments under cooperative brokerage and referral arrangements between real estate agents and real estate brokers acting in a brokerage capacity.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-008",
-      "category": "settlement",
-      "q": "A title insurer sponsors a continuing-education class for agents, open to all and not tied to any referral. Under 12 CFR 1024.14(g), this is:",
-      "choices": [
-        "Always a kickback",
-        "A prohibited thing of value under the rule",
-        "Permitted as normal educational activity",
-        "Permitted only in December"
-      ],
-      "answer": 2,
-      "explanation": "12 CFR 1024.14(g)(1)(vi) permits normal promotional and educational activities that are not conditioned on the referral of business.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-009",
-      "category": "settlement",
-      "q": "An employer paying its own employees for their referral activities is, under the regulation:",
-      "choices": [
-        "Permitted",
-        "An unearned fee",
-        "A prohibited split",
-        "Evidence of a pattern"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(g)(1)(vii) permits an employer's payment to its own employees for any referral activities.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-010",
-      "category": "settlement",
-      "q": "A settlement provider charges a price well above market for a genuine service. Under 12 CFR 1024.14(g)(2), the high price alone is:",
-      "choices": [
-        "Automatic proof of a kickback",
-        "Not proof by itself",
-        "A per se criminal act",
-        "Grounds for license revocation"
-      ],
-      "answer": 1,
-      "explanation": "12 CFR 1024.14(g)(2) states that high prices standing alone are not proof of a RESPA violation, though the Bureau may investigate whether payments exceed reasonable value.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-011",
-      "category": "settlement",
-      "q": "When a real estate agent also provides an additional settlement service in the same transaction, the payment for that extra service must be for services that are:",
-      "choices": [
-        "Actual, necessary, and distinct services",
-        "Bundled invisibly into the commission",
-        "Approved by the buyer's relatives",
-        "Waived at closing"
-      ],
-      "answer": 0,
-      "explanation": "12 CFR 1024.14(g)(3) requires that payment to a person in a position to refer business for additional settlement services be for services that are actual, necessary, and distinct from the primary services provided.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-012",
-      "category": "settlement",
-      "q": "For an attorney for the buyer or seller to also be compensated as a title agent, the attorney must perform:",
-      "choices": [
-        "Only the closing speech",
-        "No additional work at all",
-        "Core title agent services, including issuing the policy",
-        "The lender's full underwriting review of the borrower's loan file"
-      ],
-      "answer": 2,
-      "explanation": "12 CFR 1024.14(g)(3) requires an attorney compensated as a title agent to perform core title agent services, including evaluating the title search, clearing underwriting objections, and issuing the policy.",
-      "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
-    },
-    {
-      "id": "rs-013",
-      "category": "settlement",
-      "q": "The Loan Estimate is a form the lender provides:",
-      "choices": [
-        "before you apply, and it has just one page of terms",
-        "after you apply for a mortgage, and it has three pages",
-        "only at closing, and it has five pages",
-        "only to the seller, and it has ten pages"
-      ],
-      "answer": 1,
-      "explanation": "CFPB: a Loan Estimate is a three-page form that you receive after applying for a mortgage.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "rs-014",
-      "category": "settlement",
-      "q": "A HUD-1 Settlement Statement is received if you applied for a mortgage on or before:",
-      "choices": [
-        "January 1, 2000",
-        "June 30, 2020",
-        "October 3, 2015",
-        "December 31, 2025"
-      ],
-      "answer": 2,
-      "explanation": "CFPB: you receive a HUD-1 if you apply for a reverse mortgage or applied for a mortgage on or before October 3, 2015.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "rs-015",
-      "category": "settlement",
-      "q": "TRID stands for:",
-      "choices": [
-        "Title Rights and Insurance Document",
-        "Tax Rate Index Deduction",
-        "Total Real-estate Investment Debt",
-        "TILA RESPA Integrated Disclosure"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: TRID is an acronym some people use for TILA RESPA Integrated Disclosure.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "rs-016",
-      "category": "settlement",
-      "q": "Prepaid interest charges due at closing cover:",
-      "choices": [
-        "daily interest between the closing date and the period covered by the first monthly payment",
-        "interest the seller owes to the agent after the sale",
-        "the loan's total interest for thirty years",
-        "interest on the buyer's earnest money"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: prepaid interest charges are due at closing for any daily interest that accrues between the closing date and the period covered by your first monthly payment.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "rs-017",
-      "category": "settlement",
-      "q": "When you refinance a mortgage, how long do you have to rescind (cancel) it?",
-      "choices": [
-        "Until the end of the same day",
-        "Until midnight of the third business day after the transaction",
-        "Thirty days after closing",
-        "There is no right to cancel"
-      ],
-      "answer": 1,
-      "explanation": "CFPB: if you are refinancing, you have until midnight of the third business day after the transaction to rescind; there is no right to cancel a purchase mortgage once closing documents are signed.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    }
-  ]
+ "category": "settlement",
+ "questions": [
+  {
+   "id": "rs-001",
+   "category": "settlement",
+   "q": "Under RESPA section 8 (12 CFR 1024.14), paying or accepting a fee for referring settlement-service business on a federally related mortgage loan is:",
+   "choices": [
+    "Prohibited, oral or written",
+    "Allowed if the fee is under $50",
+    "Allowed between any two brokers",
+    "Prohibited only on Sundays"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(b) says no person shall give or accept any fee, kickback or other thing of value under any agreement or understanding, oral or otherwise, for referring settlement-service business involving a federally related mortgage loan.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-002",
+   "category": "settlement",
+   "q": "Under 12 CFR 1024.14(c), splitting a settlement-service charge with another person is permitted only when:",
+   "choices": [
+    "The other person is a family member",
+    "The split is documented after closing",
+    "The charge is small",
+    "For services actually performed"
+   ],
+   "answer": 3,
+   "explanation": "12 CFR 1024.14(c) prohibits giving or accepting any portion, split, or percentage of a settlement-service charge other than for services actually performed.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-003",
+   "category": "settlement",
+   "q": "A charge for which no services, or only nominal services, are performed is, under the regulation:",
+   "choices": [
+    "An unearned fee",
+    "A marketing allowance",
+    "A permitted referral bonus",
+    "A discount point"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(c) defines a charge for which no or nominal services are performed, or for which duplicative fees are charged, as an unearned fee that violates the section.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-004",
+   "category": "settlement",
+   "q": "Under RESPA's 'thing of value' definition, which of these counts as a prohibited payment for referrals?",
+   "choices": [
+    "Only cash over $1,000",
+    "Only checks payable to a company",
+    "Trips or paid-for expenses",
+    "Nothing non-cash counts"
+   ],
+   "answer": 2,
+   "explanation": "12 CFR 1024.14(d) defines 'thing of value' broadly, expressly including trips and payment of another person's expenses, discounts, commissions, and more.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-005",
+   "category": "settlement",
+   "q": "Under 12 CFR 1024.14(e), a referral agreement can be established even without anything written or said, through:",
+   "choices": [
+    "A practice or course of conduct",
+    "A handshake witnessed by a notary",
+    "A state license application",
+    "A social media connection"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(e) states an agreement or understanding for referrals need not be written or verbalized; it may be established by a practice, pattern, or course of conduct.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-006",
+   "category": "settlement",
+   "q": "Requiring a borrower to use a particular settlement-service provider counts under the regulation as:",
+   "choices": [
+    "A courtesy recommendation",
+    "A referral under the rule",
+    "A standard underwriting step",
+    "An escrow instruction"
+   ],
+   "answer": 1,
+   "explanation": "12 CFR 1024.14(f)(2) provides that a referral also occurs whenever a person paying for a settlement service is required to use a particular provider.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-007",
+   "category": "settlement",
+   "q": "Which payment is permitted under 12 CFR 1024.14(g)?",
+   "choices": [
+    "A co-op brokerage split between agents",
+    "Cash from a title company to a lender for referrals",
+    "A lender's gift card to an agent per closed loan",
+    "A builder's monthly retainer for buyer referrals"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(g)(1)(v) permits payments under cooperative brokerage and referral arrangements between real estate agents and real estate brokers acting in a brokerage capacity.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-008",
+   "category": "settlement",
+   "q": "A title insurer sponsors a continuing-education class for agents, open to all and not tied to any referral. Under 12 CFR 1024.14(g), this is:",
+   "choices": [
+    "Always a kickback",
+    "A prohibited thing of value under the rule",
+    "Permitted as normal educational activity",
+    "Permitted only in December"
+   ],
+   "answer": 2,
+   "explanation": "12 CFR 1024.14(g)(1)(vi) permits normal promotional and educational activities that are not conditioned on the referral of business.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-009",
+   "category": "settlement",
+   "q": "An employer paying its own employees for their referral activities is, under the regulation:",
+   "choices": [
+    "Permitted",
+    "An unearned fee",
+    "A prohibited split",
+    "Evidence of a pattern"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(g)(1)(vii) permits an employer's payment to its own employees for any referral activities.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-010",
+   "category": "settlement",
+   "q": "A settlement provider charges a price well above market for a genuine service. Under 12 CFR 1024.14(g)(2), the high price alone is:",
+   "choices": [
+    "Automatic proof of a kickback",
+    "Not proof by itself",
+    "A per se criminal act",
+    "Grounds for license revocation"
+   ],
+   "answer": 1,
+   "explanation": "12 CFR 1024.14(g)(2) states that high prices standing alone are not proof of a RESPA violation, though the Bureau may investigate whether payments exceed reasonable value.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-011",
+   "category": "settlement",
+   "q": "When a real estate agent also provides an additional settlement service in the same transaction, the payment for that extra service must be for services that are:",
+   "choices": [
+    "Actual, necessary, and distinct services",
+    "Bundled invisibly into the commission",
+    "Approved by the buyer's relatives",
+    "Waived at closing"
+   ],
+   "answer": 0,
+   "explanation": "12 CFR 1024.14(g)(3) requires that payment to a person in a position to refer business for additional settlement services be for services that are actual, necessary, and distinct from the primary services provided.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-012",
+   "category": "settlement",
+   "q": "For an attorney for the buyer or seller to also be compensated as a title agent, the attorney must perform:",
+   "choices": [
+    "Only the closing speech",
+    "No additional work at all",
+    "Core title agent services, including issuing the policy",
+    "The lender's full underwriting review of the borrower's loan file"
+   ],
+   "answer": 2,
+   "explanation": "12 CFR 1024.14(g)(3) requires an attorney compensated as a title agent to perform core title agent services, including evaluating the title search, clearing underwriting objections, and issuing the policy.",
+   "source": "12 CFR 1024.14, Prohibition against kickbacks and unearned fees (ecfr.gov, fetched 2026-12-01)"
+  },
+  {
+   "id": "rs-013",
+   "category": "settlement",
+   "q": "The Loan Estimate is a form the lender provides:",
+   "choices": [
+    "before you apply, and it has just one page of terms",
+    "after you apply for a mortgage, and it has three pages",
+    "only at closing, and it has five pages",
+    "only to the seller, and it has ten pages"
+   ],
+   "answer": 1,
+   "explanation": "CFPB: a Loan Estimate is a three-page form that you receive after applying for a mortgage.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "rs-014",
+   "category": "settlement",
+   "q": "A HUD-1 Settlement Statement is received if you applied for a mortgage on or before:",
+   "choices": [
+    "January 1, 2000",
+    "June 30, 2020",
+    "October 3, 2015",
+    "December 31, 2025"
+   ],
+   "answer": 2,
+   "explanation": "CFPB: you receive a HUD-1 if you apply for a reverse mortgage or applied for a mortgage on or before October 3, 2015.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "rs-015",
+   "category": "settlement",
+   "q": "TRID stands for:",
+   "choices": [
+    "Title Rights and Insurance Document",
+    "Tax Rate Index Deduction",
+    "Total Real-estate Investment Debt",
+    "TILA RESPA Integrated Disclosure"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: TRID is an acronym some people use for TILA RESPA Integrated Disclosure.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "rs-016",
+   "category": "settlement",
+   "q": "Prepaid interest charges due at closing cover:",
+   "choices": [
+    "daily interest between the closing date and the period covered by the first monthly payment",
+    "interest the seller owes to the agent after the sale",
+    "the loan's total interest for thirty years",
+    "interest on the buyer's earnest money"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: prepaid interest charges are due at closing for any daily interest that accrues between the closing date and the period covered by your first monthly payment.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "rs-017",
+   "category": "settlement",
+   "q": "When you refinance a mortgage, how long do you have to rescind (cancel) it?",
+   "choices": [
+    "Until the end of the same day",
+    "Until midnight of the third business day after the transaction",
+    "Thirty days after closing",
+    "There is no right to cancel"
+   ],
+   "answer": 1,
+   "explanation": "CFPB: if you are refinancing, you have until midnight of the third business day after the transaction to rescind; there is no right to cancel a purchase mortgage once closing documents are signed.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "rs-018",
+   "category": "settlement",
+   "q": "RESPA applies to:",
+   "choices": [
+    "Federally related mortgage loans for 1-4 family residential property",
+    "Cash sales",
+    "Commercial loans only",
+    "All rentals"
+   ],
+   "answer": 0,
+   "explanation": "RESPA covers settlement services on federally related residential loans.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-019",
+   "category": "settlement",
+   "q": "Under RESPA, a lender must give the Loan Estimate:",
+   "choices": [
+    "Only if asked",
+    "Within 3 business days after receiving the application",
+    "30 days after closing",
+    "At closing only"
+   ],
+   "answer": 1,
+   "explanation": "TRID rules require the Loan Estimate within 3 business days.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-020",
+   "category": "settlement",
+   "q": "The Closing Disclosure must be received by the borrower:",
+   "choices": [
+    "After closing",
+    "One month before",
+    "At the closing table first time",
+    "At least 3 business days before closing"
+   ],
+   "answer": 3,
+   "explanation": "Borrowers get 3 business days to review the Closing Disclosure.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-021",
+   "category": "settlement",
+   "q": "Escrow (impound) accounts hold money for:",
+   "choices": [
+    "The broker's commission",
+    "Repairs by the seller",
+    "The buyer's moving costs",
+    "Property taxes and insurance paid by the servicer when due"
+   ],
+   "answer": 3,
+   "explanation": "Monthly escrow deposits cover taxes and insurance bills.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-022",
+   "category": "settlement",
+   "q": "Proration at closing divides:",
+   "choices": [
+    "The loan between banks",
+    "Expenses like taxes and rent between buyer and seller by time owned",
+    "Furniture between parties",
+    "Commission between brokers"
+   ],
+   "answer": 1,
+   "explanation": "Prorations make each party pay for their share of the period.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-023",
+   "category": "settlement",
+   "q": "A debit on a closing statement means:",
+   "choices": [
+    "A credit score drop",
+    "A tax refund",
+    "Money received",
+    "Money owed by that party at closing"
+   ],
+   "answer": 3,
+   "explanation": "Debits charge a party; credits reduce what they owe or add proceeds.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-024",
+   "category": "settlement",
+   "q": "Title insurance protects against:",
+   "choices": [
+    "Future zoning changes",
+    "Flood loss",
+    "Physical damage",
+    "Hidden title defects from the past, like forgery or unknown heirs"
+   ],
+   "answer": 3,
+   "explanation": "Title insurance covers past defects; it does not insure the building.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-025",
+   "category": "settlement",
+   "q": "An owner's title policy is usually paid by:",
+   "choices": [
+    "The government",
+    "The appraiser",
+    "The seller in many areas, though custom varies",
+    "Always the lender"
+   ],
+   "answer": 2,
+   "explanation": "Custom varies by state; the loan policy is usually paid by the buyer.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-026",
+   "category": "settlement",
+   "q": "A survey at closing mainly shows:",
+   "choices": [
+    "Loan balance",
+    "Home value",
+    "Tax rate",
+    "Boundaries, encroachments, and easement locations"
+   ],
+   "answer": 3,
+   "explanation": "Surveys locate lines and improvements on the land.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-027",
+   "category": "settlement",
+   "q": "Recording a deed gives:",
+   "choices": [
+    "A guarantee of value",
+    "Actual notice to neighbors",
+    "Tax exemption",
+    "Constructive notice to the public of the transfer"
+   ],
+   "answer": 3,
+   "explanation": "Recording protects priority by giving constructive notice.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-028",
+   "category": "settlement",
+   "q": "Priority of liens is generally set by:",
+   "choices": [
+    "Size of debt",
+    "The order they were recorded, with tax liens first",
+    "Who asks first",
+    "Alphabetical order"
+   ],
+   "answer": 1,
+   "explanation": "First in time, first in right, except taxes and some special liens.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-029",
+   "category": "settlement",
+   "q": "A lis pendens is:",
+   "choices": [
+    "A recorded notice that a lawsuit affecting title is pending",
+    "A lease",
+    "A type of deed",
+    "A tax lien"
+   ],
+   "answer": 0,
+   "explanation": "Lis pendens warns buyers that title is in litigation.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-030",
+   "category": "settlement",
+   "q": "Closing is also called:",
+   "choices": [
+    "Settlement or escrow closing, depending on the state",
+    "Underwriting",
+    "Appraisal",
+    "Listing"
+   ],
+   "answer": 0,
+   "explanation": "Settlement is the final exchange of deed and funds.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-031",
+   "category": "settlement",
+   "q": "The settlement agent's job is to:",
+   "choices": [
+    "Approve the loan",
+    "Follow escrow instructions and disburse funds correctly",
+    "Appraise the home",
+    "Set the price"
+   ],
+   "answer": 1,
+   "explanation": "Escrow holders are neutral and follow written instructions.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-032",
+   "category": "settlement",
+   "q": "A payoff statement shows:",
+   "choices": [
+    "Future taxes",
+    "The home's value",
+    "The exact amount needed to pay off a loan on a given date",
+    "Commission owed"
+   ],
+   "answer": 2,
+   "explanation": "Payoff figures include interest through the payoff date.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-033",
+   "category": "settlement",
+   "q": "RESPA Section 9 bans:",
+   "choices": [
+    "Escrow accounts",
+    "Requiring the buyer to use a specific title insurance company",
+    "All title insurance",
+    "Loan estimates"
+   ],
+   "answer": 1,
+   "explanation": "Sellers cannot force buyers to use a chosen title insurer.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-034",
+   "category": "settlement",
+   "q": "An affiliated business arrangement must be:",
+   "choices": [
+    "Paid with kickbacks",
+    "Disclosed to the consumer, who cannot be required to use it",
+    "Approved by the broker only",
+    "Hidden"
+   ],
+   "answer": 1,
+   "explanation": "AfBA disclosures are required and use must be optional.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-035",
+   "category": "settlement",
+   "q": "Kickbacks under RESPA are:",
+   "choices": [
+    "Illegal payments for referring settlement business",
+    "Required by lenders",
+    "Allowed under $100",
+    "Legal if disclosed in ads"
+   ],
+   "answer": 0,
+   "explanation": "Section 8 bans kickbacks and unearned fees.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-036",
+   "category": "settlement",
+   "q": "The annual escrow statement shows:",
+   "choices": [
+    "Credit score",
+    "Home value changes",
+    "Commission",
+    "Deposits, payments, and any surplus or shortage in escrow"
+   ],
+   "answer": 3,
+   "explanation": "Servicers account for escrow each year.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-037",
+   "category": "settlement",
+   "q": "A short sale happens when:",
+   "choices": [
+    "The price is below appraisal only",
+    "The lender accepts less than the loan balance to allow a sale",
+    "Taxes are short",
+    "The sale closes fast"
+   ],
+   "answer": 1,
+   "explanation": "Short sales need lender approval because proceeds do not cover the debt.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-038",
+   "category": "settlement",
+   "q": "Foreclosure is:",
+   "choices": [
+    "A tax sale only",
+    "An eviction only",
+    "The legal process to sell property to repay a defaulted loan",
+    "A refinance"
+   ],
+   "answer": 2,
+   "explanation": "Judicial or nonjudicial foreclosure enforces the lien.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-039",
+   "category": "settlement",
+   "q": "A deed in lieu of foreclosure:",
+   "choices": [
+    "Sells to a third party",
+    "Transfers title to the lender to avoid foreclosure",
+    "Cancels taxes",
+    "Creates a lease"
+   ],
+   "answer": 1,
+   "explanation": "Borrowers deed the property back; deficiency terms depend on agreement and law.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-040",
+   "category": "settlement",
+   "q": "REO property is:",
+   "choices": [
+    "A tax exemption",
+    "A type of listing",
+    "Real estate owned by a lender after foreclosure",
+    "A rental program"
+   ],
+   "answer": 2,
+   "explanation": "REO means bank-owned after an unsuccessful foreclosure sale.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-041",
+   "category": "settlement",
+   "q": "A 1099-S form reports:",
+   "choices": [
+    "Real estate sale proceeds to the IRS",
+    "Commission only",
+    "Rental income",
+    "Property taxes"
+   ],
+   "answer": 0,
+   "explanation": "Settlement agents file 1099-S for most real estate sales.",
+   "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  }
+ ]
 }

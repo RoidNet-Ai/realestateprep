@@ -1,257 +1,593 @@
 {
-  "category": "ownership",
-  "questions": [
-    {
-      "id": "ow-001",
-      "category": "ownership",
-      "q": "The most complete form of real property ownership, with unconditional power to sell or leave it to heirs, is called:",
-      "choices": [
-        "An easement",
-        "A fee simple estate",
-        "A life estate",
-        "A long-term leasehold estate"
-      ],
-      "answer": 1,
-      "explanation": "A fee simple estate is the highest and most complete form of ownership: the owner holds the entire property with unconditional power of disposition during life, and it passes to heirs at death.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fee-simple' — thelawdictionary.org/fee-simple/"
-    },
-    {
-      "id": "ow-002",
-      "category": "ownership",
-      "q": "A life estate ends automatically when:",
-      "choices": [
-        "The mortgage is paid off",
-        "The taxes are paid",
-        "The measuring life ends",
-        "The property is sold"
-      ],
-      "answer": 2,
-      "explanation": "A life estate lasts only while the beneficiary (or other measuring life) lives. It terminates at that person's death, so the holder cannot sell the property outright or pass it to heirs.",
-      "source": "thelawdictionary.org, 'Life Estate' (Bouvier's, public domain) — thelawdictionary.org/life-estate/"
-    },
-    {
-      "id": "ow-003",
-      "category": "ownership",
-      "q": "In a lease, the 'lessor' is the party who:",
-      "choices": [
-        "Conveys the property for a term in exchange for rent",
-        "Receives the right to occupy the property",
-        "Insures the property",
-        "Appraises the property and sets its official market value"
-      ],
-      "answer": 0,
-      "explanation": "The lessor conveys land for life, years, or at will in exchange for rent; the lessee receives it. A lease always conveys less than the lessor's whole interest, otherwise it is an assignment.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
-    },
-    {
-      "id": "ow-004",
-      "category": "ownership",
-      "q": "An easement is best described as:",
-      "choices": [
-        "A type of building permit",
-        "Full ownership of a portion of a neighbor's land",
-        "A right to use another's land for a specific purpose",
-        "A debt that is formally secured by the property itself"
-      ],
-      "answer": 2,
-      "explanation": "An easement is a right held by the owner of one parcel to use another's land for a special purpose, such as a driveway or a water line, without owning that land.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
-    },
-    {
-      "id": "ow-005",
-      "category": "ownership",
-      "q": "In an easement, the parcel that BENEFITS from the right is called the:",
-      "choices": [
-        "Dominant tenement",
-        "Remainder",
-        "Servient tenement",
-        "Fee simple"
-      ],
-      "answer": 0,
-      "explanation": "The land burdened by the easement is the servient tenement; the land it serves is the dominant tenement. The dominant owner's right runs with the benefited land.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
-    },
-    {
-      "id": "ow-006",
-      "category": "ownership",
-      "q": "A deed, in its ordinary modern meaning, is:",
-      "choices": [
-        "A government tax record",
-        "A type of mortgage",
-        "A written instrument by which one person conveys land to another",
-        "A verbal promise between the parties to sell the land someday"
-      ],
-      "answer": 2,
-      "explanation": "A deed is a written agreement, signed and delivered, by which one person conveys land to another. It is the document that actually transfers ownership.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Deed' — thelawdictionary.org/deed/"
-    },
-    {
-      "id": "ow-007",
-      "category": "ownership",
-      "q": "A quitclaim deed transfers:",
-      "choices": [
-        "A full and complete ownership interest transferred in every case",
-        "A fully guaranteed clear and marketable title",
-        "Whatever interest the grantor may have, with no promise it is valid",
-        "Only mineral rights"
-      ],
-      "answer": 2,
-      "explanation": "A quitclaim passes whatever claim, right, or title the maker may have in the property. The grantor may not actually hold absolute title, and the deed promises nothing about it.",
-      "source": "thelawdictionary.org, 'Quitclaim Deed' (Bouvier's, public domain) — thelawdictionary.org/quitclaim-deed/"
-    },
-    {
-      "id": "ow-008",
-      "category": "ownership",
-      "q": "A tenant who leases an apartment holds which kind of estate?",
-      "choices": [
-        "A leasehold estate",
-        "A remainder estate",
-        "A freehold estate",
-        "Fee simple"
-      ],
-      "answer": 0,
-      "explanation": "A lease creates a leasehold: the right to occupy for a defined term in exchange for rent. The tenant holds no ownership, only the right of use for the lease period.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
-    },
-    {
-      "id": "ow-009",
-      "category": "ownership",
-      "q": "Two people own a home as joint tenants. When one dies, that owner's share passes:",
-      "choices": [
-        "Into probate for division",
-        "To the state",
-        "To the deceased owner's heirs through the will",
-        "To the surviving joint tenant automatically"
-      ],
-      "answer": 3,
-      "explanation": "Joint tenancy carries the right of survivorship: the last surviving joint tenant retains absolute ownership. The share does not pass through the deceased owner's will.",
-      "source": "thelawdictionary.org, 'Right of Survivorship' — thelawdictionary.org/right-of-survivorship/"
-    },
-    {
-      "id": "ow-010",
-      "category": "ownership",
-      "q": "Tenancy in common differs from joint tenancy mainly because a tenant in common:",
-      "choices": [
-        "Cannot ever sell or transfer their share to anyone else",
-        "Must always own an exactly equal share",
-        "Holds a share that can pass to their own heirs",
-        "Pays no property tax"
-      ],
-      "answer": 2,
-      "explanation": "Tenancy in common is joint ownership in equal or unequal shares, without survivorship: each owner's share belongs to their estate and can pass to their heirs.",
-      "source": "thelawdictionary.org, 'Tenancy in Common' — thelawdictionary.org/tenancy-in-common/"
-    },
-    {
-      "id": "ow-011",
-      "category": "ownership",
-      "q": "A chandelier bolted to the ceiling and sold with the house is an example of a:",
-      "choices": [
-        "Fixture",
-        "Easement",
-        "Chattel",
-        "Emblement"
-      ],
-      "answer": 0,
-      "explanation": "A fixture is personal property (a chattel) that has been physically attached to the real estate so that it becomes part of it, like built-in cabinets or a bolted chandelier, and transfers with the land.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fixture' — thelawdictionary.org/fixture/"
-    },
-    {
-      "id": "ow-012",
-      "category": "ownership",
-      "q": "An encumbrance on real estate is:",
-      "choices": [
-        "A type of ownership deed",
-        "A third party's right or interest in the land that reduces the owner's value",
-        "A government survey map describing the parcel lines",
-        "An official increase in the property's assessed tax value over time"
-      ],
-      "answer": 1,
-      "explanation": "An encumbrance (incumbrance) is a right or interest in the land held by a third party, such as a lien or easement, that diminishes the owner's estate while ownership still passes.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Incumbrance' — thelawdictionary.org/incumbrance/"
-    },
-    {
-      "id": "ow-013",
-      "category": "ownership",
-      "q": "A lien is best described as:",
-      "choices": [
-        "a right to use a neighbor's land for a footpath or driveway",
-        "the full ownership of land for life only",
-        "a document that transfers title by quitclaim",
-        "a right a creditor has over specific property as security for a debt or duty"
-      ],
-      "answer": 3,
-      "explanation": "Black's Law Dictionary (2nd Ed.): a lien is a qualified right of property that a creditor has in or over specific property of the debtor as security for the debt or charge.",
-      "source": "thelawdictionary.org, 'Lien' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/lien/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ow-014",
-      "category": "ownership",
-      "q": "A reversion is:",
-      "choices": [
-        "the residue of an estate left in the grantor or heirs when a particular estate ends",
-        "the right of a creditor to seize a home after default",
-        "a payment made by a tenant at lease end",
-        "a boundary line between two parcels"
-      ],
-      "answer": 0,
-      "explanation": "Black's Law Dictionary (2nd Ed.): a reversion is the residue of an estate left by operation of law in the grantor or his heirs on the determination of a particular estate granted.",
-      "source": "thelawdictionary.org, 'Reversion' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/reversion/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ow-015",
-      "category": "ownership",
-      "q": "An appurtenance is something that:",
-      "choices": [
-        "is removed from land before the sale",
-        "belongs to another thing and passes with it, such as a right of way over land",
-        "is removed from the land before the sale closes and kept by the seller",
-        "is a mortgage lien on the buyer's equity"
-      ],
-      "answer": 1,
-      "explanation": "Black's Law Dictionary (2nd Ed.): an appurtenance belongs to something else, is annexed to a principal thing, and passes as incident to it, as a right of way or other easement to land.",
-      "source": "thelawdictionary.org, 'Appurtenance' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/appurtenance/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ow-016",
-      "category": "ownership",
-      "q": "In a lease conveyance, the person to whom the lands or tenements are conveyed is called the:",
-      "choices": [
-        "lessor",
-        "grantor",
-        "lessee",
-        "mortgagee"
-      ],
-      "answer": 2,
-      "explanation": "Black's Law Dictionary (2nd Ed.): the person who conveys the lands is the lessor and the person to whom they are conveyed is the lessee.",
-      "source": "thelawdictionary.org, 'Leasehold' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/leasehold/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ow-017",
-      "category": "ownership",
-      "q": "A homeowners' association (HOA) is typically formed to:",
-      "choices": [
-        "insure the lender against any defects found in the title",
-        "set property tax rates for the county",
-        "record deeds with the state",
-        "manage shared expenses such as landscaping and maintenance in a planned community"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: an HOA is typically formed to manage shared expenses such as landscaping and other maintenance costs for a planned subdivision or organized community.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ow-018",
-      "category": "ownership",
-      "q": "Compared with a typical HOA, a condominium HOA usually takes on more responsibilities, such as maintaining:",
-      "choices": [
-        "driveways, shared structures, and roofs",
-        "the mortgage balances and payments of each owner in the community",
-        "the credit reports of each owner",
-        "the property tax assessments of each owner"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: condominium HOAs take on more responsibilities, including maintenance of driveways, shared structures, and roofs.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    }
-  ]
+ "category": "ownership",
+ "questions": [
+  {
+   "id": "ow-001",
+   "category": "ownership",
+   "q": "The most complete form of real property ownership, with unconditional power to sell or leave it to heirs, is called:",
+   "choices": [
+    "An easement",
+    "A fee simple estate",
+    "A life estate",
+    "A long-term leasehold estate"
+   ],
+   "answer": 1,
+   "explanation": "A fee simple estate is the highest and most complete form of ownership: the owner holds the entire property with unconditional power of disposition during life, and it passes to heirs at death.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Fee-simple' — thelawdictionary.org/fee-simple/"
+  },
+  {
+   "id": "ow-002",
+   "category": "ownership",
+   "q": "A life estate ends automatically when:",
+   "choices": [
+    "The mortgage is paid off",
+    "The taxes are paid",
+    "The measuring life ends",
+    "The property is sold"
+   ],
+   "answer": 2,
+   "explanation": "A life estate lasts only while the beneficiary (or other measuring life) lives. It terminates at that person's death, so the holder cannot sell the property outright or pass it to heirs.",
+   "source": "thelawdictionary.org, 'Life Estate' (Bouvier's, public domain) — thelawdictionary.org/life-estate/"
+  },
+  {
+   "id": "ow-003",
+   "category": "ownership",
+   "q": "In a lease, the 'lessor' is the party who:",
+   "choices": [
+    "Conveys the property for a term in exchange for rent",
+    "Receives the right to occupy the property",
+    "Insures the property",
+    "Appraises the property and sets its official market value"
+   ],
+   "answer": 0,
+   "explanation": "The lessor conveys land for life, years, or at will in exchange for rent; the lessee receives it. A lease always conveys less than the lessor's whole interest, otherwise it is an assignment.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
+  },
+  {
+   "id": "ow-004",
+   "category": "ownership",
+   "q": "An easement is best described as:",
+   "choices": [
+    "A type of building permit",
+    "Full ownership of a portion of a neighbor's land",
+    "A right to use another's land for a specific purpose",
+    "A debt that is formally secured by the property itself"
+   ],
+   "answer": 2,
+   "explanation": "An easement is a right held by the owner of one parcel to use another's land for a special purpose, such as a driveway or a water line, without owning that land.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
+  },
+  {
+   "id": "ow-005",
+   "category": "ownership",
+   "q": "In an easement, the parcel that BENEFITS from the right is called the:",
+   "choices": [
+    "Dominant tenement",
+    "Remainder",
+    "Servient tenement",
+    "Fee simple"
+   ],
+   "answer": 0,
+   "explanation": "The land burdened by the easement is the servient tenement; the land it serves is the dominant tenement. The dominant owner's right runs with the benefited land.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Easement' — thelawdictionary.org/easement/"
+  },
+  {
+   "id": "ow-006",
+   "category": "ownership",
+   "q": "A deed, in its ordinary modern meaning, is:",
+   "choices": [
+    "A government tax record",
+    "A type of mortgage",
+    "A written instrument by which one person conveys land to another",
+    "A verbal promise between the parties to sell the land someday"
+   ],
+   "answer": 2,
+   "explanation": "A deed is a written agreement, signed and delivered, by which one person conveys land to another. It is the document that actually transfers ownership.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Deed' — thelawdictionary.org/deed/"
+  },
+  {
+   "id": "ow-007",
+   "category": "ownership",
+   "q": "A quitclaim deed transfers:",
+   "choices": [
+    "A full and complete ownership interest transferred in every case",
+    "A fully guaranteed clear and marketable title",
+    "Whatever interest the grantor may have, with no promise it is valid",
+    "Only mineral rights"
+   ],
+   "answer": 2,
+   "explanation": "A quitclaim passes whatever claim, right, or title the maker may have in the property. The grantor may not actually hold absolute title, and the deed promises nothing about it.",
+   "source": "thelawdictionary.org, 'Quitclaim Deed' (Bouvier's, public domain) — thelawdictionary.org/quitclaim-deed/"
+  },
+  {
+   "id": "ow-008",
+   "category": "ownership",
+   "q": "A tenant who leases an apartment holds which kind of estate?",
+   "choices": [
+    "A leasehold estate",
+    "A remainder estate",
+    "A freehold estate",
+    "Fee simple"
+   ],
+   "answer": 0,
+   "explanation": "A lease creates a leasehold: the right to occupy for a defined term in exchange for rent. The tenant holds no ownership, only the right of use for the lease period.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Lease' — thelawdictionary.org/lease/"
+  },
+  {
+   "id": "ow-009",
+   "category": "ownership",
+   "q": "Two people own a home as joint tenants. When one dies, that owner's share passes:",
+   "choices": [
+    "Into probate for division",
+    "To the state",
+    "To the deceased owner's heirs through the will",
+    "To the surviving joint tenant automatically"
+   ],
+   "answer": 3,
+   "explanation": "Joint tenancy carries the right of survivorship: the last surviving joint tenant retains absolute ownership. The share does not pass through the deceased owner's will.",
+   "source": "thelawdictionary.org, 'Right of Survivorship' — thelawdictionary.org/right-of-survivorship/"
+  },
+  {
+   "id": "ow-010",
+   "category": "ownership",
+   "q": "Tenancy in common differs from joint tenancy mainly because a tenant in common:",
+   "choices": [
+    "Cannot ever sell or transfer their share to anyone else",
+    "Must always own an exactly equal share",
+    "Holds a share that can pass to their own heirs",
+    "Pays no property tax"
+   ],
+   "answer": 2,
+   "explanation": "Tenancy in common is joint ownership in equal or unequal shares, without survivorship: each owner's share belongs to their estate and can pass to their heirs.",
+   "source": "thelawdictionary.org, 'Tenancy in Common' — thelawdictionary.org/tenancy-in-common/"
+  },
+  {
+   "id": "ow-011",
+   "category": "ownership",
+   "q": "A chandelier bolted to the ceiling and sold with the house is an example of a:",
+   "choices": [
+    "Fixture",
+    "Easement",
+    "Chattel",
+    "Emblement"
+   ],
+   "answer": 0,
+   "explanation": "A fixture is personal property (a chattel) that has been physically attached to the real estate so that it becomes part of it, like built-in cabinets or a bolted chandelier, and transfers with the land.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Fixture' — thelawdictionary.org/fixture/"
+  },
+  {
+   "id": "ow-012",
+   "category": "ownership",
+   "q": "An encumbrance on real estate is:",
+   "choices": [
+    "A type of ownership deed",
+    "A third party's right or interest in the land that reduces the owner's value",
+    "A government survey map describing the parcel lines",
+    "An official increase in the property's assessed tax value over time"
+   ],
+   "answer": 1,
+   "explanation": "An encumbrance (incumbrance) is a right or interest in the land held by a third party, such as a lien or easement, that diminishes the owner's estate while ownership still passes.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Incumbrance' — thelawdictionary.org/incumbrance/"
+  },
+  {
+   "id": "ow-013",
+   "category": "ownership",
+   "q": "A lien is best described as:",
+   "choices": [
+    "a right to use a neighbor's land for a footpath or driveway",
+    "the full ownership of land for life only",
+    "a document that transfers title by quitclaim",
+    "a right a creditor has over specific property as security for a debt or duty"
+   ],
+   "answer": 3,
+   "explanation": "Black's Law Dictionary (2nd Ed.): a lien is a qualified right of property that a creditor has in or over specific property of the debtor as security for the debt or charge.",
+   "source": "thelawdictionary.org, 'Lien' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/lien/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-014",
+   "category": "ownership",
+   "q": "A reversion is:",
+   "choices": [
+    "the residue of an estate left in the grantor or heirs when a particular estate ends",
+    "the right of a creditor to seize a home after default",
+    "a payment made by a tenant at lease end",
+    "a boundary line between two parcels"
+   ],
+   "answer": 0,
+   "explanation": "Black's Law Dictionary (2nd Ed.): a reversion is the residue of an estate left by operation of law in the grantor or his heirs on the determination of a particular estate granted.",
+   "source": "thelawdictionary.org, 'Reversion' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/reversion/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-015",
+   "category": "ownership",
+   "q": "An appurtenance is something that:",
+   "choices": [
+    "is removed from land before the sale",
+    "belongs to another thing and passes with it, such as a right of way over land",
+    "is removed from the land before the sale closes and kept by the seller",
+    "is a mortgage lien on the buyer's equity"
+   ],
+   "answer": 1,
+   "explanation": "Black's Law Dictionary (2nd Ed.): an appurtenance belongs to something else, is annexed to a principal thing, and passes as incident to it, as a right of way or other easement to land.",
+   "source": "thelawdictionary.org, 'Appurtenance' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/appurtenance/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-016",
+   "category": "ownership",
+   "q": "In a lease conveyance, the person to whom the lands or tenements are conveyed is called the:",
+   "choices": [
+    "lessor",
+    "grantor",
+    "lessee",
+    "mortgagee"
+   ],
+   "answer": 2,
+   "explanation": "Black's Law Dictionary (2nd Ed.): the person who conveys the lands is the lessor and the person to whom they are conveyed is the lessee.",
+   "source": "thelawdictionary.org, 'Leasehold' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/leasehold/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-017",
+   "category": "ownership",
+   "q": "A homeowners' association (HOA) is typically formed to:",
+   "choices": [
+    "insure the lender against any defects found in the title",
+    "set property tax rates for the county",
+    "record deeds with the state",
+    "manage shared expenses such as landscaping and maintenance in a planned community"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: an HOA is typically formed to manage shared expenses such as landscaping and other maintenance costs for a planned subdivision or organized community.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-018",
+   "category": "ownership",
+   "q": "Compared with a typical HOA, a condominium HOA usually takes on more responsibilities, such as maintaining:",
+   "choices": [
+    "driveways, shared structures, and roofs",
+    "the mortgage balances and payments of each owner in the community",
+    "the credit reports of each owner",
+    "the property tax assessments of each owner"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: condominium HOAs take on more responsibilities, including maintenance of driveways, shared structures, and roofs.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ow-019",
+   "category": "ownership",
+   "q": "A tenant who stays after the lease ends, without the landlord's consent, holds a:",
+   "choices": [
+    "Life estate",
+    "Tenancy for years",
+    "Tenancy at sufferance",
+    "Periodic tenancy"
+   ],
+   "answer": 2,
+   "explanation": "Staying past the end without consent is a tenancy at sufferance; the landlord may evict or accept rent and create a new tenancy.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-020",
+   "category": "ownership",
+   "q": "Which deed gives the buyer the strongest protection from the seller?",
+   "choices": [
+    "Quitclaim deed",
+    "Bargain and sale deed",
+    "Sheriff's deed",
+    "General warranty deed"
+   ],
+   "answer": 3,
+   "explanation": "A general warranty deed warrants title against all defects, even those from before the seller owned it.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-021",
+   "category": "ownership",
+   "q": "A quitclaim deed transfers:",
+   "choices": [
+    "Full title with full warranties",
+    "Whatever interest the grantor has, if any, with no warranties",
+    "Title free of all liens",
+    "Only a life estate"
+   ],
+   "answer": 1,
+   "explanation": "Quitclaim deeds make no promises; they release any claim the grantor may have.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-022",
+   "category": "ownership",
+   "q": "Joint tenants must share which four unities?",
+   "choices": [
+    "Time, interest, taxes, and title",
+    "Title, interest, rent, and possession",
+    "Time, title, interest, and possession",
+    "Time, title, money, and possession"
+   ],
+   "answer": 2,
+   "explanation": "Joint tenancy needs the four unities: same time, same title, equal interest, equal possession. It carries survivorship.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-023",
+   "category": "ownership",
+   "q": "In tenancy in common, each owner:",
+   "choices": [
+    "Must own an equal share",
+    "Owns an undivided share and can leave it to heirs",
+    "Automatically inherits the others' shares",
+    "Cannot sell without all owners agreeing"
+   ],
+   "answer": 1,
+   "explanation": "Tenants in common hold undivided shares, possibly unequal, with no survivorship; shares pass to heirs.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-024",
+   "category": "ownership",
+   "q": "A condominium owner owns:",
+   "choices": [
+    "Shares in a corporation that owns the building",
+    "The land under the whole building alone",
+    "The unit plus an undivided share of the common elements",
+    "Only the airspace, never common areas"
+   ],
+   "answer": 2,
+   "explanation": "Condo ownership is fee simple in the unit plus a shared interest in common elements.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-025",
+   "category": "ownership",
+   "q": "In a cooperative, the buyer receives:",
+   "choices": [
+    "A deed to the unit",
+    "A general warranty deed",
+    "A life estate",
+    "Shares in the corporation and a proprietary lease"
+   ],
+   "answer": 3,
+   "explanation": "Co-op buyers own corporate shares; the proprietary lease gives the right to occupy the unit.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-026",
+   "category": "ownership",
+   "q": "An encumbrance is:",
+   "choices": [
+    "A survey method",
+    "A claim or burden on title that can reduce value or use",
+    "A property tax",
+    "A type of deed"
+   ],
+   "answer": 1,
+   "explanation": "Liens, easements and restrictions are encumbrances: they burden title without owning the property.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-027",
+   "category": "ownership",
+   "q": "A lien is best described as:",
+   "choices": [
+    "A right to cross land",
+    "A zoning rule",
+    "A financial claim against property as security for a debt",
+    "A lease option"
+   ],
+   "answer": 2,
+   "explanation": "A lien secures a debt with the property; unpaid liens can lead to foreclosure.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-028",
+   "category": "ownership",
+   "q": "Which lien is usually paid first at foreclosure?",
+   "choices": [
+    "Mechanic's lien",
+    "Second mortgage",
+    "Judgment lien",
+    "Real estate tax lien"
+   ],
+   "answer": 3,
+   "explanation": "Property tax liens generally have top priority over other liens.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-029",
+   "category": "ownership",
+   "q": "An easement by necessity arises when:",
+   "choices": [
+    "Two owners agree in writing",
+    "Land is landlocked and needs access over a neighbor's land",
+    "Someone uses land openly for years",
+    "A deed mentions a driveway"
+   ],
+   "answer": 1,
+   "explanation": "Courts grant an easement by necessity so landlocked land can be reached.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-030",
+   "category": "ownership",
+   "q": "Adverse possession requires use that is:",
+   "choices": [
+    "Only on weekends",
+    "Secret and occasional",
+    "With the owner's written permission",
+    "Open, notorious, hostile, continuous, and exclusive for the statutory period"
+   ],
+   "answer": 3,
+   "explanation": "Adverse possession needs open, hostile, continuous, exclusive use for the time set by state law.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-031",
+   "category": "ownership",
+   "q": "Riparian rights concern:",
+   "choices": [
+    "Airspace above a building",
+    "Mineral deposits",
+    "Land bordering flowing water like a river or stream",
+    "Land bordering a lake or ocean"
+   ],
+   "answer": 2,
+   "explanation": "Riparian rights attach to land along flowing water; littoral rights border still water.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-032",
+   "category": "ownership",
+   "q": "The bundle of rights in real property includes the right to:",
+   "choices": [
+    "Only possess and use",
+    "Change zoning at will",
+    "Possess, use, exclude, enjoy, and dispose",
+    "Tax neighbors"
+   ],
+   "answer": 2,
+   "explanation": "Ownership is a bundle: possession, control/use, exclusion, enjoyment, and disposition.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-033",
+   "category": "ownership",
+   "q": "A fixture is:",
+   "choices": [
+    "Any movable furniture",
+    "A temporary decoration",
+    "A tenant's trade sign only",
+    "Personal property attached so it becomes part of the real property"
+   ],
+   "answer": 3,
+   "explanation": "Attachment, adaptation and intent decide if an item is a fixture that stays with the property.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-034",
+   "category": "ownership",
+   "q": "Trade fixtures installed by a tenant:",
+   "choices": [
+    "Usually remain the tenant's property and can be removed",
+    "Always become the landlord's",
+    "Can never be removed",
+    "Become real property at once"
+   ],
+   "answer": 0,
+   "explanation": "Trade fixtures used in a business stay personal property if removed without damage before lease end.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-035",
+   "category": "ownership",
+   "q": "Eminent domain is the power to:",
+   "choices": [
+    "Take private property for public use with just compensation",
+    "Evict tenants without cause",
+    "Tax property",
+    "Zone land"
+   ],
+   "answer": 0,
+   "explanation": "Government may take property for public use but must pay just compensation.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-036",
+   "category": "ownership",
+   "q": "Police power allows government to:",
+   "choices": [
+    "Cancel deeds",
+    "Regulate land use for health, safety, and welfare, such as zoning",
+    "Take land without payment",
+    "Set private sale prices"
+   ],
+   "answer": 1,
+   "explanation": "Zoning and building codes come from police power, not eminent domain.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-037",
+   "category": "ownership",
+   "q": "Escheat happens when:",
+   "choices": [
+    "A mortgage is paid off",
+    "An owner dies with no heirs and no will, so property passes to the state",
+    "A lease expires",
+    "Taxes are unpaid for one month"
+   ],
+   "answer": 1,
+   "explanation": "With no heirs or will, property escheats to the state.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-038",
+   "category": "ownership",
+   "q": "A remainder interest goes to:",
+   "choices": [
+    "The lender after foreclosure",
+    "The grantor after a life estate",
+    "The tenant after a lease",
+    "A third person after a life estate ends"
+   ],
+   "answer": 3,
+   "explanation": "If it returns to the grantor it is a reversion; to a third person, a remainder.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-039",
+   "category": "ownership",
+   "q": "Severance means:",
+   "choices": [
+    "Turning real property into personal property, like cutting timber",
+    "Ending a lease",
+    "Splitting a lot in two",
+    "Dividing joint tenancy shares"
+   ],
+   "answer": 0,
+   "explanation": "Severance detaches part of the realty, making it personal property. Accession is the reverse.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-040",
+   "category": "ownership",
+   "q": "Which is personal property?",
+   "choices": [
+    "The land",
+    "A movable refrigerator not built in",
+    "The house",
+    "A built-in oven"
+   ],
+   "answer": 1,
+   "explanation": "Movable items are personal property (chattels); land and attached structures are real property.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-041",
+   "category": "ownership",
+   "q": "Community property states treat property bought during marriage as:",
+   "choices": [
+    "Separate property always",
+    "Owned only by the buyer",
+    "Owned by the state",
+    "Owned equally by both spouses"
+   ],
+   "answer": 3,
+   "explanation": "In community property states, marital acquisitions belong equally to both spouses.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-042",
+   "category": "ownership",
+   "q": "A homestead exemption mainly:",
+   "choices": [
+    "Stops foreclosure by the mortgage lender",
+    "Protects part of home equity from some creditors and may cut taxes",
+    "Transfers title to children",
+    "Removes all liens"
+   ],
+   "answer": 1,
+   "explanation": "Homestead laws shield a set amount of equity and often reduce property taxes.",
+   "source": "Original study question; standard real estate principles (ownership and estates)"
+  }
+ ]
 }

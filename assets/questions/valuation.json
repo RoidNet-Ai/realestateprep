@@ -1,257 +1,593 @@
 {
-  "category": "valuation",
-  "questions": [
-    {
-      "id": "vf-001",
-      "category": "valuation",
-      "q": "The loan-to-value ratio (LTV) compares:",
-      "choices": [
-        "The purchase price to the annual property tax",
-        "The tenant's monthly rent payment to their monthly gross income",
-        "The amount financed to the appraised value of the property",
-        "Two interest rates"
-      ],
-      "answer": 2,
-      "explanation": "LTV compares the amount you are financing with the appraised value of the property. A larger down payment means a lower LTV, which usually gets better loan terms.",
-      "source": "CFPB: What is a loan-to-value ratio? — consumerfinance.gov/ask-cfpb/what-is-a-loan-to-value-ratio-and-how-does-it-relate-to-my-costs-en-121/"
-    },
-    {
-      "id": "vf-002",
-      "category": "valuation",
-      "q": "Home equity equals:",
-      "choices": [
-        "Current property value minus the remaining mortgage",
-        "The original down payment made at the time of purchase",
-        "The original purchase price of the property",
-        "The annual tax bill"
-      ],
-      "answer": 0,
-      "explanation": "Equity is what your property is currently worth minus the amount of any existing mortgage on it. It grows as you pay down the loan and as the value rises.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-003",
-      "category": "valuation",
-      "q": "A mortgage escrow account is used to:",
-      "choices": [
-        "Store the deed",
-        "Invest the borrower's spare funds in stocks and bonds for growth",
-        "Pay the buyer's agent commission at the closing table",
-        "Pay property taxes and homeowner's insurance from your monthly payment"
-      ],
-      "answer": 3,
-      "explanation": "The lender sets up an escrow account and a portion of each monthly payment goes into it to pay property-related expenses like property taxes and homeowner's insurance.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-004",
-      "category": "valuation",
-      "q": "With a fixed-rate mortgage, the interest rate:",
-      "choices": [
-        "Adjusts every year following the stock market index",
-        "Is set at loan origination and does not change during the term",
-        "Is set by the seller",
-        "Adjusts upward or downward once every calendar year of the term"
-      ],
-      "answer": 1,
-      "explanation": "A fixed-rate mortgage's interest rate is set when you take out the loan and stays the same for the whole term, so the principal and interest payment is predictable.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-005",
-      "category": "valuation",
-      "q": "With an adjustable-rate mortgage (ARM), the interest rate:",
-      "choices": [
-        "Can change over time in relation to an index interest rate",
-        "Is set by the buyer",
-        "Is locked in forever and can never rise above its starting level",
-        "Is always lower than fixed rates"
-      ],
-      "answer": 0,
-      "explanation": "An ARM's rate can change, usually tied to an index rate. Payments may start lower than a fixed-rate loan but both the rate and the monthly payment can increase substantially.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-006",
-      "category": "valuation",
-      "q": "In a 5/1 ARM, the '5' and the '1' mean:",
-      "choices": [
-        "5 years with the initial fixed rate, then adjustments every 1 year",
-        "5 payments due each calendar year on a single shared loan",
-        "5 percent down payment with 1 percent lender fees",
-        "5 lenders, 1 borrower"
-      ],
-      "answer": 0,
-      "explanation": "In a 5/1 ARM the initial rate stays fixed for five years, and the '1' is how often the rate adjusts after that: once per year. Common fixed periods are 3, 5, 7 and 10 years.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-007",
-      "category": "valuation",
-      "q": "Why is a loan's APR usually higher than its interest rate?",
-      "choices": [
-        "APR is simply another name for the note's base interest rate",
-        "APR also includes the annual property taxes paid",
-        "APR is set by the seller",
-        "APR also reflects points, broker fees, and other loan charges"
-      ],
-      "answer": 3,
-      "explanation": "APR is a broader measure of borrowing cost: it reflects the interest rate plus points, mortgage broker fees, and other charges you pay to get the loan.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-008",
-      "category": "valuation",
-      "q": "Amortization means:",
-      "choices": [
-        "Refinancing the loan with a brand new lender every single year",
-        "Renting instead of buying",
-        "Paying off a loan with regular payments so the balance decreases",
-        "Making interest-only payments for the entire term"
-      ],
-      "answer": 2,
-      "explanation": "Amortizing loans are paid off with regular payments over time so the amount owed decreases with each payment. Loans that do not fully amortize leave a balance due at the end.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-009",
-      "category": "valuation",
-      "q": "Negative amortization happens when:",
-      "choices": [
-        "Taxes go unpaid",
-        "The rate is fixed",
-        "Payments are less than the interest due, so the balance grows",
-        "The home itself steadily loses its market value over a long time"
-      ],
-      "answer": 2,
-      "explanation": "If a payment is smaller than the interest due that month, the unpaid interest is added to the loan, so the mortgage balance grows instead of shrinking.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-010",
-      "category": "valuation",
-      "q": "A home appraisal provides:",
-      "choices": [
-        "An independent written opinion of the property's value",
-        "A zoning variance approved by the local planning department board",
-        "A legally binding guarantee of the final sale price",
-        "A home warranty"
-      ],
-      "answer": 0,
-      "explanation": "An appraisal is a written document giving an independent assessment of what a property is worth, describing what makes it valuable and often comparing it with nearby properties.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-011",
-      "category": "valuation",
-      "q": "The Closing Disclosure is:",
-      "choices": [
-        "The recorded deed that transfers the property title",
-        "The agent's marketing flyer",
-        "An optional one-page summary the lender may skip entirely if busy",
-        "A required five-page form with final loan terms, payments, and costs"
-      ],
-      "answer": 3,
-      "explanation": "The Closing Disclosure is a required five-page form giving the final details of the selected mortgage: loan terms, projected monthly payments, and all fees and costs.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "vf-012",
-      "category": "valuation",
-      "q": "One discount point on a mortgage equals:",
-      "choices": [
-        "One percent of the home's agreed purchase price",
-        "One dollar",
-        "One month of interest",
-        "One percent of the loan amount"
-      ],
-      "answer": 3,
-      "explanation": "One point equals one percent of the loan amount, paid at closing. On a $100,000 loan, one point is $1,000.",
-      "source": "CFPB: Lender credits and points — consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/"
-    },
-    {
-      "id": "vf-013",
-      "category": "valuation",
-      "q": "The four basic elements of a monthly mortgage payment, known as PITI, are:",
-      "choices": [
-        "price, income, title, and inspection",
-        "points, interest, taxes, and interest rate caps",
-        "principal, index, term, and insurance",
-        "principal, interest, taxes, and insurance"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: Principal, Interest, Taxes, and Insurance, known as PITI, are the four basic elements of a monthly mortgage payment.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "vf-014",
-      "category": "valuation",
-      "q": "Private mortgage insurance (PMI) may be required on a conventional loan when:",
-      "choices": [
-        "the down payment is less than 20 percent of the property value",
-        "the borrower chooses a fixed-rate loan rather than an ARM",
-        "the home is a new construction only",
-        "the down payment is more than 20 percent"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: you might be required to pay PMI if your down payment is less than 20 percent of the property value and you have a conventional loan; it benefits the lender.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "vf-015",
-      "category": "valuation",
-      "q": "A prepayment penalty is a fee some lenders charge if you:",
-      "choices": [
-        "make your payments on time every month",
-        "pay off all or part of your mortgage early",
-        "refinance after the third business day",
-        "buy owner's title insurance"
-      ],
-      "answer": 1,
-      "explanation": "CFPB: a prepayment penalty is a fee some lenders charge if you pay off all or part of your mortgage early; not all mortgages have one.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "vf-016",
-      "category": "valuation",
-      "q": "On an adjustable-rate mortgage, the margin is:",
-      "choices": [
-        "the maximum rate increase allowed in any single year",
-        "the first interest-only period",
-        "the number of percentage points the lender adds to the index to set your rate",
-        "the total interest paid over the loan life"
-      ],
-      "answer": 2,
-      "explanation": "CFPB: the margin is the number of percentage points added to the index by the lender to set your ARM rate after the initial period; it is set in the loan agreement and does not change after closing.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "vf-017",
-      "category": "valuation",
-      "q": "A lifetime adjustment cap on an ARM determines:",
-      "choices": [
-        "how much the rate can increase in the first month only",
-        "how many years the loan can last",
-        "how much the lender may charge in origination fees",
-        "how much the interest rate can increase in total over the life of the loan"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: a lifetime adjustment cap determines how much the interest rate can increase in total over the life of the loan; for example, a 5 percent cap means the rate can never be five points above the initial rate.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "vf-018",
-      "category": "valuation",
-      "q": "A balloon loan has:",
-      "choices": [
-        "a larger-than-usual one-time payment, typically at the end of the loan term",
-        "a rate that never changes",
-        "payments that are always lower each month",
-        "a down payment of exactly 20 percent"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: a balloon loan has a larger-than-usual, one-time payment, typically at the end of the term. If you cannot pay it you might have to refinance, sell your home, or face foreclosure.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    }
-  ]
+ "category": "valuation",
+ "questions": [
+  {
+   "id": "vf-001",
+   "category": "valuation",
+   "q": "The loan-to-value ratio (LTV) compares:",
+   "choices": [
+    "The purchase price to the annual property tax",
+    "The tenant's monthly rent payment to their monthly gross income",
+    "The amount financed to the appraised value of the property",
+    "Two interest rates"
+   ],
+   "answer": 2,
+   "explanation": "LTV compares the amount you are financing with the appraised value of the property. A larger down payment means a lower LTV, which usually gets better loan terms.",
+   "source": "CFPB: What is a loan-to-value ratio? — consumerfinance.gov/ask-cfpb/what-is-a-loan-to-value-ratio-and-how-does-it-relate-to-my-costs-en-121/"
+  },
+  {
+   "id": "vf-002",
+   "category": "valuation",
+   "q": "Home equity equals:",
+   "choices": [
+    "Current property value minus the remaining mortgage",
+    "The original down payment made at the time of purchase",
+    "The original purchase price of the property",
+    "The annual tax bill"
+   ],
+   "answer": 0,
+   "explanation": "Equity is what your property is currently worth minus the amount of any existing mortgage on it. It grows as you pay down the loan and as the value rises.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-003",
+   "category": "valuation",
+   "q": "A mortgage escrow account is used to:",
+   "choices": [
+    "Store the deed",
+    "Invest the borrower's spare funds in stocks and bonds for growth",
+    "Pay the buyer's agent commission at the closing table",
+    "Pay property taxes and homeowner's insurance from your monthly payment"
+   ],
+   "answer": 3,
+   "explanation": "The lender sets up an escrow account and a portion of each monthly payment goes into it to pay property-related expenses like property taxes and homeowner's insurance.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-004",
+   "category": "valuation",
+   "q": "With a fixed-rate mortgage, the interest rate:",
+   "choices": [
+    "Adjusts every year following the stock market index",
+    "Is set at loan origination and does not change during the term",
+    "Is set by the seller",
+    "Adjusts upward or downward once every calendar year of the term"
+   ],
+   "answer": 1,
+   "explanation": "A fixed-rate mortgage's interest rate is set when you take out the loan and stays the same for the whole term, so the principal and interest payment is predictable.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-005",
+   "category": "valuation",
+   "q": "With an adjustable-rate mortgage (ARM), the interest rate:",
+   "choices": [
+    "Can change over time in relation to an index interest rate",
+    "Is set by the buyer",
+    "Is locked in forever and can never rise above its starting level",
+    "Is always lower than fixed rates"
+   ],
+   "answer": 0,
+   "explanation": "An ARM's rate can change, usually tied to an index rate. Payments may start lower than a fixed-rate loan but both the rate and the monthly payment can increase substantially.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-006",
+   "category": "valuation",
+   "q": "In a 5/1 ARM, the '5' and the '1' mean:",
+   "choices": [
+    "5 years with the initial fixed rate, then adjustments every 1 year",
+    "5 payments due each calendar year on a single shared loan",
+    "5 percent down payment with 1 percent lender fees",
+    "5 lenders, 1 borrower"
+   ],
+   "answer": 0,
+   "explanation": "In a 5/1 ARM the initial rate stays fixed for five years, and the '1' is how often the rate adjusts after that: once per year. Common fixed periods are 3, 5, 7 and 10 years.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-007",
+   "category": "valuation",
+   "q": "Why is a loan's APR usually higher than its interest rate?",
+   "choices": [
+    "APR is simply another name for the note's base interest rate",
+    "APR also includes the annual property taxes paid",
+    "APR is set by the seller",
+    "APR also reflects points, broker fees, and other loan charges"
+   ],
+   "answer": 3,
+   "explanation": "APR is a broader measure of borrowing cost: it reflects the interest rate plus points, mortgage broker fees, and other charges you pay to get the loan.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-008",
+   "category": "valuation",
+   "q": "Amortization means:",
+   "choices": [
+    "Refinancing the loan with a brand new lender every single year",
+    "Renting instead of buying",
+    "Paying off a loan with regular payments so the balance decreases",
+    "Making interest-only payments for the entire term"
+   ],
+   "answer": 2,
+   "explanation": "Amortizing loans are paid off with regular payments over time so the amount owed decreases with each payment. Loans that do not fully amortize leave a balance due at the end.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-009",
+   "category": "valuation",
+   "q": "Negative amortization happens when:",
+   "choices": [
+    "Taxes go unpaid",
+    "The rate is fixed",
+    "Payments are less than the interest due, so the balance grows",
+    "The home itself steadily loses its market value over a long time"
+   ],
+   "answer": 2,
+   "explanation": "If a payment is smaller than the interest due that month, the unpaid interest is added to the loan, so the mortgage balance grows instead of shrinking.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-010",
+   "category": "valuation",
+   "q": "A home appraisal provides:",
+   "choices": [
+    "An independent written opinion of the property's value",
+    "A zoning variance approved by the local planning department board",
+    "A legally binding guarantee of the final sale price",
+    "A home warranty"
+   ],
+   "answer": 0,
+   "explanation": "An appraisal is a written document giving an independent assessment of what a property is worth, describing what makes it valuable and often comparing it with nearby properties.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-011",
+   "category": "valuation",
+   "q": "The Closing Disclosure is:",
+   "choices": [
+    "The recorded deed that transfers the property title",
+    "The agent's marketing flyer",
+    "An optional one-page summary the lender may skip entirely if busy",
+    "A required five-page form with final loan terms, payments, and costs"
+   ],
+   "answer": 3,
+   "explanation": "The Closing Disclosure is a required five-page form giving the final details of the selected mortgage: loan terms, projected monthly payments, and all fees and costs.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "vf-012",
+   "category": "valuation",
+   "q": "One discount point on a mortgage equals:",
+   "choices": [
+    "One percent of the home's agreed purchase price",
+    "One dollar",
+    "One month of interest",
+    "One percent of the loan amount"
+   ],
+   "answer": 3,
+   "explanation": "One point equals one percent of the loan amount, paid at closing. On a $100,000 loan, one point is $1,000.",
+   "source": "CFPB: Lender credits and points — consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/"
+  },
+  {
+   "id": "vf-013",
+   "category": "valuation",
+   "q": "The four basic elements of a monthly mortgage payment, known as PITI, are:",
+   "choices": [
+    "price, income, title, and inspection",
+    "points, interest, taxes, and interest rate caps",
+    "principal, index, term, and insurance",
+    "principal, interest, taxes, and insurance"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: Principal, Interest, Taxes, and Insurance, known as PITI, are the four basic elements of a monthly mortgage payment.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-014",
+   "category": "valuation",
+   "q": "Private mortgage insurance (PMI) may be required on a conventional loan when:",
+   "choices": [
+    "the down payment is less than 20 percent of the property value",
+    "the borrower chooses a fixed-rate loan rather than an ARM",
+    "the home is a new construction only",
+    "the down payment is more than 20 percent"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: you might be required to pay PMI if your down payment is less than 20 percent of the property value and you have a conventional loan; it benefits the lender.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-015",
+   "category": "valuation",
+   "q": "A prepayment penalty is a fee some lenders charge if you:",
+   "choices": [
+    "make your payments on time every month",
+    "pay off all or part of your mortgage early",
+    "refinance after the third business day",
+    "buy owner's title insurance"
+   ],
+   "answer": 1,
+   "explanation": "CFPB: a prepayment penalty is a fee some lenders charge if you pay off all or part of your mortgage early; not all mortgages have one.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-016",
+   "category": "valuation",
+   "q": "On an adjustable-rate mortgage, the margin is:",
+   "choices": [
+    "the maximum rate increase allowed in any single year",
+    "the first interest-only period",
+    "the number of percentage points the lender adds to the index to set your rate",
+    "the total interest paid over the loan life"
+   ],
+   "answer": 2,
+   "explanation": "CFPB: the margin is the number of percentage points added to the index by the lender to set your ARM rate after the initial period; it is set in the loan agreement and does not change after closing.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-017",
+   "category": "valuation",
+   "q": "A lifetime adjustment cap on an ARM determines:",
+   "choices": [
+    "how much the rate can increase in the first month only",
+    "how many years the loan can last",
+    "how much the lender may charge in origination fees",
+    "how much the interest rate can increase in total over the life of the loan"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: a lifetime adjustment cap determines how much the interest rate can increase in total over the life of the loan; for example, a 5 percent cap means the rate can never be five points above the initial rate.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-018",
+   "category": "valuation",
+   "q": "A balloon loan has:",
+   "choices": [
+    "a larger-than-usual one-time payment, typically at the end of the loan term",
+    "a rate that never changes",
+    "payments that are always lower each month",
+    "a down payment of exactly 20 percent"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: a balloon loan has a larger-than-usual, one-time payment, typically at the end of the term. If you cannot pay it you might have to refinance, sell your home, or face foreclosure.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "vf-019",
+   "category": "valuation",
+   "q": "The sales comparison approach is best for:",
+   "choices": [
+    "A new hospital",
+    "Single-family homes with recent comparable sales",
+    "Land with no sales",
+    "A rental tower with no sales"
+   ],
+   "answer": 1,
+   "explanation": "Comparable sales drive value for typical homes.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-020",
+   "category": "valuation",
+   "q": "The cost approach is most useful for:",
+   "choices": [
+    "Vacant lots only",
+    "Condos in a big complex",
+    "Old rental homes",
+    "New or special-purpose buildings with few comparables"
+   ],
+   "answer": 3,
+   "explanation": "Cost approach: land value plus replacement cost minus depreciation.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-021",
+   "category": "valuation",
+   "q": "The income approach values property based on:",
+   "choices": [
+    "Tax assessment",
+    "Replacement cost",
+    "The income it produces, using capitalization",
+    "Recent sales only"
+   ],
+   "answer": 2,
+   "explanation": "Investors buy income; value = net operating income / cap rate.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-022",
+   "category": "valuation",
+   "q": "Depreciation in appraisal means:",
+   "choices": [
+    "Loss in value from wear, outdated design, or outside factors",
+    "A tax deduction only",
+    "Loan paydown",
+    "Price increase"
+   ],
+   "answer": 0,
+   "explanation": "Physical, functional, and external obsolescence reduce value.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-023",
+   "category": "valuation",
+   "q": "Functional obsolescence is loss from:",
+   "choices": [
+    "A leaking roof",
+    "Normal wear",
+    "Outdated design or features, like one bathroom in a big house",
+    "A new highway nearby"
+   ],
+   "answer": 2,
+   "explanation": "Design flaws cause functional obsolescence; some are curable, some not.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-024",
+   "category": "valuation",
+   "q": "External obsolescence comes from:",
+   "choices": [
+    "Poor layout",
+    "Old plumbing",
+    "Worn carpet",
+    "Factors outside the property, like a nearby landfill"
+   ],
+   "answer": 3,
+   "explanation": "Off-site influences cause external (economic) obsolescence, usually incurable.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-025",
+   "category": "valuation",
+   "q": "A cap rate is:",
+   "choices": [
+    "Tax rate",
+    "Net operating income divided by value",
+    "Rent divided by price only",
+    "Interest rate on a loan"
+   ],
+   "answer": 1,
+   "explanation": "Cap rate = NOI / value. Higher cap rate usually means higher risk or lower price.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-026",
+   "category": "valuation",
+   "q": "Gross rent multiplier (GRM) equals:",
+   "choices": [
+    "NOI divided by value",
+    "Sale price divided by gross rent",
+    "Rent divided by expenses",
+    "Price divided by taxes"
+   ],
+   "answer": 1,
+   "explanation": "GRM compares price to gross rent for quick rental estimates.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-027",
+   "category": "valuation",
+   "q": "Reconciliation in appraisal means:",
+   "choices": [
+    "Weighing the approaches to reach one final value opinion",
+    "Averaging all numbers equally",
+    "Checking the loan",
+    "Recording the deed"
+   ],
+   "answer": 0,
+   "explanation": "The appraiser weighs each approach by data quality, not a simple average.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-028",
+   "category": "valuation",
+   "q": "An appraisal is:",
+   "choices": [
+    "A guarantee of sale price",
+    "A tax bill",
+    "A home inspection",
+    "An opinion of value by a licensed appraiser"
+   ],
+   "answer": 3,
+   "explanation": "Appraisals are opinions at a point in time, not guarantees.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-029",
+   "category": "valuation",
+   "q": "A CMA (comparative market analysis) is prepared by:",
+   "choices": [
+    "A licensed appraiser only",
+    "A broker or agent to help set a listing price",
+    "The lender",
+    "The tax assessor"
+   ],
+   "answer": 1,
+   "explanation": "Agents do CMAs; they must not call them appraisals unless licensed.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-030",
+   "category": "valuation",
+   "q": "Highest and best use is the use that is:",
+   "choices": [
+    "The current use always",
+    "Whatever the owner wants",
+    "Legal, physically possible, financially feasible, and most profitable",
+    "The most expensive use"
+   ],
+   "answer": 2,
+   "explanation": "All four tests must pass for highest and best use.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-031",
+   "category": "valuation",
+   "q": "FHA loans are:",
+   "choices": [
+    "Never require a down payment",
+    "Made directly by the government",
+    "Insured by the Federal Housing Administration, made by approved lenders",
+    "Only for veterans"
+   ],
+   "answer": 2,
+   "explanation": "FHA insures loans; lenders make them. Low down payments are allowed.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-032",
+   "category": "valuation",
+   "q": "VA loans are available to:",
+   "choices": [
+    "Only first-time buyers",
+    "Eligible veterans and service members, often with no down payment",
+    "Anyone",
+    "Only rural buyers"
+   ],
+   "answer": 1,
+   "explanation": "VA guarantees loans for eligible veterans; no down payment is common.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-033",
+   "category": "valuation",
+   "q": "PMI (private mortgage insurance) is usually required when:",
+   "choices": [
+    "The home is a condo",
+    "The buyer pays cash",
+    "A conventional loan down payment is under 20%",
+    "The loan is VA"
+   ],
+   "answer": 2,
+   "explanation": "PMI protects the lender and can drop when equity reaches about 20%.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-034",
+   "category": "valuation",
+   "q": "Points on a loan are:",
+   "choices": [
+    "Late fees",
+    "A credit score",
+    "Taxes",
+    "Prepaid interest; 1 point equals 1% of the loan amount"
+   ],
+   "answer": 3,
+   "explanation": "Discount points buy a lower rate; origination points pay the lender.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-035",
+   "category": "valuation",
+   "q": "An adjustable-rate mortgage (ARM) has:",
+   "choices": [
+    "A rate that can change after an initial period, based on an index plus margin",
+    "Payments that never change",
+    "No interest",
+    "A fixed rate forever"
+   ],
+   "answer": 0,
+   "explanation": "ARM rates adjust with caps limiting how much they can move.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-036",
+   "category": "valuation",
+   "q": "A balloon mortgage has:",
+   "choices": [
+    "No final payment",
+    "A rate that balloons",
+    "Smaller payments then one large final payment",
+    "Only interest forever"
+   ],
+   "answer": 2,
+   "explanation": "Balloon loans end with a lump sum, often needing refinance or sale.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-037",
+   "category": "valuation",
+   "q": "Amortization means:",
+   "choices": [
+    "Paying only interest",
+    "A tax write-off",
+    "Appraising value",
+    "Paying a loan down through regular payments of principal and interest"
+   ],
+   "answer": 3,
+   "explanation": "Each payment covers interest first, then principal; the balance falls over time.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-038",
+   "category": "valuation",
+   "q": "Negative amortization happens when:",
+   "choices": [
+    "Rates drop",
+    "Payments do not cover interest, so the balance grows",
+    "Taxes rise",
+    "The balance falls fast"
+   ],
+   "answer": 1,
+   "explanation": "Unpaid interest is added to the balance, increasing the debt.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-039",
+   "category": "valuation",
+   "q": "A prepayment penalty:",
+   "choices": [
+    "Is required by law",
+    "Lowers the rate always",
+    "Charges the borrower for paying the loan off early",
+    "Rewards early payment"
+   ],
+   "answer": 2,
+   "explanation": "Some loans penalize early payoff; many consumer mortgages do not.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-040",
+   "category": "valuation",
+   "q": "Debt-to-income ratio compares:",
+   "choices": [
+    "Rent to price",
+    "Monthly debt payments to gross monthly income",
+    "Taxes to income only",
+    "Loan to value"
+   ],
+   "answer": 1,
+   "explanation": "Lenders use DTI to judge if the borrower can afford payments.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-041",
+   "category": "valuation",
+   "q": "A bridge loan is:",
+   "choices": [
+    "Short-term financing until long-term funds or a sale arrive",
+    "A government grant",
+    "A loan for bridges only",
+    "A 30-year fixed loan"
+   ],
+   "answer": 0,
+   "explanation": "Bridge loans cover gaps, often between buying and selling.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-042",
+   "category": "valuation",
+   "q": "Seller financing means:",
+   "choices": [
+    "No deed changes hands ever",
+    "The buyer pays cash",
+    "The seller acts as lender and the buyer pays over time",
+    "The bank pays the seller"
+   ],
+   "answer": 2,
+   "explanation": "The seller carries a note; title and lien terms are set in the contract.",
+   "source": "Original study question; standard appraisal and mortgage finance principles"
+  }
+ ]
 }

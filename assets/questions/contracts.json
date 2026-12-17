@@ -1,257 +1,593 @@
 {
-  "category": "contracts",
-  "questions": [
-    {
-      "id": "ca-001",
-      "category": "contracts",
-      "q": "At its core, a legally binding contract is:",
-      "choices": [
-        "A spoken handshake agreement between two longtime friends",
-        "Any written document signed by both sides",
-        "An agreement, upon sufficient consideration, to do or not do something",
-        "A notarized letter"
-      ],
-      "answer": 2,
-      "explanation": "The classic definition: an agreement, upon sufficient consideration, to do or not to do a particular thing. Consideration and agreement are the heart of every enforceable contract.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Contract' — thelawdictionary.org/contract/"
-    },
-    {
-      "id": "ca-002",
-      "category": "contracts",
-      "q": "In contract law, 'consideration' means:",
-      "choices": [
-        "Polite and respectful behavior between the two parties",
-        "The length of the contract",
-        "Something of value given as the inducement for a promise",
-        "A routine court filing fee paid later"
-      ],
-      "answer": 2,
-      "explanation": "Consideration is a benefit conferred or a burden suffered as the inducement for a promise: money, property, a service, or a promise. Without it, a bare promise is usually unenforceable.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Consideration' — thelawdictionary.org/consideration/"
-    },
-    {
-      "id": "ca-003",
-      "category": "contracts",
-      "q": "The statute of frauds affects real estate contracts by requiring them to be:",
-      "choices": [
-        "Recorded on video with two adult witnesses",
-        "Approved by a court first",
-        "Signed in blood",
-        "In writing and properly executed"
-      ],
-      "answer": 3,
-      "explanation": "The statute of frauds requires certain contracts, including real estate agreements, to be in writing and properly executed to prevent perjury and fraud. Oral land deals generally cannot be enforced.",
-      "source": "thelawdictionary.org, 'Statute of Frauds' (Bouvier's, public domain) — thelawdictionary.org/statute-of-frauds/"
-    },
-    {
-      "id": "ca-004",
-      "category": "contracts",
-      "q": "Earnest money in a home purchase is:",
-      "choices": [
-        "The down payment itself",
-        "The agent's full commission paid up front",
-        "A mandatory government transfer tax on the sale",
-        "A good-faith deposit by the buyer on a signed contract"
-      ],
-      "answer": 3,
-      "explanation": "Earnest money is a deposit the buyer pays to show good faith on a signed purchase contract. It is held by the seller or a third party, may be applied to closing costs or the down payment, and can be forfeited if the buyer does not perform in good faith.",
-      "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
-    },
-    {
-      "id": "ca-005",
-      "category": "contracts",
-      "q": "When a court orders a breaching party to carry out the contract's exact terms, that remedy is called:",
-      "choices": [
-        "Arbitration",
-        "Specific performance",
-        "Liquidated money damages awarded",
-        "Rescission"
-      ],
-      "answer": 1,
-      "explanation": "Specific performance is a mandatory court order requiring a party to fulfill its contractual obligations according to the exact terms of the contract, common in real estate because every parcel is unique.",
-      "source": "thelawdictionary.org, 'Specific Performance' — thelawdictionary.org/specific-performance/"
-    },
-    {
-      "id": "ca-006",
-      "category": "contracts",
-      "q": "In a real estate brokerage relationship, the 'agent' is the person who:",
-      "choices": [
-        "Lends the purchase money for the transaction",
-        "Represents and acts for another under the agency agreement",
-        "The person who sets the loan's interest rate for the buyer",
-        "Inspects the title"
-      ],
-      "answer": 1,
-      "explanation": "An agent is one who represents and acts for another (the principal) under the contract of agency. A real estate agent acts for the buyer or seller who engaged them.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Agent' — thelawdictionary.org/agent/"
-    },
-    {
-      "id": "ca-007",
-      "category": "contracts",
-      "q": "The difference between a void and a voidable contract is that a voidable contract:",
-      "choices": [
-        "Can never be enforced by anyone at all, ever",
-        "Is automatically invalid because it has no consideration at all",
-        "Must be in writing",
-        "Is binding unless the party with the defect chooses to void it"
-      ],
-      "answer": 3,
-      "explanation": "A void contract is so defective nothing can cure it. A voidable one has a defect that can be cured by the act or confirmation of the party who could take advantage of it, so it stands until that party rejects it.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Voidable' — thelawdictionary.org/voidable/"
-    },
-    {
-      "id": "ca-008",
-      "category": "contracts",
-      "q": "A real estate option gives the buyer:",
-      "choices": [
-        "Free and unlimited use of the property for as long as desired",
-        "An obligation to buy at any price",
-        "A guaranteed loan",
-        "A paid-for right to buy within an agreed period at a fixed price"
-      ],
-      "answer": 3,
-      "explanation": "An option is a privilege the holder paid for: the right, but not the obligation, to buy a specified property within an agreed period at a fixed price. The owner must sell if the option is exercised.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Option' — thelawdictionary.org/option/"
-    },
-    {
-      "id": "ca-009",
-      "category": "contracts",
-      "q": "A fiduciary relationship between agent and client is built on:",
-      "choices": [
-        "A government-issued license and nothing more at all",
-        "Trust and confidence, with duties owed to the client",
-        "Personal friendship",
-        "Equal bargaining power between the parties only"
-      ],
-      "answer": 1,
-      "explanation": "A fiduciary holds a position of trust and confidence and exercises rights and powers for the benefit of another. An agent owes the client scrupulous good faith and candor.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Fiduciary' — thelawdictionary.org/fiduciary/"
-    },
-    {
-      "id": "ca-010",
-      "category": "contracts",
-      "q": "A purchase contract signed last week but not yet closed is best described as:",
-      "choices": [
-        "Rescinded",
-        "Executed",
-        "Void",
-        "Executory"
-      ],
-      "answer": 3,
-      "explanation": "An executory contract is one that remains to be carried out: important performances are still due, like closing the sale. Once all terms are performed, the contract is executed.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Executory' — thelawdictionary.org/executory/"
-    },
-    {
-      "id": "ca-011",
-      "category": "contracts",
-      "q": "In contract law, an 'offer' is:",
-      "choices": [
-        "A court order",
-        "A binding contract the moment it is spoken",
-        "A type of deed recorded with the county recorder's office",
-        "A proposal presented for acceptance or rejection"
-      ],
-      "answer": 3,
-      "explanation": "An offer presents something for acceptance or rejection. Only when it is accepted does it become part of a binding agreement; until then the offeror's proposal alone binds no one.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Offer' — thelawdictionary.org/offer/"
-    },
-    {
-      "id": "ca-012",
-      "category": "contracts",
-      "q": "A bilateral contract is one in which:",
-      "choices": [
-        "The government must approve it",
-        "A contract in which only one of the parties makes any promise",
-        "Both parties are bound to obligations toward each other",
-        "It covers exactly two properties"
-      ],
-      "answer": 2,
-      "explanation": "In a bilateral contract both parties exchange promises and are bound reciprocally, like a sale where one must deliver the property and the other must pay the price. A unilateral contract has a promise from only one side.",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Bilateral Contract' — thelawdictionary.org/bilateral-contract/"
-    },
-    {
-      "id": "ca-013",
-      "category": "contracts",
-      "q": "Rescission of a contract means the contract is:",
-      "choices": [
-        "extended automatically for one more year with the same terms",
-        "canceled, annulled, or abrogated by the parties or one of them",
-        "transferred to a new buyer without consent",
-        "enforced by a court exactly as written"
-      ],
-      "answer": 1,
-      "explanation": "Rescission is the act of rescinding: the contract is canceled, annulled, or abrogated by the parties, or one of them.",
-      "source": "thelawdictionary.org, 'Rescission' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/rescission/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ca-014",
-      "category": "contracts",
-      "q": "A power of attorney is a written instrument:",
-      "choices": [
-        "that transfers ownership of land by itself",
-        "that guarantees a loan to the lender only",
-        "authorizing a person to act as the agent or attorney of the person granting it",
-        "that fixes the price of a home for every future buyer"
-      ],
-      "answer": 2,
-      "explanation": "A power of attorney is a written authority for a person to act as the agent or attorney of the person who grants it.",
-      "source": "thelawdictionary.org, 'Power of Attorney' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/power-of-attorney/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ca-015",
-      "category": "contracts",
-      "q": "Who may hold earnest money while a home sale is pending?",
-      "choices": [
-        "Only the buyer's lender, which holds it as loan collateral",
-        "Only a county tax office",
-        "Only the buyer personally",
-        "The seller or a third party such as a real estate agent or title company"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: earnest money is a deposit held by a seller or a third party like a real estate agent or title company.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ca-016",
-      "category": "contracts",
-      "q": "If a buyer's contract is terminated for a permissible reason, the earnest money is:",
-      "choices": [
-        "returned to the buyer",
-        "always kept by the seller",
-        "paid to the real estate agent",
-        "split equally between buyer and seller"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: if the home sale closes, earnest money may be applied to closing costs or the down payment; if the contract is terminated for a permissible reason, it is returned to the buyer.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ca-017",
-      "category": "contracts",
-      "q": "Under a loan assumption, the buyer:",
-      "choices": [
-        "receives a brand-new loan at a new interest rate and term",
-        "takes over the seller's mortgage balance on the original loan terms",
-        "pays the seller's loan off in full at closing",
-        "becomes a co-signer on a second mortgage"
-      ],
-      "answer": 1,
-      "explanation": "CFPB: in a loan assumption the buyer takes over the remaining balance of the seller's mortgage on the original terms, and usually must qualify through a review of credit and income.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "ca-018",
-      "category": "contracts",
-      "q": "Seller financing is a loan that:",
-      "choices": [
-        "a government agency guarantees to the seller",
-        "a title company makes to the lender",
-        "the seller of the home makes to the buyer",
-        "the buyer makes to the real estate agent"
-      ],
-      "answer": 2,
-      "explanation": "CFPB defines seller financing as a loan that the seller of your home makes to you.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    }
-  ]
+ "category": "contracts",
+ "questions": [
+  {
+   "id": "ca-001",
+   "category": "contracts",
+   "q": "At its core, a legally binding contract is:",
+   "choices": [
+    "A spoken handshake agreement between two longtime friends",
+    "Any written document signed by both sides",
+    "An agreement, upon sufficient consideration, to do or not do something",
+    "A notarized letter"
+   ],
+   "answer": 2,
+   "explanation": "The classic definition: an agreement, upon sufficient consideration, to do or not to do a particular thing. Consideration and agreement are the heart of every enforceable contract.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Contract' — thelawdictionary.org/contract/"
+  },
+  {
+   "id": "ca-002",
+   "category": "contracts",
+   "q": "In contract law, 'consideration' means:",
+   "choices": [
+    "Polite and respectful behavior between the two parties",
+    "The length of the contract",
+    "Something of value given as the inducement for a promise",
+    "A routine court filing fee paid later"
+   ],
+   "answer": 2,
+   "explanation": "Consideration is a benefit conferred or a burden suffered as the inducement for a promise: money, property, a service, or a promise. Without it, a bare promise is usually unenforceable.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Consideration' — thelawdictionary.org/consideration/"
+  },
+  {
+   "id": "ca-003",
+   "category": "contracts",
+   "q": "The statute of frauds affects real estate contracts by requiring them to be:",
+   "choices": [
+    "Recorded on video with two adult witnesses",
+    "Approved by a court first",
+    "Signed in blood",
+    "In writing and properly executed"
+   ],
+   "answer": 3,
+   "explanation": "The statute of frauds requires certain contracts, including real estate agreements, to be in writing and properly executed to prevent perjury and fraud. Oral land deals generally cannot be enforced.",
+   "source": "thelawdictionary.org, 'Statute of Frauds' (Bouvier's, public domain) — thelawdictionary.org/statute-of-frauds/"
+  },
+  {
+   "id": "ca-004",
+   "category": "contracts",
+   "q": "Earnest money in a home purchase is:",
+   "choices": [
+    "The down payment itself",
+    "The agent's full commission paid up front",
+    "A mandatory government transfer tax on the sale",
+    "A good-faith deposit by the buyer on a signed contract"
+   ],
+   "answer": 3,
+   "explanation": "Earnest money is a deposit the buyer pays to show good faith on a signed purchase contract. It is held by the seller or a third party, may be applied to closing costs or the down payment, and can be forfeited if the buyer does not perform in good faith.",
+   "source": "CFPB: Mortgages key terms — consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+  },
+  {
+   "id": "ca-005",
+   "category": "contracts",
+   "q": "When a court orders a breaching party to carry out the contract's exact terms, that remedy is called:",
+   "choices": [
+    "Arbitration",
+    "Specific performance",
+    "Liquidated money damages awarded",
+    "Rescission"
+   ],
+   "answer": 1,
+   "explanation": "Specific performance is a mandatory court order requiring a party to fulfill its contractual obligations according to the exact terms of the contract, common in real estate because every parcel is unique.",
+   "source": "thelawdictionary.org, 'Specific Performance' — thelawdictionary.org/specific-performance/"
+  },
+  {
+   "id": "ca-006",
+   "category": "contracts",
+   "q": "In a real estate brokerage relationship, the 'agent' is the person who:",
+   "choices": [
+    "Lends the purchase money for the transaction",
+    "Represents and acts for another under the agency agreement",
+    "The person who sets the loan's interest rate for the buyer",
+    "Inspects the title"
+   ],
+   "answer": 1,
+   "explanation": "An agent is one who represents and acts for another (the principal) under the contract of agency. A real estate agent acts for the buyer or seller who engaged them.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Agent' — thelawdictionary.org/agent/"
+  },
+  {
+   "id": "ca-007",
+   "category": "contracts",
+   "q": "The difference between a void and a voidable contract is that a voidable contract:",
+   "choices": [
+    "Can never be enforced by anyone at all, ever",
+    "Is automatically invalid because it has no consideration at all",
+    "Must be in writing",
+    "Is binding unless the party with the defect chooses to void it"
+   ],
+   "answer": 3,
+   "explanation": "A void contract is so defective nothing can cure it. A voidable one has a defect that can be cured by the act or confirmation of the party who could take advantage of it, so it stands until that party rejects it.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Voidable' — thelawdictionary.org/voidable/"
+  },
+  {
+   "id": "ca-008",
+   "category": "contracts",
+   "q": "A real estate option gives the buyer:",
+   "choices": [
+    "Free and unlimited use of the property for as long as desired",
+    "An obligation to buy at any price",
+    "A guaranteed loan",
+    "A paid-for right to buy within an agreed period at a fixed price"
+   ],
+   "answer": 3,
+   "explanation": "An option is a privilege the holder paid for: the right, but not the obligation, to buy a specified property within an agreed period at a fixed price. The owner must sell if the option is exercised.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Option' — thelawdictionary.org/option/"
+  },
+  {
+   "id": "ca-009",
+   "category": "contracts",
+   "q": "A fiduciary relationship between agent and client is built on:",
+   "choices": [
+    "A government-issued license and nothing more at all",
+    "Trust and confidence, with duties owed to the client",
+    "Personal friendship",
+    "Equal bargaining power between the parties only"
+   ],
+   "answer": 1,
+   "explanation": "A fiduciary holds a position of trust and confidence and exercises rights and powers for the benefit of another. An agent owes the client scrupulous good faith and candor.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Fiduciary' — thelawdictionary.org/fiduciary/"
+  },
+  {
+   "id": "ca-010",
+   "category": "contracts",
+   "q": "A purchase contract signed last week but not yet closed is best described as:",
+   "choices": [
+    "Rescinded",
+    "Executed",
+    "Void",
+    "Executory"
+   ],
+   "answer": 3,
+   "explanation": "An executory contract is one that remains to be carried out: important performances are still due, like closing the sale. Once all terms are performed, the contract is executed.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Executory' — thelawdictionary.org/executory/"
+  },
+  {
+   "id": "ca-011",
+   "category": "contracts",
+   "q": "In contract law, an 'offer' is:",
+   "choices": [
+    "A court order",
+    "A binding contract the moment it is spoken",
+    "A type of deed recorded with the county recorder's office",
+    "A proposal presented for acceptance or rejection"
+   ],
+   "answer": 3,
+   "explanation": "An offer presents something for acceptance or rejection. Only when it is accepted does it become part of a binding agreement; until then the offeror's proposal alone binds no one.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Offer' — thelawdictionary.org/offer/"
+  },
+  {
+   "id": "ca-012",
+   "category": "contracts",
+   "q": "A bilateral contract is one in which:",
+   "choices": [
+    "The government must approve it",
+    "A contract in which only one of the parties makes any promise",
+    "Both parties are bound to obligations toward each other",
+    "It covers exactly two properties"
+   ],
+   "answer": 2,
+   "explanation": "In a bilateral contract both parties exchange promises and are bound reciprocally, like a sale where one must deliver the property and the other must pay the price. A unilateral contract has a promise from only one side.",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Bilateral Contract' — thelawdictionary.org/bilateral-contract/"
+  },
+  {
+   "id": "ca-013",
+   "category": "contracts",
+   "q": "Rescission of a contract means the contract is:",
+   "choices": [
+    "extended automatically for one more year with the same terms",
+    "canceled, annulled, or abrogated by the parties or one of them",
+    "transferred to a new buyer without consent",
+    "enforced by a court exactly as written"
+   ],
+   "answer": 1,
+   "explanation": "Rescission is the act of rescinding: the contract is canceled, annulled, or abrogated by the parties, or one of them.",
+   "source": "thelawdictionary.org, 'Rescission' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/rescission/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-014",
+   "category": "contracts",
+   "q": "A power of attorney is a written instrument:",
+   "choices": [
+    "that transfers ownership of land by itself",
+    "that guarantees a loan to the lender only",
+    "authorizing a person to act as the agent or attorney of the person granting it",
+    "that fixes the price of a home for every future buyer"
+   ],
+   "answer": 2,
+   "explanation": "A power of attorney is a written authority for a person to act as the agent or attorney of the person who grants it.",
+   "source": "thelawdictionary.org, 'Power of Attorney' (Black's Law Dictionary 2nd Ed., public domain) - thelawdictionary.org/power-of-attorney/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-015",
+   "category": "contracts",
+   "q": "Who may hold earnest money while a home sale is pending?",
+   "choices": [
+    "Only the buyer's lender, which holds it as loan collateral",
+    "Only a county tax office",
+    "Only the buyer personally",
+    "The seller or a third party such as a real estate agent or title company"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: earnest money is a deposit held by a seller or a third party like a real estate agent or title company.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-016",
+   "category": "contracts",
+   "q": "If a buyer's contract is terminated for a permissible reason, the earnest money is:",
+   "choices": [
+    "returned to the buyer",
+    "always kept by the seller",
+    "paid to the real estate agent",
+    "split equally between buyer and seller"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: if the home sale closes, earnest money may be applied to closing costs or the down payment; if the contract is terminated for a permissible reason, it is returned to the buyer.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-017",
+   "category": "contracts",
+   "q": "Under a loan assumption, the buyer:",
+   "choices": [
+    "receives a brand-new loan at a new interest rate and term",
+    "takes over the seller's mortgage balance on the original loan terms",
+    "pays the seller's loan off in full at closing",
+    "becomes a co-signer on a second mortgage"
+   ],
+   "answer": 1,
+   "explanation": "CFPB: in a loan assumption the buyer takes over the remaining balance of the seller's mortgage on the original terms, and usually must qualify through a review of credit and income.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-018",
+   "category": "contracts",
+   "q": "Seller financing is a loan that:",
+   "choices": [
+    "a government agency guarantees to the seller",
+    "a title company makes to the lender",
+    "the seller of the home makes to the buyer",
+    "the buyer makes to the real estate agent"
+   ],
+   "answer": 2,
+   "explanation": "CFPB defines seller financing as a loan that the seller of your home makes to you.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "ca-019",
+   "category": "contracts",
+   "q": "The essential elements of a valid contract include:",
+   "choices": [
+    "Notarization and recording",
+    "Offer, acceptance, consideration, capacity, and legal purpose",
+    "Only a signature",
+    "A witness and a seal"
+   ],
+   "answer": 1,
+   "explanation": "A valid contract needs competent parties, mutual agreement, consideration, and a lawful object.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-020",
+   "category": "contracts",
+   "q": "An option contract gives the optionee:",
+   "choices": [
+    "A lease for life",
+    "A duty to buy at once",
+    "Ownership today",
+    "The right, but not the duty, to buy within a set time"
+   ],
+   "answer": 3,
+   "explanation": "An option is a unilateral contract: the seller must sell if the buyer chooses in time.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-021",
+   "category": "contracts",
+   "q": "Earnest money is:",
+   "choices": [
+    "A good-faith deposit showing the buyer is serious",
+    "The broker's commission",
+    "Rent in advance",
+    "A tax payment"
+   ],
+   "answer": 0,
+   "explanation": "Earnest money shows good faith; it is usually held in escrow until closing.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-022",
+   "category": "contracts",
+   "q": "A listing where only one broker is paid, even if the owner sells, is:",
+   "choices": [
+    "An exclusive right-to-sell listing",
+    "An open listing",
+    "An exclusive agency listing",
+    "A net listing"
+   ],
+   "answer": 0,
+   "explanation": "Exclusive right-to-sell pays the broker no matter who finds the buyer.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-023",
+   "category": "contracts",
+   "q": "In an open listing, the owner:",
+   "choices": [
+    "Cannot sell it personally",
+    "Must pay every broker",
+    "Gives one broker all rights",
+    "Can list with many brokers and pays only the one who sells"
+   ],
+   "answer": 3,
+   "explanation": "Open listings are non-exclusive; only the procuring broker earns a commission.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-024",
+   "category": "contracts",
+   "q": "A net listing, illegal in many states, pays the broker:",
+   "choices": [
+    "A flat fee",
+    "Everything above a net amount the seller wants",
+    "A percent of price",
+    "Nothing"
+   ],
+   "answer": 1,
+   "explanation": "Net listings invite abuse, so many states ban or restrict them.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-025",
+   "category": "contracts",
+   "q": "Fiduciary duties owed by an agent include:",
+   "choices": [
+    "Guaranteeing the sale price",
+    "Only loyalty",
+    "Tax advice and legal advice",
+    "Obedience, loyalty, disclosure, confidentiality, accounting, and reasonable care"
+   ],
+   "answer": 3,
+   "explanation": "Remember OLD CAR: obedience, loyalty, disclosure, confidentiality, accounting, reasonable care.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-026",
+   "category": "contracts",
+   "q": "Dual agency means:",
+   "choices": [
+    "One broker represents both buyer and seller, usually needing written consent",
+    "The agent buys the property",
+    "Two brokers share one listing",
+    "The seller acts as agent"
+   ],
+   "answer": 0,
+   "explanation": "Dual agency limits full loyalty to either side, so states require informed written consent.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-027",
+   "category": "contracts",
+   "q": "A material fact is:",
+   "choices": [
+    "The seller's favorite color",
+    "Any rumor",
+    "A fact that could affect a party's decision or the property's value",
+    "Only the price"
+   ],
+   "answer": 2,
+   "explanation": "Agents must disclose known material facts, such as defects or flooding history.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-028",
+   "category": "contracts",
+   "q": "Puffing is:",
+   "choices": [
+    "A false statement of fact",
+    "A written warranty",
+    "Exaggerated opinion, like 'the prettiest home on the street'",
+    "Hiding a defect"
+   ],
+   "answer": 2,
+   "explanation": "Puffing is opinion and usually legal; false statements of fact are misrepresentation.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-029",
+   "category": "contracts",
+   "q": "A contract signed under duress is generally:",
+   "choices": [
+    "Fully valid",
+    "Void from the start in all cases",
+    "Voidable by the victim",
+    "Enforceable only by the other party"
+   ],
+   "answer": 2,
+   "explanation": "Duress or undue influence makes a contract voidable by the pressured party.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-030",
+   "category": "contracts",
+   "q": "A void contract is:",
+   "choices": [
+    "Valid until cancelled",
+    "Enforceable by one side",
+    "Not a contract at all and unenforceable",
+    "Valid if recorded"
+   ],
+   "answer": 2,
+   "explanation": "Illegal purpose or missing essentials can make a contract void.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-031",
+   "category": "contracts",
+   "q": "Novation means:",
+   "choices": [
+    "Replacing an old contract or party with a new one, releasing the old party",
+    "Recording a deed",
+    "Adding a co-signer only",
+    "Extending a deadline"
+   ],
+   "answer": 0,
+   "explanation": "Novation substitutes a new obligation or party and discharges the original.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-032",
+   "category": "contracts",
+   "q": "Assignment of a contract:",
+   "choices": [
+    "Ends the contract",
+    "Always releases the assignor",
+    "Needs a new deed",
+    "Transfers rights to another, but the assignor may stay liable unless released"
+   ],
+   "answer": 3,
+   "explanation": "Assignment moves rights; duties and liability may remain without a novation.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-033",
+   "category": "contracts",
+   "q": "The statute of frauds requires real estate sale contracts to be:",
+   "choices": [
+    "In writing to be enforceable",
+    "Oral only",
+    "Notarized",
+    "Recorded"
+   ],
+   "answer": 0,
+   "explanation": "Land sale contracts must be written and signed to be enforceable in court.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-034",
+   "category": "contracts",
+   "q": "Specific performance is a remedy where the court:",
+   "choices": [
+    "Orders a party to complete the contract, common for unique land",
+    "Cancels the contract",
+    "Sets a new price",
+    "Awards only money"
+   ],
+   "answer": 0,
+   "explanation": "Because land is unique, buyers often win specific performance instead of damages.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-035",
+   "category": "contracts",
+   "q": "Liquidated damages are:",
+   "choices": [
+    "An amount agreed in advance, often the earnest money kept on default",
+    "Interest on a loan",
+    "Court-awarded punishment",
+    "A tax penalty"
+   ],
+   "answer": 0,
+   "explanation": "The contract can set damages ahead of time, such as forfeiting earnest money.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-036",
+   "category": "contracts",
+   "q": "A contingency in a purchase contract:",
+   "choices": [
+    "Removes all deadlines",
+    "Raises the price",
+    "Makes the deal depend on an event, like financing or inspection",
+    "Guarantees closing"
+   ],
+   "answer": 2,
+   "explanation": "If the contingency fails and is not waived, the buyer can usually exit with the deposit.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-037",
+   "category": "contracts",
+   "q": "Agency is created by:",
+   "choices": [
+    "Paying earnest money",
+    "Only by a court",
+    "Express agreement, implied conduct, or ratification",
+    "Only by recording"
+   ],
+   "answer": 2,
+   "explanation": "Agency can be express, implied by actions, or ratified after the fact.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-038",
+   "category": "contracts",
+   "q": "A buyer broker agreement should state:",
+   "choices": [
+    "The buyer's tax return",
+    "A guaranteed home price",
+    "Services, compensation, duration, and how the broker is paid",
+    "The seller's mortgage balance"
+   ],
+   "answer": 2,
+   "explanation": "Written buyer agreements clarify duties, term, and pay before touring homes.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-039",
+   "category": "contracts",
+   "q": "Commingling is:",
+   "choices": [
+    "Mixing client funds with the broker's own money, which is illegal",
+    "Paying commission",
+    "Sharing a listing",
+    "Holding funds in escrow"
+   ],
+   "answer": 0,
+   "explanation": "Client money must stay in a trust/escrow account, never mixed with personal funds.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-040",
+   "category": "contracts",
+   "q": "Conversion is:",
+   "choices": [
+    "Refinancing a loan",
+    "Changing a listing type",
+    "Turning a condo into rentals",
+    "Using client funds for the broker's own purposes"
+   ],
+   "answer": 3,
+   "explanation": "Conversion is misusing trust funds and can cost a license.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-041",
+   "category": "contracts",
+   "q": "A subagency relationship makes the subagent owe duties to:",
+   "choices": [
+    "The principal of the listing broker",
+    "Only the buyer",
+    "The lender",
+    "No one"
+   ],
+   "answer": 0,
+   "explanation": "Subagents act for the listing broker's principal and owe that principal fiduciary duties.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-042",
+   "category": "contracts",
+   "q": "When a listing expires, the broker:",
+   "choices": [
+    "Can renew it alone",
+    "Must stop marketing and cannot claim commission unless a protection clause applies",
+    "Owns the property",
+    "Keeps selling forever"
+   ],
+   "answer": 1,
+   "explanation": "Expired listings end authority; protection clauses may cover buyers introduced during the term.",
+   "source": "Original study question; standard real estate principles (contracts and agency)"
+  }
+ ]
 }
