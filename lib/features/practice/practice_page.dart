@@ -13,6 +13,8 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/config/app_config.dart';
 import '../quiz/session.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/house_art.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
 class PracticePage extends ConsumerWidget {
@@ -22,14 +24,56 @@ class PracticePage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr('practiceTitle'))),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: EdgeInsets.zero,
         children: [
-          const _SmartModes(),
-          const NativeAdTile(),
+          Container(
+            color: AppColors.emeraldDeep,
+            child: SafeArea(
+              bottom: false,
+              child: Stack(
+                children: [
+                  const Positioned.fill(child: BlueprintArt(height: 120)),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          context.tr('practiceTitle'),
+                          style: const TextStyle(
+                            color: AppColors.ivory,
+                            fontSize: 26,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(height: 4),
+                        Text(
+                          context.tr('roomsSub'),
+                          style: const TextStyle(
+                              color: AppColors.ivory, fontSize: 15),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const Padding(
+            padding: EdgeInsets.fromLTRB(16, 14, 16, 0),
+            child: _SmartModes(),
+          ),
+          const Padding(
+            padding: EdgeInsets.symmetric(horizontal: 16),
+            child: NativeAdTile(),
+          ),
           const SizedBox(height: 8),
-          for (final c in cats) _PracticeTile(category: c),
+          for (var i = 0; i < cats.length; i++)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
+              child: _PracticeTile(category: cats[i], index: i),
+            ),
         ],
       ),
     );
@@ -37,8 +81,9 @@ class PracticePage extends ConsumerWidget {
 }
 
 class _PracticeTile extends ConsumerWidget {
-  const _PracticeTile({required this.category});
+  const _PracticeTile({required this.category, required this.index});
   final QuizCategory category;
+  final int index;
 
   void _start(
     BuildContext context,
@@ -95,7 +140,12 @@ class _PracticeTile extends ConsumerWidget {
     final answered = questions.where((q) => progress.attempts.containsKey(q.id)).length;
 
     return Card(
-      child: ExpansionTile(
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          FacadeArt(variant: index, height: 64),
+          ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
           context.tr('practiceTileSub', {
@@ -168,6 +218,8 @@ class _PracticeTile extends ConsumerWidget {
                   label: Text(context.tr('watchAdUnlock')),
                 ),
             ],
+          ),
+        ],
           ),
         ],
       ),

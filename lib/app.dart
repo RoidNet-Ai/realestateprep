@@ -191,16 +191,16 @@ class _ShellState extends State<_Shell> {
               shell.goBranch(i, initialLocation: i == shell.currentIndex),
           destinations: [
             NavigationDestination(
-                icon: const Icon(Icons.home_outlined),
-                selectedIcon: const Icon(Icons.home),
+                icon: const Icon(Icons.vpn_key_outlined),
+                selectedIcon: const Icon(Icons.vpn_key),
                 label: context.tr('tabHome')),
             NavigationDestination(
-                icon: const Icon(Icons.school_outlined),
-                selectedIcon: const Icon(Icons.school),
+                icon: const Icon(Icons.door_front_door_outlined),
+                selectedIcon: const Icon(Icons.door_front_door),
                 label: context.tr('tabPractice')),
             NavigationDestination(
-                icon: const Icon(Icons.timer_outlined),
-                selectedIcon: const Icon(Icons.timer),
+                icon: const Icon(Icons.assignment_turned_in_outlined),
+                selectedIcon: const Icon(Icons.assignment_turned_in),
                 label: context.tr('tabExam')),
             NavigationDestination(
                 icon: const Icon(Icons.replay_outlined),

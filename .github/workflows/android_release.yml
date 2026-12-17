@@ -68,4 +68,4 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           pip install --quiet telethon
-          python3 .github/scripts/send_apk_telegram.py "realestateprep-v${VERSION}.apk" "🚀 realestateprep v${VERSION} — 294 questions, 106 free, 5 ad formats (test ads until AdMob app is created). For Muhammad test."
+          python3 .github/scripts/send_apk_telegram.py "realestateprep-v${VERSION}.apk" "🚀 realestateprep v${VERSION} — NEW house-tour identity (emerald/gold/ivory, blueprint, rooms, golden key). 294 questions, 106 free, 5 ad formats. For Muhammad test."

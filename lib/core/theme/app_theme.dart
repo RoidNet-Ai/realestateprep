@@ -1,22 +1,33 @@
 import 'package:material_ui/material_ui.dart';
 
-/// Semantic colors. The raw brand constants are brightness-agnostic;
-/// anything drawn as text or an icon MUST go through [AppColors.correct],
-/// [AppColors.wrong] or [AppColors.warning], which return a shade that
-/// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
+/// Identity: a house tour. Deep emerald + gold + ivory, blueprint plans,
+/// arched doors. Deliberately NOT a seeded generic scheme: the palette and
+/// shapes below are hand-picked so this app never looks like its siblings.
+///
+/// Raw brand constants are brightness-agnostic; anything drawn as text or
+/// an icon MUST go through [AppColors.correct], [AppColors.wrong] or
+/// [AppColors.warning], which meet WCAG AA (>= 4.5:1) on both themes.
 class AppColors {
-  static const Color seed = Color(0xFF0B4F5C); // deep teal, matches the icon
-  static const Color gold = Color(0xFFF2B84B); // icon gold accent
+  static const Color emeraldDeep = Color(0xFF063B2E); // header / blueprint bg
+  static const Color emerald = Color(0xFF0A5C44); // primary
+  static const Color emeraldSoft = Color(0xFFDCEDE3); // container tint
+  static const Color gold = Color(0xFFC9A227); // key / roof / accents
+  static const Color goldBright = Color(0xFFE3B341);
+  static const Color ivory = Color(0xFFF7F1E3); // light background
+  static const Color ivoryCard = Color(0xFFFFFBF0);
+  static const Color ink = Color(0xFF1C2A24); // text on ivory
+  static const Color nightBg = Color(0xFF0B1F19); // dark background
+  static const Color nightCard = Color(0xFF143128);
 
-  // Light-theme shades: AA on surface (#F7F9FE) and cards.
-  static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
-  static const Color _wrongLight = Color(0xFFB3261E); //   6.2:1 / 5.6:1
-  static const Color _warningLight = Color(0xFF7A4E00); // 6.8:1 / 6.1:1
+  // Back-compat names used across the app.
+  static const Color seed = emerald;
 
-  // Dark-theme shades: AA on dark surface and cards.
-  static const Color _correctDark = Color(0xFF7BD89B); // 10.7:1
-  static const Color _wrongDark = Color(0xFFF2B8B5); //   10.8:1
-  static const Color _warningDark = Color(0xFFF2C66D); // 11.5:1
+  static const Color _correctLight = Color(0xFF1B7340);
+  static const Color _wrongLight = Color(0xFFB3261E);
+  static const Color _warningLight = Color(0xFF7A4E00);
+  static const Color _correctDark = Color(0xFF7BD89B);
+  static const Color _wrongDark = Color(0xFFF2B8B5);
+  static const Color _warningDark = Color(0xFFF2C66D);
 
   static bool _isLight(BuildContext context) =>
       Theme.of(context).brightness == Brightness.light;
@@ -28,34 +39,134 @@ class AppColors {
   static Color warning(BuildContext context) =>
       _isLight(context) ? _warningLight : _warningDark;
 
-  /// Translucent fill behind a correct/wrong choice tile. Alpha only,
-  /// drawn under regular onSurface text, so it carries no contrast duty.
   static Color correctFill(BuildContext context) =>
       correct(context).withValues(alpha: 0.12);
   static Color wrongFill(BuildContext context) =>
       wrong(context).withValues(alpha: 0.12);
 }
 
+/// The "deed" card shape: two generous corners, two tight ones, like a
+/// folded property deed. Used for cards across the app.
+const deedShape = RoundedRectangleBorder(
+  borderRadius: BorderRadius.only(
+    topLeft: Radius.circular(26),
+    topRight: Radius.circular(8),
+    bottomLeft: Radius.circular(8),
+    bottomRight: Radius.circular(26),
+  ),
+);
+
 class AppTheme {
   static ThemeData build(Brightness brightness) {
-    final scheme = ColorScheme.fromSeed(
-      seedColor: AppColors.seed,
-      brightness: brightness,
-    );
+    final light = brightness == Brightness.light;
+    final scheme = light
+        ? const ColorScheme.light(
+            primary: AppColors.emerald,
+            onPrimary: AppColors.ivory,
+            primaryContainer: AppColors.emeraldSoft,
+            onPrimaryContainer: AppColors.emeraldDeep,
+            secondary: AppColors.gold,
+            onSecondary: AppColors.ink,
+            secondaryContainer: Color(0xFFF3E3B3),
+            onSecondaryContainer: Color(0xFF5C4700),
+            surface: AppColors.ivory,
+            onSurface: AppColors.ink,
+            surfaceContainerHighest: Color(0xFFEFE6D2),
+            surfaceContainerLow: AppColors.ivoryCard,
+            outline: Color(0xFF8AA294),
+            error: Color(0xFFB3261E),
+          )
+        : const ColorScheme.dark(
+            primary: Color(0xFF7BD8B0),
+            onPrimary: AppColors.emeraldDeep,
+            primaryContainer: AppColors.emerald,
+            onPrimaryContainer: AppColors.ivory,
+            secondary: AppColors.goldBright,
+            onSecondary: AppColors.ink,
+            secondaryContainer: Color(0xFF5C4700),
+            onSecondaryContainer: Color(0xFFF3E3B3),
+            surface: AppColors.nightBg,
+            onSurface: AppColors.ivory,
+            surfaceContainerHighest: AppColors.nightCard,
+            surfaceContainerLow: AppColors.nightCard,
+            outline: Color(0xFF5E7A6C),
+            error: Color(0xFFF2B8B5),
+          );
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      scaffoldBackgroundColor: scheme.surface,
       cardTheme: CardThemeData(
         elevation: 0,
         margin: EdgeInsets.zero,
-        color: scheme.surfaceContainerHighest.withValues(alpha: 0.5),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        color: light ? AppColors.ivoryCard : AppColors.nightCard,
+        shape: deedShape.copyWith(
+          side: BorderSide(
+            color: light
+                ? AppColors.gold.withValues(alpha: 0.45)
+                : AppColors.gold.withValues(alpha: 0.30),
+            width: 1.2,
+          ),
+        ),
       ),
-      appBarTheme: const AppBarTheme(centerTitle: false),
+      appBarTheme: AppBarTheme(
+        centerTitle: false,
+        backgroundColor: scheme.surface,
+        foregroundColor: scheme.onSurface,
+        elevation: 0,
+        titleTextStyle: TextStyle(
+          fontSize: 22,
+          fontWeight: FontWeight.bold,
+          color: scheme.onSurface,
+        ),
+      ),
+      navigationBarTheme: NavigationBarThemeData(
+        backgroundColor:
+            light ? AppColors.ivoryCard : AppColors.emeraldDeep,
+        indicatorColor: AppColors.gold.withValues(alpha: 0.35),
+        labelTextStyle: WidgetStatePropertyAll(
+          TextStyle(
+            fontSize: 12,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface,
+          ),
+        ),
+        iconTheme: WidgetStateProperty.resolveWith(
+          (states) => IconThemeData(
+            color: states.contains(WidgetState.selected)
+                ? (light ? AppColors.emerald : AppColors.goldBright)
+                : scheme.onSurface.withValues(alpha: 0.65),
+          ),
+        ),
+      ),
+      filledButtonTheme: FilledButtonThemeData(
+        style: FilledButton.styleFrom(
+          backgroundColor: light ? AppColors.emerald : AppColors.goldBright,
+          foregroundColor: light ? AppColors.ivory : AppColors.ink,
+          textStyle:
+              const TextStyle(fontSize: 18, fontWeight: FontWeight.bold),
+          padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 14),
+          shape: const RoundedRectangleBorder(
+            borderRadius: BorderRadius.only(
+              topLeft: Radius.circular(18),
+              topRight: Radius.circular(18),
+              bottomLeft: Radius.circular(6),
+              bottomRight: Radius.circular(6),
+            ),
+          ),
+        ),
+      ),
+      chipTheme: ChipThemeData(
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+      ),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(
+        color: AppColors.gold,
+        linearTrackColor: Color(0xFFE4D9BE),
+      ),
       // Large, bold, easy-to-read type: one clear step per screen.
       textTheme: TextTheme(
         headlineSmall: TextStyle(
-            fontSize: 26,
+            fontSize: 27,
             fontWeight: FontWeight.bold,
             color: scheme.onSurface),
         titleLarge: TextStyle(
@@ -68,9 +179,6 @@ class AppTheme {
             color: scheme.onSurface),
         bodyLarge: TextStyle(fontSize: 18, color: scheme.onSurface),
         bodyMedium: TextStyle(fontSize: 16, color: scheme.onSurface),
-      ),
-      chipTheme: ChipThemeData(
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
       ),
     );
   }
