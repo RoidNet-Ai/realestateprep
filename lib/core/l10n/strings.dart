@@ -225,15 +225,18 @@ class Strings {
       'disclaimerBody':
           'Real Estate Exam Prep contains original practice questions written by RoidNet for '
           'real estate license exam preparation: ownership, contracts and agency, fair housing '
-          'and law, valuation and finance, and real estate math. Every question is original '
-          'and carries a citable public source, including HUD, the DOJ, the EPA, the CFPB '
-          'and public-domain law dictionaries.\n\n'
+          'and law, valuation and finance, and real estate math. Every question is original. '
+          'Most carry a citable public source, including HUD, the DOJ, the EPA, the CFPB '
+          'and public-domain law dictionaries; the rest are worked examples or general '
+          'national principles, and are labelled as such instead of being given a source '
+          'they do not have.\n\n'
           'These are NOT official questions of any state licensing exam, and no one outside '
           'the exam providers knows the real items. Real estate law and licensing rules vary '
           'by state and change over time: verify the current rules with your state regulator. '
           'Nothing here is legal or financial advice.\n\n'
           'This app is not affiliated with or endorsed by any state real estate commission or '
-          'exam vendor. Every question shows its source so you can verify it yourself.',
+          'exam vendor. Every question shows its source, or says plainly that it is a worked '
+          'example, so you can check it yourself.',
       'disclaimerAccept': 'I understand',
 
       // Misc
