@@ -6,10 +6,10 @@ UI in English and Arabic.
 
 ## Content
 
-- 124 original questions in 7 sections (17-18 each): Ownership & Rights,
+- 294 original questions in 7 sections (41-44 each): Ownership & Rights,
   Contracts & Agency, Fair Housing & Law, Valuation & Finance, Real Estate
   Math, RESPA & Settlement, Title & Land Description. 4 choices, worked explanation and a citable public source on every
-  question; explanations translated to Arabic.
+  question; Arabic explanations for the first 124; newer items show English until translated.
 
 - Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 41 of 124 questions (33.1%), under the 40% test cap.
 
@@ -41,4 +41,22 @@ metadata en-US + iOS text, AdMob and RevenueCat placeholders
 (pro_weekly / pro_monthly / pro_yearly / pro_lifetime).
 
 Disclaimer in-app: state law varies; not legal or financial advice.
-Bank is 124 questions; further growth is queued.
+Bank is 294 questions; further growth is queued (rivals carry 600+).
+
+## Monetization and status (2026-12-17, v1.1.0+2)
+
+- Free: 35% of every section, capped at 100 (106 of 294 open), lock and
+  free counts shown, fail-closed, paywall once after onboarding,
+  closing it shows the discount offer, closing that goes home.
+  Rewarded video opens +10 questions in a section.
+- Products: pro_weekly $3.99, pro_monthly $8.99, pro_yearly $34.99,
+  pro_yearly_discount $24.99, pro_lifetime $49.99,
+  pro_lifetime_discount $39.99. RevenueCat project proje4979ff6 with
+  both apps, 12 products, entitlement pro, offerings default + welcome.
+  No Play or App Store app exists yet, so store products cannot be
+  created until the apps are created in the consoles; public SDK keys
+  still need to be added as repo secrets RC_ANDROID_KEY / RC_IOS_KEY.
+- Ads: all 5 formats wired. AdMob app does not exist yet and API
+  create returns 403; test ids until created. See docs/admob-blocker.md.
+- Competitor study: docs/competitor-study.md. Review notes:
+  docs/store/app-review-notes.txt. Not submitted to any store.
