@@ -92,7 +92,8 @@ def main():
     sh("adb", "shell", "input", "tap", "80", "140")
     time.sleep(2)
     shot("05_home")
-    tap_text("Rooms", timeout=10)
+    # Rooms tab by coordinates: the word also appears in home headings.
+    sh("adb", "shell", "input", "tap", "324", "2258")
     time.sleep(3)
     shot("06_practice")
     tap_text("Ownership", timeout=10)
