@@ -30,7 +30,7 @@ recolor:
 Store name carries the concept, not only the generic keyword:
 "House Tour: Real Estate Exam" (28/30) with subtitle "Room-by-room
 license prep" (25/30); Arabic "جولة البيت: امتحان العقارات" (27/30)
-with subtitle "غرفة بعد غرفة نحو الرخصة" (25/30). Play short
+with subtitle "غرفة بعد غرفة نحو الرخصة" (24/30). Play short
 descriptions and both full descriptions (EN + AR, Play + iOS) say the
 same: rooms, open/locked doors, golden key, plus the disclaimer -
 original questions only, not official questions, not affiliated with

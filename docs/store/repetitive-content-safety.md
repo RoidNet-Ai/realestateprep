@@ -17,7 +17,7 @@ change; nothing was published to any store.
   "جولة البيت: امتحان العقارات" (27/30).
 - Apple name AR: same change (27/30). Subtitle AR:
   "أسئلة تدريب مع شرح لكل إجابة" (28/30) ->
-  "غرفة بعد غرفة نحو الرخصة" (25/30).
+  "غرفة بعد غرفة نحو الرخصة" (24/30).
 - Play short description EN (70/80): "Walk room by room through
   ownership, contracts, finance and exam math."
 - Play short description AR (62/80): room-by-room wording in Arabic.
