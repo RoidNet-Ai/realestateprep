@@ -1,4 +1,4 @@
-App Review Notes - Real Estate Prep (com.roidnet.realestateprep)
+App Review Notes - House Tour: Real Estate Exam (com.roidnet.realestateprep)
 
 Purpose: practice for the US real estate salesperson license exam
 (national portion topics). Audience: exam candidates.
@@ -17,5 +17,20 @@ Products (all unlock the same "pro" entitlement):
 External services: RevenueCat (purchases), Google AdMob (ads, UMP
 consent, ATT on iOS), no backend, no user data collected by us.
 Regional differences: none; content is the national portion, state law
-varies and the app says so in its disclaimer. Not affiliated with any
-exam provider or state commission. Original questions only.
+varies and the app says so in its disclaimer and store description.
+Not affiliated with or endorsed by any state licensing authority,
+state real estate commission, or exam provider. All 294 questions are
+original practice questions, not official exam questions.
+
+Distinctness (Guideline 4.3): this is not a recolored copy of our other
+exam apps. It has its own house-tour concept and flow: the home screen
+is a property listing, the 7 sections are rooms of one house, free
+questions are open doors, locked questions are locked doors, the
+rewarded video is a golden key, Pro is the key handover, and progress
+is "how close is closing day?". It has its own emerald/gold/ivory
+blueprint artwork, deed cards, arched-door tiles, icon (ivory house,
+gold roof and key on an emerald blueprint grid), feature graphic and
+screenshots with house-tour headlines. The question bank, explanations
+and cited public sources are specific to real estate licensing topics
+(ownership, contracts and agency, fair housing, valuation and finance,
+real estate math, RESPA and settlement, title and land description).

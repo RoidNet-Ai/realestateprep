@@ -1,7 +1,10 @@
 # realestateprep
 
-Real Estate Exam Prep: original practice for US real estate license exams.
-Neutral branding, no affiliation with any state commission or exam vendor.
+House Tour: Real Estate Exam: original practice for US real estate license
+exams, studied room by room like a house tour (see docs/identity.md).
+Neutral branding, not affiliated with or endorsed by any state licensing
+authority, state commission, or exam vendor. All questions are original
+practice questions, not official exam questions; state law varies.
 UI in English and Arabic.
 
 ## Content
