@@ -4,10 +4,11 @@ import 'package:realestateprep/core/l10n/strings.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  // The app shows banner ads, so no text may suggest otherwise.
+  // The app shows ads for free users, so no text may claim it is
+  // ad-free. Saying Pro removes ads is true and allowed.
   final claim = RegExp(
-    r'ad[- ]?free|without ads|no ads|(remove|removes|removing|hide|hides|block|blocks) (the )?(ads|banner)|'
-    r'quitar anuncios|sin anuncios|sin publicidad|بدون إعلانات|إزالة الإعلانات|بلا إعلانات|'
+    r'ad[- ]?free|without ads|no ads|'
+    r'quitar anuncios|sin anuncios|sin publicidad|بدون إعلانات|بلا إعلانات|'
     r'reklams[ıi]z|reklamlar[ıi] kald[ıi]r|विज्ञापन[- ]मुक्त|बिना विज्ञापन|विज्ञापन हटा',
     caseSensitive: false,
   );

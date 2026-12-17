@@ -47,7 +47,8 @@ void main() {
             'android/app/src/main/kotlin/com/roidnet/realestateprep/ListTileNativeAdFactory.kt')
         .readAsStringSync();
     expect(factory.contains('MediaView'), isTrue);
-    expect(factory.contains('setMediaView'), isTrue);
+    expect(factory.contains('mediaView = mediaView'), isTrue);
+    expect(factory.contains('mediaContent'), isTrue);
   });
 
   test('R8 keeps WorkManager/Room reflective classes', () {

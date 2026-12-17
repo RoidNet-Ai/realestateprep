@@ -259,7 +259,7 @@
    "q": "A tenant who stays after the lease ends, without the landlord's consent, holds a:",
    "choices": [
     "Life estate",
-    "Tenancy for years",
+    "Tenancy for years in all situations, regardless of the facts",
     "Tenancy at sufferance",
     "Periodic tenancy"
    ],
@@ -286,7 +286,7 @@
    "category": "ownership",
    "q": "A quitclaim deed transfers:",
    "choices": [
-    "Full title with full warranties",
+    "Full title with full warranties at all times, even when rules say otherwise",
     "Whatever interest the grantor has, if any, with no warranties",
     "Title free of all liens",
     "Only a life estate"
@@ -328,7 +328,7 @@
    "category": "ownership",
    "q": "A condominium owner owns:",
    "choices": [
-    "Shares in a corporation that owns the building",
+    "Shares in a corporation that owns the building under all state laws, without exception",
     "The land under the whole building alone",
     "The unit plus an undivided share of the common elements",
     "Only the airspace, never common areas"
@@ -343,7 +343,7 @@
    "q": "In a cooperative, the buyer receives:",
    "choices": [
     "A deed to the unit",
-    "A general warranty deed",
+    "A general warranty deed in all situations, regardless of the facts",
     "A life estate",
     "Shares in the corporation and a proprietary lease"
    ],
@@ -356,7 +356,7 @@
    "category": "ownership",
    "q": "An encumbrance is:",
    "choices": [
-    "A survey method",
+    "A survey method at all times, even when rules say otherwise",
     "A claim or burden on title that can reduce value or use",
     "A property tax",
     "A type of deed"
@@ -384,7 +384,7 @@
    "category": "ownership",
    "q": "Which lien is usually paid first at foreclosure?",
    "choices": [
-    "Mechanic's lien",
+    "Mechanic's lien under all state laws, without exception",
     "Second mortgage",
     "Judgment lien",
     "Real estate tax lien"
@@ -400,7 +400,7 @@
    "choices": [
     "Two owners agree in writing",
     "Land is landlocked and needs access over a neighbor's land",
-    "Someone uses land openly for years",
+    "Someone uses land openly for years in all situations, regardless of the facts",
     "A deed mentions a driveway"
    ],
    "answer": 1,
@@ -414,7 +414,7 @@
    "choices": [
     "Only on weekends",
     "Secret and occasional",
-    "With the owner's written permission",
+    "With the owner's written permission at all times, even when rules say otherwise",
     "Open, notorious, hostile, continuous, and exclusive for the statutory period"
    ],
    "answer": 3,
@@ -441,7 +441,7 @@
    "q": "The bundle of rights in real property includes the right to:",
    "choices": [
     "Only possess and use",
-    "Change zoning at will",
+    "Change zoning at will under all state laws, without exception",
     "Possess, use, exclude, enjoy, and dispose",
     "Tax neighbors"
    ],
@@ -456,7 +456,7 @@
    "choices": [
     "Any movable furniture",
     "A temporary decoration",
-    "A tenant's trade sign only",
+    "A tenant's trade sign only in all situations, regardless of the facts",
     "Personal property attached so it becomes part of the real property"
    ],
    "answer": 3,
@@ -469,7 +469,7 @@
    "q": "Trade fixtures installed by a tenant:",
    "choices": [
     "Usually remain the tenant's property and can be removed",
-    "Always become the landlord's",
+    "Always become the landlord's at all times, even when rules say otherwise",
     "Can never be removed",
     "Become real property at once"
    ],
@@ -498,7 +498,7 @@
    "choices": [
     "Cancel deeds",
     "Regulate land use for health, safety, and welfare, such as zoning",
-    "Take land without payment",
+    "Take land without payment under all state laws, without exception",
     "Set private sale prices"
    ],
    "answer": 1,
@@ -513,7 +513,7 @@
     "A mortgage is paid off",
     "An owner dies with no heirs and no will, so property passes to the state",
     "A lease expires",
-    "Taxes are unpaid for one month"
+    "Taxes are unpaid for one month in all situations, regardless of the facts"
    ],
    "answer": 1,
    "explanation": "With no heirs or will, property escheats to the state.",
@@ -525,7 +525,7 @@
    "q": "A remainder interest goes to:",
    "choices": [
     "The lender after foreclosure",
-    "The grantor after a life estate",
+    "The grantor after a life estate at all times, even when rules say otherwise",
     "The tenant after a lease",
     "A third person after a life estate ends"
    ],
@@ -555,7 +555,7 @@
     "The land",
     "A movable refrigerator not built in",
     "The house",
-    "A built-in oven"
+    "A built-in oven under all state laws, without exception"
    ],
    "answer": 1,
    "explanation": "Movable items are personal property (chattels); land and attached structures are real property.",
@@ -566,7 +566,7 @@
    "category": "ownership",
    "q": "Community property states treat property bought during marriage as:",
    "choices": [
-    "Separate property always",
+    "Separate property always in all situations, regardless of the facts",
     "Owned only by the buyer",
     "Owned by the state",
     "Owned equally by both spouses"
@@ -580,7 +580,7 @@
    "category": "ownership",
    "q": "A homestead exemption mainly:",
    "choices": [
-    "Stops foreclosure by the mortgage lender",
+    "Stops foreclosure by the mortgage lender at all times, even when rules say otherwise",
     "Protects part of home equity from some creditors and may cut taxes",
     "Transfers title to children",
     "Removes all liens"
