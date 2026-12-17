@@ -261,7 +261,7 @@
     "A new hospital",
     "Single-family homes with recent comparable sales",
     "Land with no sales",
-    "A rental tower with no sales under all state laws, without exception"
+    "A rental tower with no recent sales of similar buildings"
    ],
    "answer": 1,
    "explanation": "Comparable sales drive value for typical homes.",
@@ -273,7 +273,7 @@
    "q": "The cost approach is most useful for:",
    "choices": [
     "Vacant lots only",
-    "Condos in a big complex in all situations, regardless of the facts",
+    "Condos in a large complex where many units sold this year",
     "Old rental homes",
     "New or special-purpose buildings with few comparables"
    ],
@@ -289,7 +289,7 @@
     "Tax assessment",
     "Replacement cost",
     "The income it produces, using capitalization",
-    "Recent sales only at all times, even when rules say otherwise"
+    "Recent sales of similar buildings in the same neighborhood"
    ],
    "answer": 2,
    "explanation": "Investors buy income; value = net operating income / cap rate.",
@@ -317,7 +317,7 @@
     "A leaking roof",
     "Normal wear",
     "Outdated design or features, like one bathroom in a big house",
-    "A new highway nearby under all state laws, without exception"
+    "A new highway routed next to the property, cutting off its access from the main road"
    ],
    "answer": 2,
    "explanation": "Design flaws cause functional obsolescence; some are curable, some not.",
@@ -329,7 +329,7 @@
    "q": "External obsolescence comes from:",
    "choices": [
     "Poor layout",
-    "Old plumbing in all situations, regardless of the facts",
+    "Old plumbing, a furnace past its service life, and single-pane windows",
     "Worn carpet",
     "Factors outside the property, like a nearby landfill"
    ],
@@ -344,7 +344,7 @@
    "choices": [
     "Tax rate",
     "Net operating income divided by value",
-    "Rent divided by price only at all times, even when rules say otherwise",
+    "Gross rent divided by the purchase price",
     "Interest rate on a loan"
    ],
    "answer": 1,
@@ -371,7 +371,7 @@
    "q": "Reconciliation in appraisal means:",
    "choices": [
     "Weighing the approaches to reach one final value opinion",
-    "Averaging all numbers equally under all state laws, without exception",
+    "Averaging the three approaches with equal weight and rounding the result",
     "Checking the loan",
     "Recording the deed"
    ],
@@ -384,7 +384,7 @@
    "category": "valuation",
    "q": "An appraisal is:",
    "choices": [
-    "A guarantee of sale price in all situations, regardless of the facts",
+    "A guarantee that the home will sell at the appraised price",
     "A tax bill",
     "A home inspection",
     "An opinion of value by a licensed appraiser"
@@ -398,7 +398,7 @@
    "category": "valuation",
    "q": "A CMA (comparative market analysis) is prepared by:",
    "choices": [
-    "A licensed appraiser only at all times, even when rules say otherwise",
+    "A licensed appraiser, as part of a mortgage application",
     "A broker or agent to help set a listing price",
     "The lender",
     "The tax assessor"
@@ -412,7 +412,7 @@
    "category": "valuation",
    "q": "Highest and best use is the use that is:",
    "choices": [
-    "The current use always",
+    "The use the current owner has made of the property for the last several years",
     "Whatever the owner wants",
     "Legal, physically possible, financially feasible, and most profitable",
     "The most expensive use"
@@ -427,7 +427,7 @@
    "q": "FHA loans are:",
    "choices": [
     "Never require a down payment",
-    "Made directly by the government under all state laws, without exception",
+    "Made directly by the government from a federal loan fund set aside for first homes",
     "Insured by the Federal Housing Administration, made by approved lenders",
     "Only for veterans"
    ],
@@ -440,7 +440,7 @@
    "category": "valuation",
    "q": "VA loans are available to:",
    "choices": [
-    "Only first-time buyers in all situations, regardless of the facts",
+    "First-time buyers who complete a homebuyer education course and have good credit",
     "Eligible veterans and service members, often with no down payment",
     "Anyone",
     "Only rural buyers"
@@ -454,7 +454,7 @@
    "category": "valuation",
    "q": "PMI (private mortgage insurance) is usually required when:",
    "choices": [
-    "The home is a condo at all times, even when rules say otherwise",
+    "The home is a condominium in a project the lender has not approved",
     "The buyer pays cash",
     "A conventional loan down payment is under 20%",
     "The loan is VA"
@@ -483,7 +483,7 @@
    "q": "An adjustable-rate mortgage (ARM) has:",
    "choices": [
     "A rate that can change after an initial period, based on an index plus margin",
-    "Payments that never change under all state laws, without exception",
+    "A fixed rate for the whole term, with payments that never change after closing",
     "No interest",
     "A fixed rate forever"
    ],
@@ -499,7 +499,7 @@
     "No final payment",
     "A rate that balloons",
     "Smaller payments then one large final payment",
-    "Only interest forever in all situations, regardless of the facts"
+    "Interest-only payments for the life of the loan, with no final balance"
    ],
    "answer": 2,
    "explanation": "Balloon loans end with a lump sum, often needing refinance or sale.",
@@ -510,7 +510,7 @@
    "category": "valuation",
    "q": "Amortization means:",
    "choices": [
-    "Paying only interest at all times, even when rules say otherwise",
+    "Paying interest only for the whole term, so the balance stays the same until payoff",
     "A tax write-off",
     "Appraising value",
     "Paying a loan down through regular payments of principal and interest"
@@ -539,7 +539,7 @@
    "q": "A prepayment penalty:",
    "choices": [
     "Is required by law",
-    "Lowers the rate always under all state laws, without exception",
+    "Lowers the interest rate when the borrower pays extra each month",
     "Charges the borrower for paying the loan off early",
     "Rewards early payment"
    ],
@@ -554,7 +554,7 @@
    "choices": [
     "Rent to price",
     "Monthly debt payments to gross monthly income",
-    "Taxes to income only in all situations, regardless of the facts",
+    "Property taxes and insurance to the home's purchase price",
     "Loan to value"
    ],
    "answer": 1,
@@ -568,7 +568,7 @@
    "choices": [
     "Short-term financing until long-term funds or a sale arrive",
     "A government grant",
-    "A loan for bridges only at all times, even when rules say otherwise",
+    "A loan used only for building a bridge, road, or driveway on the land",
     "A 30-year fixed loan"
    ],
    "answer": 0,

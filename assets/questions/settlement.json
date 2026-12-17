@@ -274,7 +274,7 @@
    "choices": [
     "After closing",
     "One month before",
-    "At the closing table first time under all state laws, without exception",
+    "No later than the day before closing, delivered at the walk-through",
     "At least 3 business days before closing"
    ],
    "answer": 3,
@@ -288,7 +288,7 @@
    "choices": [
     "The broker's commission",
     "Repairs by the seller",
-    "The buyer's moving costs in all situations, regardless of the facts",
+    "The buyer's moving costs and utility deposits paid at closing",
     "Property taxes and insurance paid by the servicer when due"
    ],
    "answer": 3,
@@ -303,7 +303,7 @@
     "The loan between banks",
     "Expenses like taxes and rent between buyer and seller by time owned",
     "Furniture between parties",
-    "Commission between brokers at all times, even when rules say otherwise"
+    "The commission between the listing broker and the selling broker, by agreement"
    ],
    "answer": 1,
    "explanation": "Prorations make each party pay for their share of the period.",
@@ -328,7 +328,7 @@
    "category": "settlement",
    "q": "Title insurance protects against:",
    "choices": [
-    "Future zoning changes under all state laws, without exception",
+    "Zoning changes, new assessments, and street improvements made after the closing",
     "Flood loss",
     "Physical damage",
     "Hidden title defects from the past, like forgery or unknown heirs"
@@ -345,7 +345,7 @@
     "The government",
     "The appraiser",
     "The seller in many areas, though custom varies",
-    "Always the lender in all situations, regardless of the facts"
+    "The lender, because the policy also protects its loan"
    ],
    "answer": 2,
    "explanation": "Custom varies by state; the loan policy is usually paid by the buyer.",
@@ -356,7 +356,7 @@
    "category": "settlement",
    "q": "A survey at closing mainly shows:",
    "choices": [
-    "Loan balance at all times, even when rules say otherwise",
+    "The remaining balance on the buyer's loan at closing",
     "Home value",
     "Tax rate",
     "Boundaries, encroachments, and easement locations"
@@ -387,7 +387,7 @@
     "Size of debt",
     "The order they were recorded, with tax liens first",
     "Who asks first",
-    "Alphabetical order under all state laws, without exception"
+    "The size of each lien, so the largest debt is paid first at the sale"
    ],
    "answer": 1,
    "explanation": "First in time, first in right, except taxes and some special liens.",
@@ -400,7 +400,7 @@
    "choices": [
     "A recorded notice that a lawsuit affecting title is pending",
     "A lease",
-    "A type of deed in all situations, regardless of the facts",
+    "A deed that conveys title without any warranty of title or quiet enjoyment",
     "A tax lien"
    ],
    "answer": 0,
@@ -413,7 +413,7 @@
    "q": "Closing is also called:",
    "choices": [
     "Settlement or escrow closing, depending on the state",
-    "Underwriting at all times, even when rules say otherwise",
+    "Underwriting, because the lender approves the loan then",
     "Appraisal",
     "Listing"
    ],
@@ -441,7 +441,7 @@
    "q": "A payoff statement shows:",
    "choices": [
     "Future taxes",
-    "The home's value under all state laws, without exception",
+    "The appraised value the lender used when the loan was made",
     "The exact amount needed to pay off a loan on a given date",
     "Commission owed"
    ],
@@ -456,7 +456,7 @@
    "choices": [
     "Escrow accounts",
     "Requiring the buyer to use a specific title insurance company",
-    "All title insurance in all situations, regardless of the facts",
+    "Paying a referral fee to an agent who sends title work to a company",
     "Loan estimates"
    ],
    "answer": 1,
@@ -470,7 +470,7 @@
    "choices": [
     "Paid with kickbacks",
     "Disclosed to the consumer, who cannot be required to use it",
-    "Approved by the broker only at all times, even when rules say otherwise",
+    "Approved in writing by the lender before the closing date is scheduled",
     "Hidden"
    ],
    "answer": 1,
@@ -497,7 +497,7 @@
    "q": "The annual escrow statement shows:",
    "choices": [
     "Credit score",
-    "Home value changes under all state laws, without exception",
+    "Changes in the home's market value and the county assessment during the year",
     "Commission",
     "Deposits, payments, and any surplus or shortage in escrow"
    ],
@@ -510,7 +510,7 @@
    "category": "settlement",
    "q": "A short sale happens when:",
    "choices": [
-    "The price is below appraisal only in all situations, regardless of the facts",
+    "The home sells for less than the listing price after a price cut",
     "The lender accepts less than the loan balance to allow a sale",
     "Taxes are short",
     "The sale closes fast"
@@ -525,7 +525,7 @@
    "q": "Foreclosure is:",
    "choices": [
     "A tax sale only",
-    "An eviction only at all times, even when rules say otherwise",
+    "The eviction of a tenant whose lease has ended and who stays in the unit",
     "The legal process to sell property to repay a defaulted loan",
     "A refinance"
    ],
@@ -553,7 +553,7 @@
    "q": "REO property is:",
    "choices": [
     "A tax exemption",
-    "A type of listing under all state laws, without exception",
+    "A listing where the seller owes more than the home is worth",
     "Real estate owned by a lender after foreclosure",
     "A rental program"
    ],
@@ -567,7 +567,7 @@
    "q": "A 1099-S form reports:",
    "choices": [
     "Real estate sale proceeds to the IRS",
-    "Commission only in all situations, regardless of the facts",
+    "The commission paid to each broker on the closing statement",
     "Rental income",
     "Property taxes"
    ],

@@ -274,7 +274,7 @@
    "choices": [
     "Scaring owners to sell by claiming a protected group is moving in",
     "Showing only some homes",
-    "Refusing loans in an area under all state laws, without exception",
+    "Steering buyers to neighborhoods by race without telling the seller",
     "Charging different rents"
    ],
    "answer": 0,
@@ -288,7 +288,7 @@
    "choices": [
     "Refusing to show a home",
     "A survey method",
-    "Drawing lot lines in red in all situations, regardless of the facts",
+    "Refusing to show a listed home to a buyer who has no preapproval letter",
     "Denying loans or insurance based on the area's demographics"
    ],
    "answer": 3,
@@ -301,7 +301,7 @@
    "q": "The Fair Housing Act exemption for owner-occupied buildings covers:",
    "choices": [
     "Any apartment complex",
-    "All single-family sales by brokers at all times, even when rules say otherwise",
+    "Any single-family home sold by its owner without a broker, whatever the buyer's status",
     "Commercial buildings",
     "Buildings with four or fewer units where the owner lives in one"
    ],
@@ -328,7 +328,7 @@
    "category": "law",
    "q": "A housing ad that says 'no children' generally violates:",
    "choices": [
-    "Truth in Lending under all state laws, without exception",
+    "Truth in Lending disclosure rules for credit advertising",
     "No law",
     "RESPA",
     "Fair housing rules on familial status"
@@ -342,7 +342,7 @@
    "category": "law",
    "q": "Service animals in housing:",
    "choices": [
-    "Can be charged pet rent in all situations, regardless of the facts",
+    "Allowed only if the tenant pays a pet deposit and a monthly pet rent, as with ordinary pets",
     "Need a pet deposit",
     "Are banned in condos",
     "Must be allowed as a reasonable accommodation, even with a no-pets rule"
@@ -358,7 +358,7 @@
    "choices": [
     "The city",
     "The broker",
-    "Always the landlord at all times, even when rules say otherwise",
+    "The landlord, who must also restore the unit when the tenant leaves",
     "The tenant in private housing, with landlord permission"
    ],
    "answer": 3,
@@ -386,7 +386,7 @@
    "choices": [
     "Land use, density, height, and setbacks",
     "Mortgage rates",
-    "Commission rates under all state laws, without exception",
+    "Recording fees and transfer taxes collected at the closing",
     "Sale prices"
    ],
    "answer": 0,
@@ -399,7 +399,7 @@
    "q": "A variance allows:",
    "choices": [
     "Relief from a zoning rule due to unique hardship",
-    "Any use the owner wants in all situations, regardless of the facts",
+    "Permission to open any business the owner chooses in a residential zone",
     "A deed change",
     "A tax cut"
    ],
@@ -413,7 +413,7 @@
    "q": "A nonconforming use is:",
    "choices": [
     "An illegal use",
-    "A new use needing a permit at all times, even when rules say otherwise",
+    "A use allowed only after the zoning board grants a special exception for the parcel",
     "A use that existed before zoning and may continue under conditions",
     "A variance"
    ],
@@ -455,7 +455,7 @@
    "q": "Radon is:",
    "choices": [
     "A paint chemical",
-    "Asbestos in pipes under all state laws, without exception",
+    "A fiber once used in pipe insulation that crumbles into dust when it is disturbed",
     "A colorless, odorless gas from soil that can cause lung cancer",
     "A type of mold"
    ],
@@ -483,7 +483,7 @@
    "q": "A stigmatized property is one buyers may avoid because of:",
    "choices": [
     "A lien",
-    "A cracked foundation in all situations, regardless of the facts",
+    "A home with a cracked foundation and a wet basement",
     "Zoning",
     "Events like a death or crime, not a physical defect"
    ],
@@ -499,7 +499,7 @@
     "All rentals",
     "Public accommodations and commercial facilities",
     "Private clubs only",
-    "Single-family homes at all times, even when rules say otherwise"
+    "Private single-family homes offered for sale by their owner"
    ],
    "answer": 1,
    "explanation": "ADA accessibility applies to public and commercial spaces, not private homes.",
@@ -525,7 +525,7 @@
    "q": "CERCLA (Superfund) deals with:",
    "choices": [
     "Cleanup of hazardous waste sites and liability of owners",
-    "Flood insurance under all state laws, without exception",
+    "Federal flood insurance for homes inside a flood hazard area",
     "Zoning appeals",
     "Lead paint only"
    ],
@@ -541,7 +541,7 @@
     "A condo",
     "A special flood hazard area with a federally related loan",
     "An HOA",
-    "Any coastal state in all situations, regardless of the facts"
+    "Any home within a coastal county, whatever its elevation above the flood level"
    ],
    "answer": 1,
    "explanation": "Homes in mapped flood zones with federal loans must carry flood insurance.",
@@ -552,7 +552,7 @@
    "category": "law",
    "q": "A 1031 exchange allows:",
    "choices": [
-    "Avoiding all taxes forever on a home at all times, even when rules say otherwise",
+    "Excluding up to $250,000 of gain on a home the owner has lived in for two of five years",
     "Deferring capital gains tax when swapping like-kind investment property",
     "Skipping closing costs",
     "Exchanging a home for a car tax-free"
@@ -580,7 +580,7 @@
    "category": "law",
    "q": "Property taxes are usually based on:",
    "choices": [
-    "Mortgage balance under all state laws, without exception",
+    "The outstanding mortgage balance on January 1",
     "Rent collected",
     "Assessed value times the tax rate (millage)",
     "Sale price only"

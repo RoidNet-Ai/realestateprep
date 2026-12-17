@@ -258,7 +258,7 @@
    "category": "contracts",
    "q": "The essential elements of a valid contract include:",
    "choices": [
-    "Notarization and recording under all state laws, without exception",
+    "A notarized signature from each party and a recorded memorandum",
     "Offer, acceptance, consideration, capacity, and legal purpose",
     "Only a signature",
     "A witness and a seal"
@@ -273,7 +273,7 @@
    "q": "An option contract gives the optionee:",
    "choices": [
     "A lease for life",
-    "A duty to buy at once in all situations, regardless of the facts",
+    "The duty to sell at the optionee's price during the option term",
     "Ownership today",
     "The right, but not the duty, to buy within a set time"
    ],
@@ -287,7 +287,7 @@
    "q": "Earnest money is:",
    "choices": [
     "A good-faith deposit showing the buyer is serious",
-    "The broker's commission at all times, even when rules say otherwise",
+    "A payment the broker holds as commission once the offer is accepted",
     "Rent in advance",
     "A tax payment"
    ],
@@ -316,7 +316,7 @@
    "choices": [
     "Cannot sell it personally",
     "Must pay every broker",
-    "Gives one broker all rights under all state laws, without exception",
+    "Appoints one broker as the only agent but keeps the owner's right to sell alone",
     "Can list with many brokers and pays only the one who sells"
    ],
    "answer": 3,
@@ -330,7 +330,7 @@
    "choices": [
     "A flat fee",
     "Everything above a net amount the seller wants",
-    "A percent of price in all situations, regardless of the facts",
+    "A flat fee set by the state licensing board for each transaction",
     "Nothing"
    ],
    "answer": 1,
@@ -342,7 +342,7 @@
    "category": "contracts",
    "q": "Fiduciary duties owed by an agent include:",
    "choices": [
-    "Guaranteeing the sale price at all times, even when rules say otherwise",
+    "Advertising the listing widely, holding open houses, and reporting the seller's activity each week",
     "Only loyalty",
     "Tax advice and legal advice",
     "Obedience, loyalty, disclosure, confidentiality, accounting, and reasonable care"
@@ -370,7 +370,7 @@
    "category": "contracts",
    "q": "A material fact is:",
    "choices": [
-    "The seller's favorite color under all state laws, without exception",
+    "Any detail a seller would rather not mention during negotiations, including cosmetic flaws",
     "Any rumor",
     "A fact that could affect a party's decision or the property's value",
     "Only the price"
@@ -384,7 +384,7 @@
    "category": "contracts",
    "q": "Puffing is:",
    "choices": [
-    "A false statement of fact in all situations, regardless of the facts",
+    "A statement of fact the seller knows is false and the buyer relies on",
     "A written warranty",
     "Exaggerated opinion, like 'the prettiest home on the street'",
     "Hiding a defect"
@@ -399,7 +399,7 @@
    "q": "A contract signed under duress is generally:",
    "choices": [
     "Fully valid",
-    "Void from the start in all cases",
+    "Voidable by the party who applied the pressure",
     "Voidable by the victim",
     "Enforceable only by the other party"
    ],
@@ -413,7 +413,7 @@
    "q": "A void contract is:",
    "choices": [
     "Valid until cancelled",
-    "Enforceable by one side at all times, even when rules say otherwise",
+    "Valid until a court sets it aside on either party's request",
     "Not a contract at all and unenforceable",
     "Valid if recorded"
    ],
@@ -441,7 +441,7 @@
    "q": "Assignment of a contract:",
    "choices": [
     "Ends the contract",
-    "Always releases the assignor under all state laws, without exception",
+    "Transfers the assignor's duties to the assignee, so the assignor is free of all further liability",
     "Needs a new deed",
     "Transfers rights to another, but the assignor may stay liable unless released"
    ],
@@ -455,7 +455,7 @@
    "q": "The statute of frauds requires real estate sale contracts to be:",
    "choices": [
     "In writing to be enforceable",
-    "Oral only in all situations, regardless of the facts",
+    "Verbal if both parties bring a witness to the closing",
     "Notarized",
     "Recorded"
    ],
@@ -469,7 +469,7 @@
    "q": "Specific performance is a remedy where the court:",
    "choices": [
     "Orders a party to complete the contract, common for unique land",
-    "Cancels the contract at all times, even when rules say otherwise",
+    "Awards money damages equal to the buyer's deposit and any inspection costs already paid",
     "Sets a new price",
     "Awards only money"
    ],
@@ -496,7 +496,7 @@
    "category": "contracts",
    "q": "A contingency in a purchase contract:",
    "choices": [
-    "Removes all deadlines under all state laws, without exception",
+    "A clause that lets the seller keep the deposit if the buyer walks",
     "Raises the price",
     "Makes the deal depend on an event, like financing or inspection",
     "Guarantees closing"
@@ -510,7 +510,7 @@
    "category": "contracts",
    "q": "Agency is created by:",
    "choices": [
-    "Paying earnest money in all situations, regardless of the facts",
+    "Only a signed written agreement between the broker and the seller",
     "Only by a court",
     "Express agreement, implied conduct, or ratification",
     "Only by recording"
@@ -527,7 +527,7 @@
     "The buyer's tax return",
     "A guaranteed home price",
     "Services, compensation, duration, and how the broker is paid",
-    "The seller's mortgage balance at all times, even when rules say otherwise"
+    "The price the buyer is willing to pay, the closing date, and the lender's name"
    ],
    "answer": 2,
    "explanation": "Written buyer agreements clarify duties, term, and pay before touring homes.",
@@ -554,7 +554,7 @@
    "choices": [
     "Refinancing a loan",
     "Changing a listing type",
-    "Turning a condo into rentals under all state laws, without exception",
+    "Mixing client funds with the broker's own money in one account",
     "Using client funds for the broker's own purposes"
    ],
    "answer": 3,
@@ -567,7 +567,7 @@
    "q": "A subagency relationship makes the subagent owe duties to:",
    "choices": [
     "The principal of the listing broker",
-    "Only the buyer in all situations, regardless of the facts",
+    "The buyer, who the subagent represents at the closing",
     "The lender",
     "No one"
    ],
@@ -583,7 +583,7 @@
     "Can renew it alone",
     "Must stop marketing and cannot claim commission unless a protection clause applies",
     "Owns the property",
-    "Keeps selling forever at all times, even when rules say otherwise"
+    "May keep marketing the property and claim a commission until the owner signs with another broker"
    ],
    "answer": 1,
    "explanation": "Expired listings end authority; protection clauses may cover buyers introduced during the term.",

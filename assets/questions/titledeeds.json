@@ -259,7 +259,7 @@
    "q": "Metes and bounds descriptions use:",
    "choices": [
     "GPS coordinates only",
-    "Lot and block numbers only at all times, even when rules say otherwise",
+    "Lot and block numbers taken from a recorded plat map in the county",
     "Township grids only",
     "Distances, directions, and a point of beginning"
    ],
@@ -356,7 +356,7 @@
    "category": "titledeeds",
    "q": "A monument in a survey is:",
    "choices": [
-    "A road sign only under all state laws, without exception",
+    "A brass disk set by a survey crew to mark a known elevation above sea level",
     "A statue",
     "A fixed marker like an iron pin or stone used as a reference",
     "A building"
@@ -373,7 +373,7 @@
     "A tax rate",
     "A survey marker showing elevation",
     "A price standard",
-    "A lot corner only in all situations, regardless of the facts"
+    "The corner of a lot marked by its plat number"
    ],
    "answer": 1,
    "explanation": "Benchmarks reference height above sea level.",
@@ -386,7 +386,7 @@
    "choices": [
     "The history of ownership transfers for a parcel",
     "A fence line",
-    "A list of liens only at all times, even when rules say otherwise",
+    "A list of every lien recorded against the parcel, in the order filed",
     "A mortgage chain"
    ],
    "answer": 0,
@@ -414,7 +414,7 @@
    "choices": [
     "A guaranteed price",
     "Title free from reasonable doubt and major defects",
-    "Title insurance is banned under all state laws, without exception",
+    "Title a title company will insure at its standard rate",
     "Title with no taxes ever"
    ],
    "answer": 1,
@@ -426,7 +426,7 @@
    "category": "titledeeds",
    "q": "An abstract of title is:",
    "choices": [
-    "A short deed in all situations, regardless of the facts",
+    "A short form of deed used when the grantor makes no warranty",
     "An appraisal",
     "A summary of recorded documents affecting title",
     "A survey map"
@@ -440,7 +440,7 @@
    "category": "titledeeds",
    "q": "Constructive notice comes from:",
    "choices": [
-    "Telling a neighbor at all times, even when rules say otherwise",
+    "Telling a neighbor, who then tells the buyer",
     "Sending an email",
     "Recording documents in public records",
     "Posting a sign"
@@ -468,7 +468,7 @@
    "category": "titledeeds",
    "q": "Delivery and acceptance of a deed are required for:",
    "choices": [
-    "Tax payment under all state laws, without exception",
+    "The deed to be recorded in the county records office",
     "Recording",
     "Title to pass to the grantee",
     "Appraisal"
@@ -484,7 +484,7 @@
    "choices": [
     "The lender",
     "The person transferring title",
-    "The receiver in all situations, regardless of the facts",
+    "The person receiving title at the closing",
     "The witness"
    ],
    "answer": 1,
@@ -498,7 +498,7 @@
    "choices": [
     "The price",
     "The signatures",
-    "The legal description at all times, even when rules say otherwise",
+    "The legal description, the parcel number, and the recording stamp",
     "'To have and to hold' and defines the estate granted"
    ],
    "answer": 3,
@@ -524,7 +524,7 @@
    "category": "titledeeds",
    "q": "A reverter clause can cause title to:",
    "choices": [
-    "Go to the state always under all state laws, without exception",
+    "Pass to the state when the owner dies without heirs",
     "Double in size",
     "Become a lease",
     "Return to the grantor if a condition is broken"
@@ -541,7 +541,7 @@
     "A survey and, if needed, a quiet title action",
     "The broker",
     "The lender",
-    "A coin toss in all situations, regardless of the facts"
+    "An oral agreement between the neighbors recorded in the deed"
    ],
    "answer": 0,
    "explanation": "Surveys locate lines; courts quiet title when needed.",
@@ -554,7 +554,7 @@
    "choices": [
     "Sold or leased separately from the land, within legal limits",
     "Owned by airlines",
-    "Taxed as personal property at all times, even when rules say otherwise",
+    "Taxed as personal property because they can be sold apart from the land",
     "Never transferred"
    ],
    "answer": 0,
