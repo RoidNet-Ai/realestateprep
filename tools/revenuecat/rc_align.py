@@ -179,7 +179,7 @@ def apply(apps,products,entitlements,offering_packages):
             write(f"detach stale from pkg {pkg.get('lookup_key')}","POST",f"/projects/{PROJECT}/packages/{pkg['id']}/actions/detach_products",{"product_ids":stale})
     default=offering_packages.get("default")
     if not default:
-        status,data=write("create offering default","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"default","display_name":"Default","is_current":True})
+        status,data=write("create offering default","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"default","display_name":"Default"})
         if status<300: default=(data,[])
     if default:
         offering,pkgs=default
@@ -197,7 +197,7 @@ def apply(apps,products,entitlements,offering_packages):
                 write(f"attach {suf} to pkg {lookup}","POST",f"/projects/{PROJECT}/packages/{pkg['id']}/actions/attach_products",{"products":[{"product_id":i,"eligibility_criteria":"all"} for i in ids]})
     welcome=offering_packages.get("welcome")
     if not welcome:
-        status,data=write("create offering welcome","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"welcome","display_name":"Welcome","is_current":False})
+        status,data=write("create offering welcome","POST",f"/projects/{PROJECT}/offerings",{"lookup_key":"welcome","display_name":"Welcome"})
         if status<300: welcome=(data,[])
     if welcome:
         offering,pkgs=welcome
