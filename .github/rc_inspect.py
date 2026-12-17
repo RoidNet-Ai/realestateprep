@@ -36,6 +36,11 @@ for p in found:
     for a in apps.get("items", []):
         print("APP", a.get("id"), a.get("type"), a.get("name"),
               a.get("bundle_id") or a.get("package_name"))
+        print("APP_KEYS", sorted(a.keys()))
+        for k in ("public_api_key", "api_key"):
+            if a.get(k):
+                print("PUBLIC_KEY_PRESENT", a.get("type"), k,
+                      str(a[k])[:5] + "...")
     s3, prods = get(f"/v2/projects/{p['id']}/products?limit=100")
     print("PRODUCTS", s3, len(prods.get("items", [])))
     for pr in prods.get("items", []):
