@@ -144,7 +144,7 @@ class _PracticeTile extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          FacadeArt(variant: index, height: 64),
+          FacadeArt(variant: index, height: 104),
           ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
