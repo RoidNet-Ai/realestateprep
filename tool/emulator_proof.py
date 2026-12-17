@@ -23,7 +23,6 @@ def sh(*args, check=False):
 
 
 def shot(name):
-    sh("adb", "exec-out", "screencap", "-p", check=False)
     data = subprocess.run(["adb", "exec-out", "screencap", "-p"],
                           capture_output=True).stdout
     open(f"{OUT}/{name}.png", "wb").write(data)
@@ -67,7 +66,7 @@ def main():
     print("INSTALLED", apk)
     # Icon inside APK: list launcher icons in the package.
     out = sh("unzip", "-l", apk)
-    icons = [l for l in out.splitlines() if "ic_launcher" in l]
+    icons = [l for l in out.splitlines() if "launcher" in l or "mipmap" in l]
     print("APK_ICONS", len(icons))
     for l in icons:
         print(" ", l.strip())
