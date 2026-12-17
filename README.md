@@ -14,7 +14,7 @@ UI in English and Arabic.
   Math, RESPA & Settlement, Title & Land Description. 4 choices, worked explanation and a citable public source on every
   question; Arabic explanations for the first 124; newer items show English until translated.
 
-- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 41 of 124 questions (33.1%), under the 40% test cap.
+- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 27 of 294 questions (9.2%), under the 40% test cap.
 
 - The RESPA & Settlement section cites 12 CFR 1024.14 (ecfr.gov, fetched
   2026-12-01): no referral fees, no split charges except for actual

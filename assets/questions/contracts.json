@@ -9,7 +9,7 @@
     "A spoken handshake agreement between two longtime friends",
     "Any written document signed by both sides",
     "An agreement, upon sufficient consideration, to do or not do something",
-    "A notarized letter"
+    "A letter notarized by a public official, which makes the promises enforceable"
    ],
    "answer": 2,
    "explanation": "The classic definition: an agreement, upon sufficient consideration, to do or not to do a particular thing. Consideration and agreement are the heart of every enforceable contract.",
@@ -188,7 +188,7 @@
    "category": "contracts",
    "q": "A power of attorney is a written instrument:",
    "choices": [
-    "that transfers ownership of land by itself",
+    "that transfers ownership of land by itself once it is recorded with the county clerk",
     "that guarantees a loan to the lender only",
     "authorizing a person to act as the agent or attorney of the person granting it",
     "that fixes the price of a home for every future buyer"
@@ -202,7 +202,7 @@
    "category": "contracts",
    "q": "Who may hold earnest money while a home sale is pending?",
    "choices": [
-    "Only the buyer's lender, which holds it as loan collateral",
+    "Only the buyer's lender, which holds it as collateral for the loan until closing",
     "Only a county tax office",
     "Only the buyer personally",
     "The seller or a third party such as a real estate agent or title company"
@@ -230,7 +230,7 @@
    "category": "contracts",
    "q": "Under a loan assumption, the buyer:",
    "choices": [
-    "receives a brand-new loan at a new interest rate and term",
+    "receives a brand-new loan at a new interest rate and a fresh thirty-year term",
     "takes over the seller's mortgage balance on the original loan terms",
     "pays the seller's loan off in full at closing",
     "becomes a co-signer on a second mortgage"
@@ -357,7 +357,7 @@
    "q": "Dual agency means:",
    "choices": [
     "One broker represents both buyer and seller, usually needing written consent",
-    "The agent buys the property",
+    "The agent buys the property from the seller and resells it to the buyer at a higher price",
     "Two brokers share one listing",
     "The seller acts as agent"
    ],
@@ -427,7 +427,7 @@
    "q": "Novation means:",
    "choices": [
     "Replacing an old contract or party with a new one, releasing the old party",
-    "Recording a deed",
+    "Recording a deed with the county so the transfer appears in the public record",
     "Adding a co-signer only",
     "Extending a deadline"
    ],
@@ -483,7 +483,7 @@
    "q": "Liquidated damages are:",
    "choices": [
     "An amount agreed in advance, often the earnest money kept on default",
-    "Interest on a loan",
+    "Interest charged on the loan when a payment arrives after the grace period",
     "Court-awarded punishment",
     "A tax penalty"
    ],
@@ -539,7 +539,7 @@
    "q": "Commingling is:",
    "choices": [
     "Mixing client funds with the broker's own money, which is illegal",
-    "Paying commission",
+    "Paying a commission out of the broker's own operating account at closing",
     "Sharing a listing",
     "Holding funds in escrow"
    ],

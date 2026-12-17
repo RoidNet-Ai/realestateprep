@@ -65,7 +65,7 @@
     "Locating all families with children in one portion of a complex",
     "Selling a home to a parent with two children",
     "Charging standard rent to a family",
-    "Offering a family a lease"
+    "Offering a family a lease in a building that already houses other families"
    ],
    "answer": 0,
    "explanation": "The Act prevents special requirements or conditions on tenants with children, such as confining them to one section of a complex, unreasonable occupancy limits, or denying them amenities other tenants get.",
@@ -190,7 +190,7 @@
    "choices": [
     "leases of 100 days or less, such as short-term rentals with no renewal or extension",
     "a lease of one year for a pre-1978 apartment",
-    "a pre-1978 home sold by a private seller",
+    "a pre-1978 home sold by a private seller who has never rented it to a tenant at any point",
     "a pre-1978 rental managed by a property manager"
    ],
    "answer": 0,
@@ -232,7 +232,7 @@
    "choices": [
     "two or more units built before 1968",
     "any number of units built before 1978",
-    "ten or more units built after 2010",
+    "ten or more units that were first occupied after March 13, 1991 in one building",
     "four or more units and were first occupied after March 13, 1991"
    ],
    "answer": 3,
@@ -245,7 +245,7 @@
    "q": "Someone who believes they were a victim of an illegal housing practice may:",
    "choices": [
     "file a complaint with HUD or file their own lawsuit in federal or state court",
-    "only wait for the Department of Justice to start a case",
+    "only wait for the Department of Justice to bring a case on their behalf in federal court",
     "only contact the local real estate board",
     "only file a claim with the seller's insurer"
    ],
@@ -370,7 +370,7 @@
    "category": "law",
    "q": "ECOA (Equal Credit Opportunity Act) bans credit discrimination based on:",
    "choices": [
-    "Credit score only",
+    "Credit score only, since the act governs lending decisions",
     "Income only",
     "Property location only",
     "Race, sex, marital status, age, and other listed factors"
@@ -427,7 +427,7 @@
    "q": "A building permit is required to ensure:",
    "choices": [
     "Work meets building codes and safety standards",
-    "Title is clear",
+    "Title is clear and free of liens before construction starts",
     "The owner pays commission",
     "The loan is approved"
    ],
@@ -510,7 +510,7 @@
    "category": "law",
    "q": "An environmental impact statement is required when:",
    "choices": [
-    "Any home sale occurs",
+    "Any home sale occurs that involves a federally insured loan",
     "A federal action may significantly affect the environment",
     "A broker lists land",
     "A lease is signed"
@@ -566,7 +566,7 @@
    "category": "law",
    "q": "Capital gains exclusion for a main home (single filer) is up to:",
    "choices": [
-    "$1,000,000 for everyone",
+    "$1,000,000 for every seller regardless of filing status",
     "Unlimited",
     "$250,000 if ownership and use tests are met",
     "$50,000"

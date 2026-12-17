@@ -175,7 +175,7 @@
    "q": "A lien is best described as:",
    "choices": [
     "a right to use a neighbor's land for a footpath or driveway",
-    "the full ownership of land for life only",
+    "the full ownership of land for the life of the holder only, after which it returns to the grantor",
     "a document that transfers title by quitclaim",
     "a right a creditor has over specific property as security for a debt or duty"
    ],
@@ -189,7 +189,7 @@
    "q": "A reversion is:",
    "choices": [
     "the residue of an estate left in the grantor or heirs when a particular estate ends",
-    "the right of a creditor to seize a home after default",
+    "the right of a creditor to seize a home after the borrower defaults on the mortgage loan payments",
     "a payment made by a tenant at lease end",
     "a boundary line between two parcels"
    ],
@@ -230,7 +230,7 @@
    "category": "ownership",
    "q": "A homeowners' association (HOA) is typically formed to:",
    "choices": [
-    "insure the lender against any defects found in the title",
+    "insure the lender against any title defects found during the title search before closing",
     "set property tax rates for the county",
     "record deeds with the state",
     "manage shared expenses such as landscaping and maintenance in a planned community"
@@ -370,8 +370,8 @@
    "category": "ownership",
    "q": "A lien is best described as:",
    "choices": [
-    "A right to cross land",
-    "A zoning rule",
+    "A right to cross a neighbor's land to reach a public road or waterway",
+    "A zoning rule that limits how a parcel may be used or subdivided",
     "A financial claim against property as security for a debt",
     "A lease option"
    ],
@@ -426,7 +426,7 @@
    "category": "ownership",
    "q": "Riparian rights concern:",
    "choices": [
-    "Airspace above a building",
+    "Airspace above a building that can be sold separately from the land",
     "Mineral deposits",
     "Land bordering flowing water like a river or stream",
     "Land bordering a lake or ocean"
@@ -483,7 +483,7 @@
    "q": "Eminent domain is the power to:",
    "choices": [
     "Take private property for public use with just compensation",
-    "Evict tenants without cause",
+    "Evict tenants without cause when the owner wants to redevelop",
     "Tax property",
     "Zone land"
    ],
@@ -540,7 +540,7 @@
    "choices": [
     "Turning real property into personal property, like cutting timber",
     "Ending a lease",
-    "Splitting a lot in two",
+    "Splitting a single lot into two buildable parcels for separate sale to buyers",
     "Dividing joint tenancy shares"
    ],
    "answer": 0,

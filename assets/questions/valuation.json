@@ -216,7 +216,7 @@
    "category": "valuation",
    "q": "On an adjustable-rate mortgage, the margin is:",
    "choices": [
-    "the maximum rate increase allowed in any single year",
+    "the maximum rate increase allowed in any single year of the loan term after the fixed period",
     "the first interest-only period",
     "the number of percentage points the lender adds to the index to set your rate",
     "the total interest paid over the loan life"
@@ -230,7 +230,7 @@
    "category": "valuation",
    "q": "A lifetime adjustment cap on an ARM determines:",
    "choices": [
-    "how much the rate can increase in the first month only",
+    "how much the rate can increase in the first month after each adjustment date",
     "how many years the loan can last",
     "how much the lender may charge in origination fees",
     "how much the interest rate can increase in total over the life of the loan"
@@ -245,7 +245,7 @@
    "q": "A balloon loan has:",
    "choices": [
     "a larger-than-usual one-time payment, typically at the end of the loan term",
-    "a rate that never changes",
+    "a rate that never changes for as long as the loan is outstanding, regardless of the market",
     "payments that are always lower each month",
     "a down payment of exactly 20 percent"
    ],
@@ -301,7 +301,7 @@
    "q": "Depreciation in appraisal means:",
    "choices": [
     "Loss in value from wear, outdated design, or outside factors",
-    "A tax deduction only",
+    "A tax deduction the owner claims for wear on the building each year",
     "Loan paydown",
     "Price increase"
    ],
@@ -468,7 +468,7 @@
    "category": "valuation",
    "q": "Points on a loan are:",
    "choices": [
-    "Late fees",
+    "Late fees charged when a monthly payment arrives after the grace period",
     "A credit score",
     "Taxes",
     "Prepaid interest; 1 point equals 1% of the loan amount"
@@ -524,7 +524,7 @@
    "category": "valuation",
    "q": "Negative amortization happens when:",
    "choices": [
-    "Rates drop",
+    "Rates drop after the fixed period of an adjustable-rate loan",
     "Payments do not cover interest, so the balance grows",
     "Taxes rise",
     "The balance falls fast"
@@ -580,7 +580,7 @@
    "category": "valuation",
    "q": "Seller financing means:",
    "choices": [
-    "No deed changes hands ever",
+    "No deed changes hands until the last payment is made in full",
     "The buyer pays cash",
     "The seller acts as lender and the buyer pays over time",
     "The bank pays the seller"

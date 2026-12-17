@@ -217,7 +217,7 @@
    "q": "Prepaid interest charges due at closing cover:",
    "choices": [
     "daily interest between the closing date and the period covered by the first monthly payment",
-    "interest the seller owes to the agent after the sale",
+    "interest the seller owes the listing agent for the days the listing ran before the sale closed",
     "the loan's total interest for thirty years",
     "interest on the buyer's earnest money"
    ],
@@ -230,7 +230,7 @@
    "category": "settlement",
    "q": "When you refinance a mortgage, how long do you have to rescind (cancel) it?",
    "choices": [
-    "Until the end of the same day",
+    "Until the end of the same business day on which the loan funds and records",
     "Until midnight of the third business day after the transaction",
     "Thirty days after closing",
     "There is no right to cancel"
@@ -245,7 +245,7 @@
    "q": "RESPA applies to:",
    "choices": [
     "Federally related mortgage loans for 1-4 family residential property",
-    "Cash sales",
+    "Cash sales of residential property with no mortgage lender involved at all",
     "Commercial loans only",
     "All rentals"
    ],
@@ -258,7 +258,7 @@
    "category": "settlement",
    "q": "Under RESPA, a lender must give the Loan Estimate:",
    "choices": [
-    "Only if asked",
+    "Only if the borrower asks for one in writing before applying",
     "Within 3 business days after receiving the application",
     "30 days after closing",
     "At closing only"
@@ -314,7 +314,7 @@
    "category": "settlement",
    "q": "A debit on a closing statement means:",
    "choices": [
-    "A credit score drop",
+    "A drop in the buyer's credit score during underwriting",
     "A tax refund",
     "Money received",
     "Money owed by that party at closing"
@@ -370,7 +370,7 @@
    "category": "settlement",
    "q": "Recording a deed gives:",
    "choices": [
-    "A guarantee of value",
+    "A guarantee of value from the county for the recorded price",
     "Actual notice to neighbors",
     "Tax exemption",
     "Constructive notice to the public of the transfer"
@@ -426,7 +426,7 @@
    "category": "settlement",
    "q": "The settlement agent's job is to:",
    "choices": [
-    "Approve the loan",
+    "Approve the loan on the lender's behalf at the closing table",
     "Follow escrow instructions and disburse funds correctly",
     "Appraise the home",
     "Set the price"
@@ -484,7 +484,7 @@
    "choices": [
     "Illegal payments for referring settlement business",
     "Required by lenders",
-    "Allowed under $100",
+    "Allowed when the payment is under $100 and disclosed to the buyer",
     "Legal if disclosed in ads"
    ],
    "answer": 0,
@@ -538,7 +538,7 @@
    "category": "settlement",
    "q": "A deed in lieu of foreclosure:",
    "choices": [
-    "Sells to a third party",
+    "Sells the home to a third party before the foreclosure sale date",
     "Transfers title to the lender to avoid foreclosure",
     "Cancels taxes",
     "Creates a lease"

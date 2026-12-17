@@ -175,7 +175,7 @@
    "q": "Owner's title insurance protects the homeowner if:",
    "choices": [
     "the home loses market value after the purchase date",
-    "the lender fails to pay property taxes",
+    "the lender fails to pay the property taxes it collected in escrow from the borrower",
     "someone sues and claims an interest in the home from before the owner bought it",
     "the buyer misses a mortgage payment"
    ],
@@ -203,7 +203,7 @@
    "q": "A survey of a property is:",
    "choices": [
     "a drawing showing the lot, the house, other structures, and improvements",
-    "a written opinion of the home's market value",
+    "a written opinion of the home's market value prepared for the lender before closing",
     "a record of the owner's mortgage payments",
     "a list of all liens against the buyer"
    ],
@@ -230,7 +230,7 @@
    "category": "titledeeds",
    "q": "The security interest in a mortgage is what lets the lender:",
    "choices": [
-    "raise the interest rate at any time",
+    "raise the interest rate at any time the borrower misses a payment",
     "cancel the borrower's insurance",
     "foreclose if the borrower does not repay the money borrowed",
     "transfer title to the real estate agent"
@@ -245,7 +245,7 @@
    "q": "A legal description must:",
    "choices": [
     "Identify the parcel so it cannot be confused with another",
-    "Name the owner",
+    "Name the owner of record and the date the deed was recorded",
     "State the price",
     "Give the street address only"
    ],
@@ -272,7 +272,7 @@
    "category": "titledeeds",
    "q": "A lot and block description refers to:",
    "choices": [
-    "A deed restriction",
+    "A deed restriction recorded against the lot by the developer",
     "A tax bill",
     "A surveyor's notebook",
     "A recorded subdivision plat map"
@@ -398,7 +398,7 @@
    "category": "titledeeds",
    "q": "A cloud on title is:",
    "choices": [
-    "A tax increase",
+    "A tax increase that has not yet been billed to the owner",
     "A zoning change",
     "Bad weather at closing",
     "A claim or defect that makes title doubtful"
@@ -454,7 +454,7 @@
    "category": "titledeeds",
    "q": "Actual notice means:",
    "choices": [
-    "It is in a newspaper",
+    "It was published in a newspaper of general circulation in the county",
     "It is assumed",
     "It is recorded",
     "A person truly knows a fact, like seeing someone occupy the land"
@@ -510,7 +510,7 @@
    "category": "titledeeds",
    "q": "Deed restrictions (CC&Rs) are:",
    "choices": [
-    "Tax rules",
+    "Tax rules adopted by the county assessor for the subdivision",
     "Zoning laws",
     "Lease terms only",
     "Private limits on land use that run with the land"
@@ -567,7 +567,7 @@
    "q": "Subsurface rights include:",
    "choices": [
     "Minerals, oil, and gas below the surface",
-    "Airspace",
+    "Airspace above the parcel, which can be sold separately",
     "Water in a river only",
     "Only the topsoil"
    ],
