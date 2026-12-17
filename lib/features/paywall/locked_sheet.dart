@@ -121,8 +121,7 @@ class _LockedSheetState extends ConsumerState<_LockedSheet> {
                 final router = GoRouter.of(context);
                 Navigator.of(context).pop();
                 router.push('/paywall',
-                    extra: PaywallArgs(
-                        source: PaywallSource.limit, domainId: domainId));
+                    extra: const PaywallArgs(source: PaywallSource.limit));
               },
             ),
             if (domainId != null && canWatchAd) ...[

@@ -37,7 +37,7 @@ class _ResultsPageState extends ConsumerState<ResultsPage> {
   String _fmt(int sec) => '${sec ~/ 60}m ${sec % 60}s';
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final total = outcome.config.questions.length;
     final correct = outcome.correctCount;
     final pct = total == 0 ? 0 : (correct / total * 100).round();
