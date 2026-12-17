@@ -119,9 +119,11 @@ def main():
     shot("08c_explanation")
     sh("adb", "shell", "input", "keyevent", "4")  # back
     time.sleep(1)
-    tap_text("End session", timeout=8)
-    time.sleep(1)
-    tap_text("Settings", timeout=10)
+    # Confirm the end-session dialog (button, not its title), then
+    # Settings tab by coordinates.
+    sh("adb", "shell", "input", "tap", "725", "1395")
+    time.sleep(2)
+    sh("adb", "shell", "input", "tap", "972", "2258")
     time.sleep(2)
     shot("09_settings")
     # Launcher icon
