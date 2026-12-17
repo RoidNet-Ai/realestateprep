@@ -24,3 +24,15 @@ recolor:
   visible before exhaustion, 5 ad formats, banner above slim bar
   collapsing when unfilled, Pro removes ads, paywall close -> real
   discount -> home, Latin digits, WhatsApp button only, simple language.
+
+## Store identity (2026-12-17)
+
+Store name carries the concept, not only the generic keyword:
+"House Tour: Real Estate Exam" (28/30) with subtitle "Room-by-room
+license prep" (25/30); Arabic "جولة البيت: امتحان العقارات" (27/30)
+with subtitle "غرفة بعد غرفة نحو الرخصة" (24/30). Play short
+descriptions and both full descriptions (EN + AR, Play + iOS) say the
+same: rooms, open/locked doors, golden key, plus the disclaimer -
+original questions only, not official questions, not affiliated with
+any state licensing authority, state law varies. Evidence and asset
+gaps: docs/store/repetitive-content-safety.md.
