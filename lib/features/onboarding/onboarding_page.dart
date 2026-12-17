@@ -10,7 +10,7 @@ import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/widgets/house_art.dart';
 
-/// Four short steps: welcome and language, license class, test date, daily
+/// Four short steps: welcome, license class, test date, daily
 /// goal with a plan preview. The paywall follows right after the disclaimer.
 class OnboardingPage extends ConsumerStatefulWidget {
   const OnboardingPage({super.key});
@@ -116,7 +116,6 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
 
   Widget _welcome(BuildContext context) {
     final theme = Theme.of(context);
-    final progress = ref.watch(progressProvider);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -145,28 +144,6 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
               Expanded(child: Text(context.tr(k))),
             ]),
           ),
-        const SizedBox(height: 20),
-        Text(context.tr('settingsLanguage'),
-            style: theme.textTheme.titleMedium),
-        const SizedBox(height: 8),
-        Wrap(
-          spacing: 8,
-          children: [
-            for (final (code, label) in [
-              ('system', context.tr('langSystem')),
-              ('en', 'English'),
-              ('ar', 'العربية'),
-            ])
-              ChoiceChip(
-                label: Text(label),
-                selected: progress.localeCode == code,
-                onSelected: (_) =>
-                    ref.read(progressProvider.notifier).setLocale(code),
-              ),
-          ],
-        ),
-        const SizedBox(height: 8),
-        Text(context.tr('translatedNote'), style: theme.textTheme.bodySmall),
       ],
     );
   }

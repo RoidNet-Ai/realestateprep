@@ -13,7 +13,6 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/config/app_config.dart';
 import '../quiz/session.dart';
-import '../../core/theme/app_theme.dart';
 import '../../core/widgets/house_art.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
@@ -24,41 +23,14 @@ class PracticePage extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
+      appBar: AppBar(title: Text(context.tr('practiceTitle'))),
       body: ListView(
         padding: EdgeInsets.zero,
         children: [
-          Container(
-            color: AppColors.emeraldDeep,
-            child: SafeArea(
-              bottom: false,
-              child: Stack(
-                children: [
-                  const Positioned.fill(child: BlueprintArt(height: 120)),
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          context.tr('practiceTitle'),
-                          style: const TextStyle(
-                            color: AppColors.ivory,
-                            fontSize: 26,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                        const SizedBox(height: 4),
-                        Text(
-                          context.tr('roomsSub'),
-                          style: const TextStyle(
-                              color: AppColors.ivory, fontSize: 15),
-                        ),
-                      ],
-                    ),
-                  ),
-                ],
-              ),
-            ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+            child: Text(context.tr('roomsSub'),
+                style: Theme.of(context).textTheme.bodyMedium),
           ),
           const Padding(
             padding: EdgeInsets.fromLTRB(16, 14, 16, 0),
@@ -144,7 +116,7 @@ class _PracticeTile extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          FacadeArt(variant: index, height: 104),
+          FacadeArt(variant: index, height: 72),
           ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(

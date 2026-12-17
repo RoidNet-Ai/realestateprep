@@ -28,7 +28,8 @@ void main() {
 
   test('WhatsApp message is the development-intent wording', () {
     final s = File('lib/core/config/app_config.dart').readAsStringSync();
-    expect(s.contains('أرغب في الاستفسار عن خدمات تطوير التطبيقات'), isTrue);
+    // English only in this app (owner exception 2026-12-17).
+    expect(s.contains('I am coming from'), isTrue);
     expect(s.contains('custom app development services'), isTrue);
   });
 

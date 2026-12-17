@@ -588,6 +588,594 @@
    "answer": 1,
    "explanation": "Expired listings end authority; protection clauses may cover buyers introduced during the term.",
    "source": "Original study question; standard real estate principles (contracts and agency)"
+  },
+  {
+   "id": "ca-043",
+   "category": "contracts",
+   "q": "A seller rejects a buyer's offer in writing. Later the buyer says, 'I accept your original price anyway.' The offer is:",
+   "choices": [
+    "Still open for 30 days",
+    "Automatically a contract",
+    "Terminated by the rejection",
+    "Turned into an option"
+   ],
+   "answer": 2,
+   "explanation": "Rejection ends an offer; a new offer is needed. It does not stay open, become a contract by itself, or become an option without option consideration.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-044",
+   "category": "contracts",
+   "q": "A buyer makes an offer, then the seller changes the closing date and signs. Legally, the seller has made a:",
+   "choices": [
+    "Full acceptance",
+    "Counteroffer",
+    "Revocation",
+    "Novation"
+   ],
+   "answer": 1,
+   "explanation": "Changing a material term is a counteroffer that rejects the original offer. It is not acceptance, not the offeror revoking, and not a novation replacing a contract.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-045",
+   "category": "contracts",
+   "q": "Before the seller accepts, the buyer withdraws the offer and tells the seller. This is:",
+   "choices": [
+    "Revocation of the offer",
+    "Rescission of a contract",
+    "Breach of contract",
+    "Specific performance"
+   ],
+   "answer": 0,
+   "explanation": "An offeror may revoke before acceptance. Rescission cancels an existing contract, breach breaks one, and specific performance is a court remedy.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-046",
+   "category": "contracts",
+   "q": "An offer says it expires Friday at 5 p.m. No acceptance arrives by then. The offer:",
+   "choices": [
+    "Becomes a bilateral contract",
+    "Renews for a week",
+    "Turns into earnest money",
+    "Lapses by its own terms"
+   ],
+   "answer": 3,
+   "explanation": "Offers end at their stated deadline. Silence does not create a contract, renew the offer, or convert it into a deposit.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-047",
+   "category": "contracts",
+   "q": "Acceptance of an offer must generally be:",
+   "choices": [
+    "Kept secret until closing",
+    "Notarized in every state",
+    "Communicated to the offeror",
+    "Recorded in public records"
+   ],
+   "answer": 2,
+   "explanation": "Acceptance takes effect when communicated as the offer requires. It need not be secret, notarized, or recorded to form the contract, though deeds are recorded.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-048",
+   "category": "contracts",
+   "q": "A 16-year-old signs a purchase contract. In most states the contract is:",
+   "choices": [
+    "Void for everyone automatically",
+    "Voidable by the minor",
+    "Fully binding with no defense",
+    "A criminal act by the seller"
+   ],
+   "answer": 1,
+   "explanation": "Minors generally may void their contracts, so it is voidable by the minor. It is not automatically void for all, not fully binding, and not by itself a crime.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-049",
+   "category": "contracts",
+   "q": "A contract to sell a house for an illegal purpose, such as a drug lab, is:",
+   "choices": [
+    "Void because the purpose is unlawful",
+    "Voidable only by the buyer",
+    "Valid if in writing",
+    "Enforceable if both sign"
+   ],
+   "answer": 0,
+   "explanation": "A lawful purpose is required; an illegal-purpose contract is void. Writing and signatures do not cure illegality, and it is not merely voidable.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-050",
+   "category": "contracts",
+   "q": "Both sides honestly believe the lot is 1 acre, but it is really half an acre. This may be:",
+   "choices": [
+    "Fraud by both sides",
+    "Duress",
+    "Puffing",
+    "Mutual mistake"
+   ],
+   "answer": 3,
+   "explanation": "A shared error about a material fact is mutual mistake and may allow rescission. Fraud needs intent to deceive, duress is wrongful pressure, and puffing is exaggerated opinion.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-051",
+   "category": "contracts",
+   "q": "A seller knowingly hides a flooded basement and says it has 'never had water.' This is:",
+   "choices": [
+    "Puffing",
+    "A contingency",
+    "Fraud or misrepresentation",
+    "An opinion only, like saying the home feels cozy"
+   ],
+   "answer": 2,
+   "explanation": "A false statement of material fact to induce the sale is fraud/misrepresentation. Puffing is vague praise, a contingency is a contract condition, and 'never had water' is a factual claim, not mere opinion.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-052",
+   "category": "contracts",
+   "q": "An elderly seller is pressured by a trusted caregiver to sign over a house cheaply. This raises:",
+   "choices": [
+    "Novation",
+    "Undue influence",
+    "Subagency",
+    "Accretion"
+   ],
+   "answer": 1,
+   "explanation": "Overbearing pressure by a trusted person is undue influence, making the contract voidable. Novation, subagency, and accretion are unrelated concepts.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-053",
+   "category": "contracts",
+   "q": "A broker promises to pay a reward to anyone who finds a buyer, but nobody must perform. This is a:",
+   "choices": [
+    "Unilateral contract",
+    "Bilateral contract",
+    "Executed contract",
+    "Void contract"
+   ],
+   "answer": 0,
+   "explanation": "One promise exchanged for an act is unilateral. Bilateral exchanges promise for promise, executed is fully performed, and the reward promise is not void.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-054",
+   "category": "contracts",
+   "q": "An implied contract is created by:",
+   "choices": [
+    "A signed writing only, with signatures from both parties",
+    "A court judgment",
+    "Recording a deed",
+    "The actions and conduct of the parties"
+   ],
+   "answer": 3,
+   "explanation": "Implied contracts arise from conduct showing agreement. Express contracts use words, a judgment is a court order, and recording gives notice.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-055",
+   "category": "contracts",
+   "q": "A buyer pays for the right to buy a lot within 6 months at a set price. The seller must keep the offer open because of:",
+   "choices": [
+    "Earnest money alone",
+    "The statute of frauds",
+    "Option consideration",
+    "Dual agency"
+   ],
+   "answer": 2,
+   "explanation": "Option consideration buys the right and makes the offer irrevocable for the period. Earnest money secures a purchase contract, the statute of frauds requires writing, and dual agency is a representation form.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-056",
+   "category": "contracts",
+   "q": "A tenant may match any bona fide offer the landlord receives before the landlord sells to another. This is a:",
+   "choices": [
+    "Option",
+    "Right of first refusal",
+    "Leasehold estate",
+    "Remainder"
+   ],
+   "answer": 1,
+   "explanation": "A right of first refusal lets the holder match a third-party offer. An option fixes price and terms in advance, a leasehold is possession, and a remainder is a future ownership interest.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-057",
+   "category": "contracts",
+   "q": "In an installment land contract, the buyer usually holds:",
+   "choices": [
+    "Equitable title while the seller keeps legal title",
+    "Legal title from day one",
+    "No interest of any kind until the very last payment is made",
+    "Only a license"
+   ],
+   "answer": 0,
+   "explanation": "The buyer gets equitable title and possession while paying; the seller holds legal title as security. It is more than a license and legal title usually passes at the end.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-058",
+   "category": "contracts",
+   "q": "A buyer transfers contract rights to a new buyer, but the first buyer may still be liable. This is:",
+   "choices": [
+    "Delegation only",
+    "Novation",
+    "Rescission",
+    "Assignment"
+   ],
+   "answer": 3,
+   "explanation": "Assignment transfers rights; the assignor often remains liable unless released. Delegation transfers duties, novation substitutes a party with release, and rescission cancels.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-059",
+   "category": "contracts",
+   "q": "A buyer asks another person to make the payments the buyer owes. Transferring the duty is:",
+   "choices": [
+    "Assignment of rights",
+    "Option",
+    "Delegation",
+    "Subordination"
+   ],
+   "answer": 2,
+   "explanation": "Delegation transfers duties, while assignment transfers rights. An option is a purchase right and subordination changes lien priority.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-060",
+   "category": "contracts",
+   "q": "A purchase depends on the home appraising at least at the price. This condition is an:",
+   "choices": [
+    "Earnest money clause",
+    "Appraisal contingency",
+    "Liquidated damages clause",
+    "Habendum clause"
+   ],
+   "answer": 1,
+   "explanation": "A condition tied to appraised value is an appraisal contingency. Earnest money is the deposit, liquidated damages set breach amounts, and a habendum clause is in a deed.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-061",
+   "category": "contracts",
+   "q": "A buyer may cancel if a home inspection shows major defects, if the contract says so. This is an:",
+   "choices": [
+    "Inspection contingency",
+    "Financing contingency",
+    "Title contingency",
+    "Sale contingency"
+   ],
+   "answer": 0,
+   "explanation": "Inspection rights come from an inspection contingency. Financing, title, and home-sale contingencies cover loans, ownership defects, and selling another home.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-062",
+   "category": "contracts",
+   "q": "The contract sets a fixed sum the seller keeps if the buyer defaults. That sum is:",
+   "choices": [
+    "Punitive damages",
+    "Specific performance",
+    "Restitution",
+    "Liquidated damages"
+   ],
+   "answer": 3,
+   "explanation": "A pre-agreed breach amount is liquidated damages and is often the earnest money. Punitive damages punish, specific performance orders performance, and restitution restores benefits.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-063",
+   "category": "contracts",
+   "q": "After a contract is rescinded, the parties are generally returned to their prior positions. This restoration is:",
+   "choices": [
+    "Novation",
+    "Assignment",
+    "Restitution",
+    "Foreclosure"
+   ],
+   "answer": 2,
+   "explanation": "Restitution gives back money or benefits after rescission. Novation and assignment change parties, and foreclosure enforces a lien.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-064",
+   "category": "contracts",
+   "q": "A later signed paper changes the closing date in an existing contract. It is an:",
+   "choices": [
+    "Addendum added before signing only",
+    "Amendment",
+    "Counteroffer",
+    "Option"
+   ],
+   "answer": 1,
+   "explanation": "Changing an existing signed contract is an amendment. An addendum is usually attached as part of the original agreement, a counteroffer responds to an offer, and an option is a purchase right.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-065",
+   "category": "contracts",
+   "q": "A listing lets the owner sell alone without paying the broker, but only that broker may sell for a commission. This is:",
+   "choices": [
+    "Exclusive agency listing",
+    "Exclusive right to sell",
+    "Open listing",
+    "Net listing"
+   ],
+   "answer": 0,
+   "explanation": "In exclusive agency, the owner keeps the right to sell alone. Exclusive right to sell pays the broker even if the owner sells, open listing allows many brokers, and net listing pays above a net amount.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-066",
+   "category": "contracts",
+   "q": "A broker earns a commission by being the main cause of bringing buyer and seller together. This is:",
+   "choices": [
+    "Ready, willing, and able",
+    "Subagency",
+    "Commingling",
+    "Procuring cause"
+   ],
+   "answer": 3,
+   "explanation": "Procuring cause means the broker's efforts led to the sale. Ready, willing, and able describes a qualified buyer, subagency is delegated agency, and commingling mixes client money with the broker's.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-067",
+   "category": "contracts",
+   "q": "A buyer is financially able and agrees to the seller's terms. The buyer is:",
+   "choices": [
+    "A procuring cause",
+    "In breach",
+    "Ready, willing, and able",
+    "A subagent"
+   ],
+   "answer": 2,
+   "explanation": "Ready, willing, and able means prepared to buy on the seller's terms, which can earn a commission under some listings. It is not the broker's causation, a breach, or a subagency role.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-068",
+   "category": "contracts",
+   "q": "A listing has a clause paying the broker if the home sells shortly after expiration to a buyer the broker introduced. This is a:",
+   "choices": [
+    "Habendum clause",
+    "Broker protection clause",
+    "Acceleration clause",
+    "Defeasance clause"
+   ],
+   "answer": 1,
+   "explanation": "A protection (safety) clause covers post-expiration sales to registered prospects. Habendum is a deed clause, acceleration speeds a loan due date, and defeasance releases a mortgage.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-069",
+   "category": "contracts",
+   "q": "An agent must follow the client's lawful instructions. This fiduciary duty is:",
+   "choices": [
+    "Obedience",
+    "Loyalty",
+    "Disclosure",
+    "Accounting"
+   ],
+   "answer": 0,
+   "explanation": "Obedience is following lawful instructions. Loyalty is acting in the client's best interest, disclosure is sharing material facts, and accounting is handling money and documents properly.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-070",
+   "category": "contracts",
+   "q": "An agent must tell the client about offers and material facts. This duty is:",
+   "choices": [
+    "Obedience",
+    "Reasonable care",
+    "Confidentiality",
+    "Disclosure"
+   ],
+   "answer": 3,
+   "explanation": "Disclosure requires sharing material facts and offers. Obedience follows instructions, reasonable care uses skill, and confidentiality protects the client's private information.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-071",
+   "category": "contracts",
+   "q": "An agent must not reveal the seller's lowest acceptable price to buyers. This duty is:",
+   "choices": [
+    "Disclosure to everyone",
+    "Accounting",
+    "Confidentiality",
+    "Obedience to buyers"
+   ],
+   "answer": 2,
+   "explanation": "Confidentiality protects the client's private negotiating information. It does not require telling everyone, accounting is about funds, and obedience is owed to the client, not buyers.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-072",
+   "category": "contracts",
+   "q": "An agent uses professional skill and knowledge for the client. This duty is:",
+   "choices": [
+    "Loyalty only",
+    "Reasonable care and skill",
+    "Accounting",
+    "Disclosure of agency"
+   ],
+   "answer": 1,
+   "explanation": "Competent, careful service is the duty of reasonable care. Loyalty, accounting, and agency disclosure are separate fiduciary or statutory duties.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-073",
+   "category": "contracts",
+   "q": "The same brokerage represents buyer and seller with written consent where allowed. This is:",
+   "choices": [
+    "Dual agency",
+    "Designated agency",
+    "Subagency",
+    "Transaction brokerage"
+   ],
+   "answer": 0,
+   "explanation": "One brokerage representing both sides is dual agency and needs consent where legal. Designated agency assigns different agents, subagency delegates, and a transaction broker is a neutral facilitator in some states.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-074",
+   "category": "contracts",
+   "q": "A broker assigns one agent to the seller and another to the buyer in the same firm. This is:",
+   "choices": [
+    "Dual agency by one agent",
+    "Open listing",
+    "Net listing",
+    "Designated agency"
+   ],
+   "answer": 3,
+   "explanation": "Designated (appointed) agency keeps separate agents for each side within one brokerage. It is not one agent doing dual agency, and listings are employment contracts, not agency forms here.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-075",
+   "category": "contracts",
+   "q": "A licensee helps both sides with paperwork but represents neither as a fiduciary, where state law allows. This role is:",
+   "choices": [
+    "Dual agent",
+    "Subagent",
+    "Transaction broker",
+    "Attorney in fact"
+   ],
+   "answer": 2,
+   "explanation": "A transaction broker facilitates without full fiduciary loyalty where allowed. A dual agent represents both, a subagent acts for the listing broker, and an attorney in fact holds a power of attorney.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-076",
+   "category": "contracts",
+   "q": "Brokers agree together to charge the same commission rate. This is likely:",
+   "choices": [
+    "Legal if the agreed rates are fair to consumers",
+    "Price fixing, an antitrust violation",
+    "Puffing",
+    "A contingency"
+   ],
+   "answer": 1,
+   "explanation": "Competitors agreeing on commission rates is price fixing under antitrust law. Fairness does not make it legal, and it is not puffing or a contract condition; commissions are negotiable.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-077",
+   "category": "contracts",
+   "q": "Brokers agree not to show a discount broker's listings. This group boycott is:",
+   "choices": [
+    "An antitrust violation",
+    "A fiduciary duty",
+    "A legal marketing plan",
+    "Dual agency"
+   ],
+   "answer": 0,
+   "explanation": "Agreeing to boycott a competitor violates antitrust law. It is not a duty to clients, not lawful marketing, and not an agency relationship.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-078",
+   "category": "contracts",
+   "q": "An ad says 'best house in town, you will love it.' With no false facts, this is:",
+   "choices": [
+    "Fraud",
+    "Steering",
+    "Blockbusting",
+    "Puffing"
+   ],
+   "answer": 3,
+   "explanation": "Vague praise is puffing, not a factual claim. Fraud needs a false material fact, steering directs buyers by protected class, and blockbusting uses fear to induce sales.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-079",
+   "category": "contracts",
+   "q": "Client earnest money is deposited into the broker's personal account and mixed with office funds. This is:",
+   "choices": [
+    "Conversion only if spent",
+    "Accounting",
+    "Commingling",
+    "Escrow"
+   ],
+   "answer": 2,
+   "explanation": "Mixing client money with personal or office money is commingling. Conversion is using it, accounting is proper recordkeeping, and escrow is holding it for others properly.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-080",
+   "category": "contracts",
+   "q": "A broker spends a client's earnest money on office rent. This is:",
+   "choices": [
+    "Commingling only",
+    "Conversion",
+    "Disclosure",
+    "Subagency"
+   ],
+   "answer": 1,
+   "explanation": "Using client funds for the broker's own purposes is conversion, a serious violation. Commingling is mixing funds, disclosure is sharing facts, and subagency is delegated representation.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-081",
+   "category": "contracts",
+   "q": "Agency ends when the listing period runs out. This termination is by:",
+   "choices": [
+    "Expiration",
+    "Performance",
+    "Mutual agreement",
+    "Operation of law only"
+   ],
+   "answer": 0,
+   "explanation": "The term ending is expiration. Performance is completing the job, mutual agreement is both sides ending early, and operation of law covers events like death or bankruptcy.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-082",
+   "category": "contracts",
+   "q": "The house burns down before closing and the contract ends by law. Agency may terminate by:",
+   "choices": [
+    "Expiration",
+    "Performance",
+    "Revocation by the broker alone",
+    "Destruction of the property"
+   ],
+   "answer": 3,
+   "explanation": "Destruction of the subject property can end agency by operation of law. Expiration is time, performance is completion, and a broker cannot always revoke alone without consequences.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-083",
+   "category": "contracts",
+   "q": "A buyer agency agreement should clearly state:",
+   "choices": [
+    "The seller's lowest price",
+    "A guaranteed purchase price",
+    "Services, compensation, and the term",
+    "The appraisal value"
+   ],
+   "answer": 2,
+   "explanation": "Buyer agreements should state what services are provided, how the broker is paid, and how long it lasts. They do not reveal a seller's bottom line or guarantee price or appraisal.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ca-084",
+   "category": "contracts",
+   "q": "Before showing homes, many states require the agent to explain who the agent represents. This is:",
+   "choices": [
+    "Lead paint disclosure",
+    "Agency disclosure",
+    "Seller property disclosure",
+    "Closing disclosure"
+   ],
+   "answer": 1,
+   "explanation": "Agency disclosure explains representation relationships. Lead paint and seller disclosures concern property condition, and the Closing Disclosure is a loan form at settlement.",
+   "source": "General national real estate principles; state law varies"
   }
  ]
 }

@@ -588,6 +588,594 @@
    "answer": 2,
    "explanation": "The seller carries a note; title and lien terms are set in the contract.",
    "source": "Original study question; standard appraisal and mortgage finance principles"
+  },
+  {
+   "id": "vf-043",
+   "category": "valuation",
+   "q": "A buyer will not pay more for a home than a similar substitute costs. This value principle is:",
+   "choices": [
+    "Conformity",
+    "Progression",
+    "Substitution",
+    "Anticipation"
+   ],
+   "answer": 2,
+   "explanation": "Substitution says value is capped by the cost of an equally desirable substitute. Conformity is harmony with surroundings, progression is lower homes lifted by better ones, and anticipation is expected future benefits.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-044",
+   "category": "valuation",
+   "q": "Homes hold value best when they fit the neighborhood in size and style. This principle is:",
+   "choices": [
+    "Substitution",
+    "Conformity",
+    "Regression",
+    "Competition"
+   ],
+   "answer": 1,
+   "explanation": "Conformity means reasonable similarity supports value. Substitution compares alternatives, regression is a better home pulled down by lesser ones, and competition is supply versus demand.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-045",
+   "category": "valuation",
+   "q": "A modest home among much finer homes may gain value. This is:",
+   "choices": [
+    "Progression",
+    "Regression",
+    "Conformity",
+    "Balance"
+   ],
+   "answer": 0,
+   "explanation": "Progression lifts a lesser property near superior ones. Regression pulls a superior property down, conformity is fit, and balance is the right mix of land uses.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-046",
+   "category": "valuation",
+   "q": "The finest home in a declining area may lose value because of surroundings. This is:",
+   "choices": [
+    "Progression",
+    "Anticipation",
+    "Contribution",
+    "Regression"
+   ],
+   "answer": 3,
+   "explanation": "Regression is value loss from inferior surroundings. Progression is the opposite, anticipation looks to future benefits, and contribution values a feature by what it adds.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-047",
+   "category": "valuation",
+   "q": "A new pool costs $60,000 but adds only $25,000 to value. The pool's value is measured by:",
+   "choices": [
+    "Cost alone",
+    "Substitution",
+    "Contribution",
+    "Highest and best use"
+   ],
+   "answer": 2,
+   "explanation": "Contribution measures what a feature adds to total value, not its cost. Substitution compares substitutes and highest and best use is the most profitable legal use.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-048",
+   "category": "valuation",
+   "q": "Market value assumes a sale with:",
+   "choices": [
+    "A forced auction sale completed in a single day with no advertising at all",
+    "A willing buyer and seller, neither under pressure, after reasonable market exposure",
+    "A sale between relatives at a gift price",
+    "No financing available to anyone"
+   ],
+   "answer": 1,
+   "explanation": "Market value assumes arm's-length, informed parties and reasonable exposure time. Forced, gift, or no-financing sales may produce price, not market value.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-049",
+   "category": "valuation",
+   "q": "The price actually paid for a property is its:",
+   "choices": [
+    "Market price",
+    "Market value in every case",
+    "Assessed value",
+    "Insurable value"
+   ],
+   "answer": 0,
+   "explanation": "Market price is the actual transaction amount and may differ from market value. Assessed value is for taxes and insurable value is replacement cost for insurance.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-050",
+   "category": "valuation",
+   "q": "An appraiser adjusts a comparable sale that is larger than the subject. The adjustment is usually:",
+   "choices": [
+    "Upward to the comparable's price",
+    "Made to the subject's price",
+    "Ignored if the sale is recent",
+    "Downward to the comparable's price"
+   ],
+   "answer": 3,
+   "explanation": "Adjustments are made to the comparable to make it like the subject: a superior feature gets a downward adjustment. The subject is not adjusted, and size differences are not ignored.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-051",
+   "category": "valuation",
+   "q": "Seller-paid closing costs that inflate a comparable's price are handled in appraisal as:",
+   "choices": [
+    "Physical depreciation",
+    "External obsolescence",
+    "A financing concession adjustment",
+    "A tax adjustment for unpaid property taxes at closing"
+   ],
+   "answer": 2,
+   "explanation": "Concessions are adjusted so the comparable reflects cash-equivalent value. Depreciation and obsolescence are value-loss types, and taxes are not the concession adjustment.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-052",
+   "category": "valuation",
+   "q": "A worn roof near the end of its life is an example of:",
+   "choices": [
+    "Functional obsolescence",
+    "Physical depreciation",
+    "External obsolescence",
+    "Accrued interest"
+   ],
+   "answer": 1,
+   "explanation": "Wear and tear is physical depreciation. Functional obsolescence is outdated design, external obsolescence comes from outside forces, and accrued interest is loan interest owed.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-053",
+   "category": "valuation",
+   "q": "A home with one tiny bathroom for five bedrooms suffers from:",
+   "choices": [
+    "Functional obsolescence",
+    "Physical depreciation only",
+    "External obsolescence",
+    "Accretion"
+   ],
+   "answer": 0,
+   "explanation": "A design flaw for modern use is functional obsolescence. Physical depreciation is wear, external obsolescence is outside influence, and accretion is soil buildup.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-054",
+   "category": "valuation",
+   "q": "A new highway brings noise that lowers nearby home values. This loss is:",
+   "choices": [
+    "Functional obsolescence",
+    "Physical depreciation",
+    "Curable depreciation",
+    "External obsolescence"
+   ],
+   "answer": 3,
+   "explanation": "Value loss from outside the property is external (economic) obsolescence and is usually incurable. Functional and physical losses are within the property.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-055",
+   "category": "valuation",
+   "q": "Depreciation that can be fixed economically, like repainting, is:",
+   "choices": [
+    "Incurable depreciation",
+    "External obsolescence",
+    "Curable depreciation",
+    "Negative amortization"
+   ],
+   "answer": 2,
+   "explanation": "Curable means the cost to fix is justified by added value. Incurable is not economically fixable, external obsolescence is outside, and negative amortization is a loan balance growing.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-056",
+   "category": "valuation",
+   "q": "The age a home appears to be based on condition is its:",
+   "choices": [
+    "Actual age",
+    "Effective age",
+    "Remaining economic life",
+    "Chronological age"
+   ],
+   "answer": 1,
+   "explanation": "Effective age reflects condition and updates. Actual/chronological age is years since built, and remaining economic life is how long it should keep contributing value.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-057",
+   "category": "valuation",
+   "q": "Net operating income divided by value gives the:",
+   "choices": [
+    "Capitalization rate",
+    "Gross rent multiplier",
+    "Loan-to-value ratio",
+    "Debt-to-income ratio"
+   ],
+   "answer": 0,
+   "explanation": "Cap rate = NOI / value. GRM uses gross rent, LTV compares loan to value, and DTI compares debts to income.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-058",
+   "category": "valuation",
+   "q": "An appraiser weighs the three approaches and reaches one value opinion. This step is:",
+   "choices": [
+    "Depreciation",
+    "Amortization",
+    "Subordination",
+    "Reconciliation"
+   ],
+   "answer": 3,
+   "explanation": "Reconciliation (correlation) weighs each approach by reliability. Depreciation is value loss, amortization is loan payoff, and subordination changes lien priority.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-059",
+   "category": "valuation",
+   "q": "Appraisers in federally related transactions must generally follow:",
+   "choices": [
+    "RESPA kickback rules",
+    "Fair housing design rules",
+    "USPAP standards",
+    "Zoning ordinances only"
+   ],
+   "answer": 2,
+   "explanation": "The Uniform Standards of Professional Appraisal Practice govern appraisal work. RESPA, fair housing design, and zoning address settlement, accessibility, and land use.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-060",
+   "category": "valuation",
+   "q": "A broker's opinion of likely selling price, not a formal appraisal, is a:",
+   "choices": [
+    "A formal USPAP appraisal by a licensed appraiser",
+    "CMA or broker price opinion",
+    "Assessed value",
+    "Title opinion"
+   ],
+   "answer": 1,
+   "explanation": "A comparative market analysis or BPO helps pricing but is not an appraisal. Assessed value is for taxes and a title opinion concerns ownership.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-061",
+   "category": "valuation",
+   "q": "Fannie Mae and Freddie Mac mainly operate in the:",
+   "choices": [
+    "Secondary mortgage market",
+    "Primary market only",
+    "Title insurance market",
+    "Zoning process"
+   ],
+   "answer": 0,
+   "explanation": "They buy loans from lenders in the secondary market, providing liquidity. The primary market is where borrowers get loans, and they do not insure title or zone land.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-062",
+   "category": "valuation",
+   "q": "A loan insured by the Federal Housing Administration is an:",
+   "choices": [
+    "VA loan",
+    "Conventional loan",
+    "USDA loan",
+    "FHA loan"
+   ],
+   "answer": 3,
+   "explanation": "FHA insures loans made by approved lenders, often with lower down payments. VA guarantees loans for eligible veterans, conventional loans lack government insurance/guaranty, and USDA serves rural areas.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-063",
+   "category": "valuation",
+   "q": "A VA loan benefit for eligible veterans often includes:",
+   "choices": [
+    "No credit check or income check of any kind, ever",
+    "Free property taxes",
+    "No down payment and no monthly mortgage insurance",
+    "Guaranteed approval"
+   ],
+   "answer": 2,
+   "explanation": "VA loans can allow zero down and no PMI, though a funding fee may apply. Credit and income still matter, taxes are still owed, and approval is not guaranteed.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-064",
+   "category": "valuation",
+   "q": "USDA rural development loans are mainly for:",
+   "choices": [
+    "Only farm businesses",
+    "Eligible rural and some suburban homebuyers with income limits",
+    "Investors buying rental homes to hold for monthly income",
+    "Luxury second homes"
+   ],
+   "answer": 1,
+   "explanation": "USDA loans help eligible owner-occupants in designated areas, often with no down payment. They are not mainly for farm businesses, investors, or luxury second homes.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-065",
+   "category": "valuation",
+   "q": "Private mortgage insurance on a conventional loan usually protects:",
+   "choices": [
+    "The lender if the borrower defaults",
+    "The borrower from job loss",
+    "The home from fire",
+    "The seller from taxes"
+   ],
+   "answer": 0,
+   "explanation": "PMI protects the lender, allowing a smaller down payment. It is not income insurance, hazard insurance, or tax protection for the seller.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-066",
+   "category": "valuation",
+   "q": "FHA borrowers usually pay mortgage insurance premiums that go to:",
+   "choices": [
+    "The seller",
+    "The real estate broker",
+    "The county tax office",
+    "The FHA insurance fund"
+   ],
+   "answer": 3,
+   "explanation": "FHA MIP supports the insurance fund that backs FHA loans. It is not paid to the seller, broker, or tax office.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-067",
+   "category": "valuation",
+   "q": "The housing expense ratio compares housing costs to:",
+   "choices": [
+    "Net worth",
+    "Sale price",
+    "Gross monthly income",
+    "Loan balance"
+   ],
+   "answer": 2,
+   "explanation": "Housing ratio = PITI and related housing costs divided by gross monthly income. Net worth, price, and balance are used in other measures.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-068",
+   "category": "valuation",
+   "q": "Discount points paid to lower the interest rate are a form of:",
+   "choices": [
+    "Principal reduction",
+    "Prepaid interest",
+    "Property tax",
+    "Title insurance"
+   ],
+   "answer": 1,
+   "explanation": "Points are prepaid interest: 1 point equals 1% of the loan. They do not directly reduce principal, pay taxes, or buy title insurance.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-069",
+   "category": "valuation",
+   "q": "APR is useful because it reflects:",
+   "choices": [
+    "Interest plus many loan costs spread over the loan term",
+    "Only the monthly principal and interest payment amount",
+    "The home's appraised value",
+    "Property taxes and insurance only"
+   ],
+   "answer": 0,
+   "explanation": "APR includes interest and certain fees, helping compare loan cost. It is not just payment, value, or escrow items.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-070",
+   "category": "valuation",
+   "q": "On an ARM, the rate is usually the index plus the:",
+   "choices": [
+    "Cap",
+    "Floor",
+    "Points",
+    "Margin"
+   ],
+   "answer": 3,
+   "explanation": "ARM rate = index + margin, subject to caps and floors. Points are upfront fees, not part of the ongoing rate formula.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-071",
+   "category": "valuation",
+   "q": "An ARM cap that limits how much the rate can rise at one adjustment is a:",
+   "choices": [
+    "Lifetime cap on the total rate increase allowed",
+    "Margin",
+    "Periodic adjustment cap",
+    "Index"
+   ],
+   "answer": 2,
+   "explanation": "Periodic caps limit each adjustment; lifetime caps limit total increase over the loan. The index moves with the market and the margin is added to it.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-072",
+   "category": "valuation",
+   "q": "A loan where payments cover interest only for a period, then principal payments begin, is:",
+   "choices": [
+    "Fully amortizing loan",
+    "Interest-only loan",
+    "Reverse mortgage",
+    "Balloon loan only"
+   ],
+   "answer": 1,
+   "explanation": "Interest-only loans delay principal repayment. Fully amortizing loans pay principal each payment, reverse mortgages pay the borrower, and balloon loans end with a large payment.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-073",
+   "category": "valuation",
+   "q": "A reverse mortgage (HECM) is generally for homeowners who are:",
+   "choices": [
+    "Age 62 or older and live in the home",
+    "First-time buyers under 30",
+    "Investors renting the home",
+    "Borrowers with no equity"
+   ],
+   "answer": 0,
+   "explanation": "HECM reverse mortgages require age 62+, owner occupancy, and counseling, and they draw on equity. They are not for young buyers, rentals, or no-equity borrowers.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-074",
+   "category": "valuation",
+   "q": "A home equity line of credit (HELOC) is best described as:",
+   "choices": [
+    "A fixed-rate first mortgage used to buy the home",
+    "An unsecured credit card",
+    "A seller financing note",
+    "A revolving line secured by home equity"
+   ],
+   "answer": 3,
+   "explanation": "A HELOC lets the borrower draw, repay, and redraw up to a limit, secured by the home. It is not unsecured and usually is not the first purchase mortgage.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-075",
+   "category": "valuation",
+   "q": "A construction loan typically:",
+   "choices": [
+    "Pays the full amount before work starts",
+    "Needs no inspections",
+    "Pays funds in draws as building progresses",
+    "Is always a 30-year fixed loan"
+   ],
+   "answer": 2,
+   "explanation": "Construction loans disburse in stages after inspections. Full upfront payment, no inspections, and a standard 30-year term do not describe them.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-076",
+   "category": "valuation",
+   "q": "A clause allowing the lender to demand full payment if the home is sold is a:",
+   "choices": [
+    "Defeasance clause that releases the lien when paid",
+    "Due-on-sale (alienation) clause",
+    "Habendum clause",
+    "Subordination clause"
+   ],
+   "answer": 1,
+   "explanation": "Due-on-sale lets the lender call the loan on transfer. Defeasance releases the lien when paid, habendum is a deed clause, and subordination changes priority.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-077",
+   "category": "valuation",
+   "q": "A buyer takes over payments but the seller remains liable on the loan, without lender release. This is often:",
+   "choices": [
+    "Buying subject to the existing mortgage",
+    "Formal loan assumption with release",
+    "Novation",
+    "Seller financing"
+   ],
+   "answer": 0,
+   "explanation": "Subject-to means the loan stays in the seller's name. A formal assumption with release, a novation, or new seller financing changes liability or creates a new loan.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-078",
+   "category": "valuation",
+   "q": "A wraparound mortgage means the seller:",
+   "choices": [
+    "Pays off all existing liens and loans in full at the closing table",
+    "Rents the home back",
+    "Insures the title",
+    "Keeps the old loan and wraps it into a new larger loan to the buyer"
+   ],
+   "answer": 3,
+   "explanation": "In a wrap, the buyer pays the seller, who keeps paying the underlying loan. It does not pay off liens, create a leaseback, or insure title.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-079",
+   "category": "valuation",
+   "q": "Foreclosure through a court lawsuit is:",
+   "choices": [
+    "Nonjudicial foreclosure",
+    "Strict foreclosure only",
+    "Judicial foreclosure",
+    "Deed in lieu"
+   ],
+   "answer": 2,
+   "explanation": "Judicial foreclosure uses court process. Nonjudicial uses a power of sale in the security instrument, and a deed in lieu is voluntary transfer to the lender.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-080",
+   "category": "valuation",
+   "q": "The borrower's right to reclaim property after foreclosure sale by paying the debt, where state law allows, is:",
+   "choices": [
+    "Equitable redemption before sale",
+    "Statutory redemption",
+    "Deficiency judgment",
+    "Short sale"
+   ],
+   "answer": 1,
+   "explanation": "Statutory redemption is a post-sale right in some states. Equitable redemption is before sale, a deficiency is money still owed, and a short sale is a lender-approved sale for less than owed.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-081",
+   "category": "valuation",
+   "q": "After foreclosure, the lender sues for the amount still owed beyond the sale price. This is a:",
+   "choices": [
+    "Deficiency judgment",
+    "Satisfaction",
+    "Reconveyance",
+    "Redemption"
+   ],
+   "answer": 0,
+   "explanation": "A deficiency judgment seeks the shortfall where allowed. Satisfaction and reconveyance release liens, and redemption reclaims the property.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-082",
+   "category": "valuation",
+   "q": "Usury laws limit:",
+   "choices": [
+    "Commission rates charged by real estate brokers",
+    "Property tax rates",
+    "Appraisal fees only",
+    "The interest rate that may be charged"
+   ],
+   "answer": 3,
+   "explanation": "Usury caps interest, with many exemptions for regulated lenders. Commissions, taxes, and appraisal fees are governed elsewhere.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-083",
+   "category": "valuation",
+   "q": "A qualified mortgage rule mainly requires lenders to:",
+   "choices": [
+    "Approve every applicant who applies for a mortgage",
+    "Charge no interest",
+    "Verify the borrower's ability to repay",
+    "Use only ARMs"
+   ],
+   "answer": 2,
+   "explanation": "Ability-to-repay rules require documented income, debts, and payment capacity. They do not require approving everyone, zero interest, or ARM-only lending.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
+  },
+  {
+   "id": "vf-084",
+   "category": "valuation",
+   "q": "An escrow account for taxes and insurance helps the lender by:",
+   "choices": [
+    "Increasing the interest rate charged on the loan",
+    "Making sure those bills are paid to protect the collateral",
+    "Replacing title insurance",
+    "Paying the broker commission"
+   ],
+   "answer": 1,
+   "explanation": "Escrows collect monthly amounts so tax and insurance bills are paid on time. They do not set the rate, replace title coverage, or pay commissions.",
+   "source": "CFPB mortgage guidance and general appraisal principles; state law varies"
   }
  ]
 }

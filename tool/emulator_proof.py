@@ -109,13 +109,15 @@ def main():
     tap_text("All questions", timeout=10)
     time.sleep(2)
     shot("08_quiz")
-    # Tap an answer choice (second tile area) and check it: proves the
-    # question screen really accepts taps, not just renders.
+    # One tap on an answer must show correct/wrong + explanation at
+    # once in practice (no Check button anymore).
     sh("adb", "shell", "input", "tap", "540", "980")
-    time.sleep(1)
-    shot("08b_answer_tapped")
-    tap_text("Check", timeout=8)
     time.sleep(2)
+    shot("08b_answer_tapped")
+    xml = dump()
+    shown = any(w in xml for w in ("Correct", "Incorrect"))
+    print("INSTANT_ANSWER_SHOWN", shown)
+    print("EXPLANATION_SHOWN", "Explanation" in xml or "Correct answer" in xml)
     shot("08c_explanation")
     sh("adb", "shell", "input", "keyevent", "4")  # back
     time.sleep(1)

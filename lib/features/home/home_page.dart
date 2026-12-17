@@ -34,12 +34,27 @@ class HomePage extends ConsumerWidget {
     final pct = total == 0 ? 0 : (progress.answeredCount / total * 100).round();
 
     return Scaffold(
+      // Clear top bar (owner feedback: no top bar, cluttered header).
+      appBar: AppBar(
+        title: Text(context.tr('appName')),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.search),
+            tooltip: context.tr('homeQuickSearch'),
+            onPressed: () => context.push('/search'),
+          ),
+          IconButton(
+            icon: const Icon(Icons.bar_chart),
+            tooltip: context.tr('tabStats'),
+            onPressed: () => context.push('/stats'),
+          ),
+        ],
+      ),
       body: ListView(
         padding: EdgeInsets.zero,
         children: [
-          _ListingHeader(pct: pct),
           Padding(
-            padding: const EdgeInsets.fromLTRB(16, 14, 16, 24),
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -110,93 +125,6 @@ class HomePage extends ConsumerWidget {
             ),
           ),
         ],
-      ),
-    );
-  }
-}
-
-/// Emerald listing header: blueprint floor plan, app name, greeting and a
-/// gold key badge with the answered percent, like a price tag on a listing.
-class _ListingHeader extends StatelessWidget {
-  const _ListingHeader({required this.pct});
-  final int pct;
-
-  @override
-  Widget build(BuildContext context) {
-    return Container(
-      color: AppColors.emeraldDeep,
-      child: SafeArea(
-        bottom: false,
-        child: Stack(
-          children: [
-            const Positioned.fill(child: BlueprintArt(height: 190)),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(18, 10, 18, 18),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    children: [
-                      const GoldenKeyArt(size: 44),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Text(
-                          context.tr('appName'),
-                          style: const TextStyle(
-                            color: AppColors.ivory,
-                            fontSize: 24,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                      ),
-                      IconButton(
-                        icon: const Icon(Icons.search,
-                            color: AppColors.ivory),
-                        onPressed: () => context.push('/search'),
-                      ),
-                      IconButton(
-                        icon: const Icon(Icons.bar_chart,
-                            color: AppColors.ivory),
-                        onPressed: () => context.push('/stats'),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Text(
-                    context.tr('homeGreeting'),
-                    style: const TextStyle(
-                      color: AppColors.ivory,
-                      fontSize: 27,
-                      fontWeight: FontWeight.bold,
-                    ),
-                  ),
-                  const SizedBox(height: 10),
-                  Container(
-                    padding: const EdgeInsets.symmetric(
-                        horizontal: 12, vertical: 6),
-                    decoration: BoxDecoration(
-                      color: AppColors.gold,
-                      borderRadius: const BorderRadius.only(
-                        topLeft: Radius.circular(14),
-                        topRight: Radius.circular(4),
-                        bottomLeft: Radius.circular(4),
-                        bottomRight: Radius.circular(14),
-                      ),
-                    ),
-                    child: Text(
-                      '$pct%',
-                      style: const TextStyle(
-                        color: AppColors.ink,
-                        fontSize: 18,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ],
-        ),
       ),
     );
   }
@@ -300,7 +228,8 @@ class _DoorAction extends StatelessWidget {
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   color: AppColors.ivory,
-                  fontSize: 15,
+                  fontSize: 16,
+                  height: 1.25,
                   fontWeight: FontWeight.bold,
                 ),
               ),
@@ -371,7 +300,7 @@ class _RoomCard extends ConsumerWidget {
           children: [
             Stack(
               children: [
-                FacadeArt(variant: index, height: 96),
+                FacadeArt(variant: index, height: 72),
                 PositionedDirectional(
                   top: 10,
                   start: 12,

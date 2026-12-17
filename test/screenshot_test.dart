@@ -33,10 +33,6 @@ Future<void> _loadFonts() async {
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
     ..addFont(b('test/fonts/Roboto-Bold.ttf'));
   await roboto.load();
-  final naskh = FontLoader('NotoNaskh')
-    ..addFont(b('test/fonts/NotoNaskhArabic-Regular.ttf'))
-    ..addFont(b('test/fonts/NotoNaskhArabic-Bold.ttf'));
-  await naskh.load();
   final icons = File(
       '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
   if (icons.existsSync()) {
@@ -45,9 +41,6 @@ Future<void> _loadFonts() async {
     await l.load();
   }
 }
-
-ThemeData _withArabic(ThemeData t) => t.copyWith(
-    textTheme: t.textTheme.apply(fontFamilyFallback: const ['NotoNaskh']));
 
 String _lang = 'en';
 Brightness _bright = Brightness.light;
@@ -67,9 +60,9 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: _withArabic(AppTheme.build(_bright)),
+        theme: AppTheme.build(_bright),
         locale: Locale(_lang),
-        supportedLocales: const [Locale('en'), Locale('ar')],
+        supportedLocales: const [Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: child,
       ),
@@ -130,9 +123,8 @@ void main() {
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
+      // One tap answers and shows the explanation immediately.
       await tester.tap(find.text(q.choices[pick]));
-      await tester.pumpAndSettle();
-      await tester.tap(find.byType(FilledButton));
       await tester.pumpAndSettle();
     }
 
@@ -140,7 +132,7 @@ void main() {
     await _pumpScreen(tester, const HomePage(), prefs);
     await _pumpScreen(tester, const HomePage(), prefs);
 
-    for (final lang in ['en', 'ar']) {
+    for (final lang in ['en']) {
       _lang = lang;
       _bright = Brightness.light;
       await _pumpScreen(tester, const HomePage(), prefs);

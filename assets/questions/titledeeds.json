@@ -574,6 +574,594 @@
    "answer": 0,
    "explanation": "Mineral rights can be severed from surface ownership.",
    "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-042",
+   "category": "titledeeds",
+   "q": "A metes and bounds description starts and ends at a:",
+   "choices": [
+    "Principal meridian",
+    "Point of beginning",
+    "Benchmark only",
+    "Lot number"
+   ],
+   "answer": 1,
+   "explanation": "Metes and bounds traces boundaries from a point of beginning back to the start. Meridians belong to rectangular survey, benchmarks are elevation marks, and lot numbers are plat descriptions.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-043",
+   "category": "titledeeds",
+   "q": "A deed describes land as 'Lot 12, Block 4, Sunny Acres, as recorded in Plat Book 9.' This is a:",
+   "choices": [
+    "A recorded subdivision plat",
+    "A township and range",
+    "Compass directions only",
+    "A tax bill"
+   ],
+   "answer": 0,
+   "explanation": "Lot/block descriptions cite a recorded plat map. Township/range is rectangular survey, compass courses are metes and bounds, and a tax bill is not a legal description.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-044",
+   "category": "titledeeds",
+   "q": "In rectangular survey, ranges are measured east or west from a:",
+   "choices": [
+    "Base line",
+    "Benchmark",
+    "Section corner",
+    "Principal meridian"
+   ],
+   "answer": 3,
+   "explanation": "Ranges run east/west of a principal meridian; townships run north/south of a base line. Benchmarks mark elevation and section corners are local points.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-045",
+   "category": "titledeeds",
+   "q": "Township tiers are measured north or south from a:",
+   "choices": [
+    "Principal meridian",
+    "Guide meridian only",
+    "Base line",
+    "Point of beginning"
+   ],
+   "answer": 2,
+   "explanation": "Townships are counted from a base line. Ranges use a principal meridian, guide meridians correct convergence, and point of beginning is metes and bounds.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-046",
+   "category": "titledeeds",
+   "q": "A standard township is 6 miles by 6 miles, which equals:",
+   "choices": [
+    "6 square miles",
+    "36 square miles",
+    "640 acres",
+    "36 acres"
+   ],
+   "answer": 1,
+   "explanation": "6 x 6 = 36 square miles, containing 36 sections. 640 acres is one section, and 6 or 36 acres are far too small.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-047",
+   "category": "titledeeds",
+   "q": "One section is 1 mile by 1 mile, which equals:",
+   "choices": [
+    "640 acres",
+    "360 acres",
+    "43,560 acres",
+    "36 acres"
+   ],
+   "answer": 0,
+   "explanation": "A section contains 640 acres. 43,560 is square feet in one acre, and 360 or 36 acres do not equal a section.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-048",
+   "category": "titledeeds",
+   "q": "The NW 1/4 of a section contains:",
+   "choices": [
+    "40 acres",
+    "320 acres",
+    "640 acres",
+    "160 acres"
+   ],
+   "answer": 3,
+   "explanation": "640 / 4 = 160 acres for a quarter section. 40 acres is a quarter-quarter, 320 is a half section, and 640 is the whole section.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-049",
+   "category": "titledeeds",
+   "q": "The NE 1/4 of the SE 1/4 of a section contains:",
+   "choices": [
+    "10 acres",
+    "80 acres",
+    "40 acres",
+    "160 acres"
+   ],
+   "answer": 2,
+   "explanation": "A quarter of a quarter section is 640 / 16 = 40 acres. 160 is a quarter section, 80 is an eighth, and 10 is a quarter of 40.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-050",
+   "category": "titledeeds",
+   "q": "The S 1/2 of the NW 1/4 of a section contains:",
+   "choices": [
+    "40 acres",
+    "80 acres",
+    "160 acres",
+    "320 acres"
+   ],
+   "answer": 1,
+   "explanation": "A quarter section is 160 acres; half of it is 80. 40 is a quarter-quarter, 160 is the full quarter, and 320 is a half section.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-051",
+   "category": "titledeeds",
+   "q": "Sections in a township are numbered starting at the:",
+   "choices": [
+    "Northeast corner, snaking back and forth",
+    "Southwest corner in straight rows",
+    "Center section",
+    "Northwest corner only"
+   ],
+   "answer": 0,
+   "explanation": "Section 1 is at the northeast corner and numbering snakes west/east by rows to section 36 at the southeast. It does not start at the southwest, center, or northwest.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-052",
+   "category": "titledeeds",
+   "q": "Section 16 was traditionally reserved for:",
+   "choices": [
+    "Railroads",
+    "Churches",
+    "County courthouses",
+    "Public schools"
+   ],
+   "answer": 3,
+   "explanation": "In many states section 16 was set aside for schools. Railroads, churches, and courthouses were not the traditional reservation.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-053",
+   "category": "titledeeds",
+   "q": "A monument in surveying is:",
+   "choices": [
+    "A statue in a park",
+    "A recorded deed",
+    "A physical marker of a boundary point",
+    "An elevation benchmark only"
+   ],
+   "answer": 2,
+   "explanation": "Monuments are physical markers like iron pins or stones. A benchmark specifically marks elevation, and deeds record transfers, not boundary points.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-054",
+   "category": "titledeeds",
+   "q": "A benchmark is used to measure:",
+   "choices": [
+    "Acreage",
+    "Elevation",
+    "Frontage",
+    "Depth"
+   ],
+   "answer": 1,
+   "explanation": "Benchmarks are reference points for elevation. Acreage, frontage, and depth are horizontal measurements from surveys and descriptions.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-055",
+   "category": "titledeeds",
+   "q": "An ALTA survey is commonly required for:",
+   "choices": [
+    "Commercial property and extended title coverage",
+    "Every cash home sale, whatever the price or location",
+    "Zoning variances",
+    "Appraisal reconciliation"
+   ],
+   "answer": 0,
+   "explanation": "ALTA/NSPS surveys meet detailed standards often required by lenders and title insurers for commercial deals. They are not required for every cash sale or zoning/appraisal step.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-056",
+   "category": "titledeeds",
+   "q": "A legal description must be sufficient to:",
+   "choices": [
+    "State the sale price and the commission to be paid",
+    "Name the buyer's lender",
+    "List all furniture",
+    "Identify the parcel with reasonable certainty"
+   ],
+   "answer": 3,
+   "explanation": "A description must let a surveyor locate the exact parcel. Price, lender, and furniture belong in contracts, not the land description.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-057",
+   "category": "titledeeds",
+   "q": "The grantor in a deed is the:",
+   "choices": [
+    "Person receiving title",
+    "Notary",
+    "Person conveying title",
+    "Lender"
+   ],
+   "answer": 2,
+   "explanation": "The grantor gives title; the grantee receives it. A notary acknowledges signatures and a lender holds a lien, not the grantor role.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-058",
+   "category": "titledeeds",
+   "q": "The grantee in a deed is the:",
+   "choices": [
+    "Person conveying title",
+    "Person receiving title",
+    "Escrow agent",
+    "Surveyor"
+   ],
+   "answer": 1,
+   "explanation": "The grantee receives the interest conveyed by the grantor. Escrow agents and surveyors perform services and do not receive title.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-059",
+   "category": "titledeeds",
+   "q": "The habendum clause in a deed begins with words like:",
+   "choices": [
+    "'To have and to hold'",
+    "'For valuable consideration'",
+    "'In witness whereof'",
+    "'Being the same property'"
+   ],
+   "answer": 0,
+   "explanation": "Habendum means 'to have and to hold' and defines the estate granted. Consideration, signature, and prior-deed recitals appear in other clauses.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-060",
+   "category": "titledeeds",
+   "q": "A general warranty deed warrants title against defects:",
+   "choices": [
+    "Only during the grantor's ownership",
+    "Only after closing, once the buyer owns the property",
+    "Never",
+    "Arising at any time, even before the grantor owned it"
+   ],
+   "answer": 3,
+   "explanation": "General warranty covers the whole chain of title. Special warranty limits coverage to the grantor's period, and no warranty would be a quitclaim.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-061",
+   "category": "titledeeds",
+   "q": "A special warranty deed warrants title only against defects:",
+   "choices": [
+    "From the beginning of time, through every prior owner",
+    "After the buyer resells",
+    "Arising during the grantor's ownership",
+    "Caused by zoning"
+   ],
+   "answer": 2,
+   "explanation": "Special warranty covers the grantor's own period of ownership. General warranty reaches earlier defects, and zoning is not a title warranty.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-062",
+   "category": "titledeeds",
+   "q": "A bargain and sale deed generally implies the grantor:",
+   "choices": [
+    "Guarantees against all title defects forever, without limit",
+    "Holds title and has the right to convey, with limited warranties",
+    "Owns nothing",
+    "Is the lender"
+   ],
+   "answer": 1,
+   "explanation": "Bargain and sale deeds imply ownership and right to convey but give fewer covenants than warranty deeds. They are not full guarantees or lender documents.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-063",
+   "category": "titledeeds",
+   "q": "A quitclaim deed is often used to:",
+   "choices": [
+    "Clear a possible claim or transfer between family members",
+    "Guarantee perfect title free of every possible defect",
+    "Replace a mortgage",
+    "Create a subdivision plat"
+   ],
+   "answer": 0,
+   "explanation": "Quitclaims release whatever interest the grantor has, useful for clearing clouds or family transfers. They give no title guarantee and do not replace loans or plats.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-064",
+   "category": "titledeeds",
+   "q": "An executor's deed is used when:",
+   "choices": [
+    "A sheriff forecloses and sells the property at auction",
+    "A trustee sells under a deed of trust",
+    "The government grants public land",
+    "An estate representative sells a deceased person's property"
+   ],
+   "answer": 3,
+   "explanation": "Executors convey estate property under probate authority. Sheriff, trustee, and patent deeds come from foreclosure, trust deeds, and government grants.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-065",
+   "category": "titledeeds",
+   "q": "A trustee's deed is typically issued after:",
+   "choices": [
+    "Probate of a deceased owner who left no will",
+    "A tax sale only",
+    "A nonjudicial foreclosure sale under a deed of trust",
+    "Recording a plat"
+   ],
+   "answer": 2,
+   "explanation": "Trustees sell property after default under a deed of trust and issue a trustee's deed. Probate uses executor deeds and plats create subdivisions.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-066",
+   "category": "titledeeds",
+   "q": "A patent deed conveys title from:",
+   "choices": [
+    "A lender to a borrower",
+    "The government to a private owner",
+    "A seller to a buyer with warranty",
+    "An estate to heirs"
+   ],
+   "answer": 1,
+   "explanation": "Land patents are original government grants. Private sales, loans, and estates use warranty, mortgage, or executor documents.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-067",
+   "category": "titledeeds",
+   "q": "Acknowledgment of a deed by a notary mainly:",
+   "choices": [
+    "Verifies identity and voluntary signing for recording",
+    "Guarantees that title is clear of all liens and claims",
+    "Transfers title by itself",
+    "Sets the sale price"
+   ],
+   "answer": 0,
+   "explanation": "Acknowledgment authenticates the signer so the deed can be recorded. It does not guarantee title, transfer ownership alone, or set price.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-068",
+   "category": "titledeeds",
+   "q": "In a race-notice state, priority generally goes to the buyer who:",
+   "choices": [
+    "Pays the most money",
+    "Moves into the home first and changes all the locks",
+    "Signs first but never records",
+    "Records first without notice of an earlier unrecorded deed"
+   ],
+   "answer": 3,
+   "explanation": "Race-notice protects a later good-faith buyer who records first. Price, occupancy, or an unrecorded earlier signature does not win under that rule.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-069",
+   "category": "titledeeds",
+   "q": "A wild deed is a deed that:",
+   "choices": [
+    "Has no grantor",
+    "Transfers a zoo, its animals, its land, and all of its buildings",
+    "Is recorded outside the chain of title and gives no constructive notice",
+    "Is signed by a minor"
+   ],
+   "answer": 2,
+   "explanation": "A wild deed cannot be found through the chain of title, so it does not give constructive notice. It is not about animals, missing grantors, or minors.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-070",
+   "category": "titledeeds",
+   "q": "Before closing, an attorney reviews a summary of every recorded document affecting the parcel. That summary is an:",
+   "choices": [
+    "A title insurance policy issued by a title company",
+    "A summary of recorded documents affecting title",
+    "An appraisal",
+    "A survey map"
+   ],
+   "answer": 1,
+   "explanation": "An abstract summarizes the record chain for an attorney's opinion. Title insurance indemnifies, appraisals value, and surveys map boundaries.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-071",
+   "category": "titledeeds",
+   "q": "Marketable title is title that is:",
+   "choices": [
+    "Free from reasonable doubt and defects a buyer must accept",
+    "Insurable only with many exceptions listed in the policy",
+    "Guaranteed by the seller's word",
+    "Recorded in another state"
+   ],
+   "answer": 0,
+   "explanation": "Marketable title is reasonably free of defects and litigation risk. Insurable title may still have exceptions, and a seller's word or wrong-state recording is not enough.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-072",
+   "category": "titledeeds",
+   "q": "An old unpaid lien appears in the records and makes a buyer hesitate. In title terms, it is a:",
+   "choices": [
+    "A weather condition that damages the roof and siding",
+    "A type of easement",
+    "A zoning overlay",
+    "A claim or defect that casts doubt on ownership"
+   ],
+   "answer": 3,
+   "explanation": "Clouds include liens, claims, or errors that impair marketability and may need a quiet-title action. They are not weather, easements, or zoning.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-073",
+   "category": "titledeeds",
+   "q": "A quiet title action is a lawsuit to:",
+   "choices": [
+    "Evict a tenant who stopped paying rent on time",
+    "Foreclose a mortgage",
+    "Remove a cloud and establish ownership",
+    "Change zoning"
+   ],
+   "answer": 2,
+   "explanation": "Quiet title asks a court to settle competing claims. Eviction, foreclosure, and zoning changes use different proceedings.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-074",
+   "category": "titledeeds",
+   "q": "A lis pendens gives notice that:",
+   "choices": [
+    "Taxes are due and must be paid before closing",
+    "A lawsuit affecting the property is pending",
+    "A deed was recorded",
+    "An easement was granted"
+   ],
+   "answer": 1,
+   "explanation": "Lis pendens warns buyers that litigation may affect title. Tax bills, deed recording, and easement grants have their own notices.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-075",
+   "category": "titledeeds",
+   "q": "Adverse possession requires possession that is:",
+   "choices": [
+    "Actual, open, exclusive, hostile, and continuous for the statutory period",
+    "Secret, occasional, and only at night when nobody is watching at all",
+    "With the owner's written permission",
+    "For 30 days"
+   ],
+   "answer": 0,
+   "explanation": "The classic elements are actual, open/notorious, exclusive, hostile, and continuous. Permission defeats hostility, secrecy defeats openness, and periods are years, set by state law.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-076",
+   "category": "titledeeds",
+   "q": "Tacking in adverse possession means:",
+   "choices": [
+    "Recording two deeds",
+    "Paying the property taxes twice in the same calendar year",
+    "Joining two lots",
+    "Adding a prior possessor's time to reach the statutory period"
+   ],
+   "answer": 3,
+   "explanation": "Successive possessors in privity may tack time together. It is not double recording, double taxes, or lot consolidation.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-077",
+   "category": "titledeeds",
+   "q": "Color of title means the claimant holds:",
+   "choices": [
+    "Perfect marketable title with no defects of any kind",
+    "A paint sample",
+    "A document that appears to give title but is defective",
+    "A title insurance policy"
+   ],
+   "answer": 2,
+   "explanation": "Color of title is an apparent but flawed instrument, sometimes shortening the adverse possession period. It is not perfect title or insurance.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-078",
+   "category": "titledeeds",
+   "q": "Dedication occurs when an owner:",
+   "choices": [
+    "Sells the mineral rights under the land to a company",
+    "Gives land for public use, such as streets in a subdivision",
+    "Grants an easement to a neighbor",
+    "Records a mortgage"
+   ],
+   "answer": 1,
+   "explanation": "Dedication transfers land or rights to the public, often roads and parks in plats. Mineral sales, private easements, and mortgages are private transactions.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-079",
+   "category": "titledeeds",
+   "q": "Transferable development rights allow an owner to:",
+   "choices": [
+    "Sell unused building density to another parcel where allowed",
+    "Avoid all zoning rules on every parcel the owner holds",
+    "Transfer a mortgage",
+    "Create a life estate"
+   ],
+   "answer": 0,
+   "explanation": "TDR programs move development potential from a sending to a receiving site under local rules. They do not erase zoning, transfer loans, or create life estates.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-080",
+   "category": "titledeeds",
+   "q": "A transfer on death (beneficiary) deed, where allowed, passes property:",
+   "choices": [
+    "Immediately at signing, while the owner is still alive and living there",
+    "Only to the state",
+    "After foreclosure",
+    "At the owner's death without probate, while revocable during life"
+   ],
+   "answer": 3,
+   "explanation": "TOD deeds are revocable during life and effective at death in states that authorize them. They do not transfer immediately, to the state, or through foreclosure.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-081",
+   "category": "titledeeds",
+   "q": "Covenants, conditions, and restrictions (CC&Rs) are enforced mainly by:",
+   "choices": [
+    "The county tax office that collects property taxes",
+    "The lender only",
+    "The HOA and property owners under the documents",
+    "The appraiser"
+   ],
+   "answer": 2,
+   "explanation": "CC&Rs are private restrictions enforced by the association and owners. Tax offices collect taxes, lenders enforce loans, and appraisers value property.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-082",
+   "category": "titledeeds",
+   "q": "An equitable servitude is a restriction enforced in equity even if:",
+   "choices": [
+    "Nobody has notice of the restriction at any time",
+    "It does not strictly run with the land at law",
+    "It was never written anywhere",
+    "The owner objects"
+   ],
+   "answer": 1,
+   "explanation": "Equitable servitudes bind successors with notice when intent and touch-and-concern are shown. Notice and a writing or common scheme matter; owner objection alone does not defeat it.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
+  },
+  {
+   "id": "td-083",
+   "category": "titledeeds",
+   "q": "Air rights above a building can generally be:",
+   "choices": [
+    "Sold or leased separately from the surface",
+    "Never transferred separately from the surface land",
+    "Owned only by airlines",
+    "Taxed as personal property only"
+   ],
+   "answer": 0,
+   "explanation": "Air rights are real property interests that can be conveyed for development. They are not limited to airlines and are not merely personal property.",
+   "source": "BLM rectangular survey guidance and general title principles; state law varies"
   }
  ]
 }

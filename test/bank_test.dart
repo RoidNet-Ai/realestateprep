@@ -4,7 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('bank: 294 questions, valid shape, unique ids', () {
+  test('bank: 588 questions, valid shape, unique ids', () {
     final manifest =
         jsonDecode(File('assets/questions/manifest.json').readAsStringSync())
             as Map<String, dynamic>;
@@ -25,6 +25,6 @@ void main() {
         expect((q['source'] as String).isNotEmpty, isTrue);
       }
     }
-    expect(total, 294);
+    expect(total, 588);
   });
 }
