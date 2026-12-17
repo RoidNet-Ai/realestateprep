@@ -664,7 +664,7 @@
    "category": "valuation",
    "q": "Market value assumes a sale with:",
    "choices": [
-    "A forced auction in one day",
+    "A forced auction sale completed in a single day with no advertising at all",
     "A willing buyer and seller, neither under pressure, after reasonable market exposure",
     "A sale between relatives at a gift price",
     "No financing available to anyone"
@@ -709,7 +709,7 @@
     "Physical depreciation",
     "External obsolescence",
     "A financing concession adjustment",
-    "A tax adjustment"
+    "A tax adjustment for unpaid property taxes at closing"
    ],
    "answer": 2,
    "explanation": "Concessions are adjusted so the comparable reflects cash-equivalent value. Depreciation and obsolescence are value-loss types, and taxes are not the concession adjustment.",
@@ -832,7 +832,7 @@
    "category": "valuation",
    "q": "A broker's opinion of likely selling price, not a formal appraisal, is a:",
    "choices": [
-    "USPAP appraisal",
+    "A formal USPAP appraisal by a licensed appraiser",
     "CMA or broker price opinion",
     "Assessed value",
     "Title opinion"
@@ -874,7 +874,7 @@
    "category": "valuation",
    "q": "A VA loan benefit for eligible veterans often includes:",
    "choices": [
-    "No credit check ever",
+    "No credit check or income check of any kind, ever",
     "Free property taxes",
     "No down payment and no monthly mortgage insurance",
     "Guaranteed approval"
@@ -890,7 +890,7 @@
    "choices": [
     "Only farm businesses",
     "Eligible rural and some suburban homebuyers with income limits",
-    "Investors buying rentals",
+    "Investors buying rental homes to hold for monthly income",
     "Luxury second homes"
    ],
    "answer": 1,
@@ -959,7 +959,7 @@
    "q": "APR is useful because it reflects:",
    "choices": [
     "Interest plus many loan costs spread over the loan term",
-    "Only the monthly payment",
+    "Only the monthly principal and interest payment amount",
     "The home's appraised value",
     "Property taxes and insurance only"
    ],
@@ -986,7 +986,7 @@
    "category": "valuation",
    "q": "An ARM cap that limits how much the rate can rise at one adjustment is a:",
    "choices": [
-    "Lifetime cap",
+    "Lifetime cap on the total rate increase allowed",
     "Margin",
     "Periodic adjustment cap",
     "Index"
@@ -1028,7 +1028,7 @@
    "category": "valuation",
    "q": "A home equity line of credit (HELOC) is best described as:",
    "choices": [
-    "A fixed first mortgage only",
+    "A fixed-rate first mortgage used to buy the home",
     "An unsecured credit card",
     "A seller financing note",
     "A revolving line secured by home equity"
@@ -1056,7 +1056,7 @@
    "category": "valuation",
    "q": "A clause allowing the lender to demand full payment if the home is sold is a:",
    "choices": [
-    "Defeasance clause",
+    "Defeasance clause that releases the lien when paid",
     "Due-on-sale (alienation) clause",
     "Habendum clause",
     "Subordination clause"
@@ -1084,7 +1084,7 @@
    "category": "valuation",
    "q": "A wraparound mortgage means the seller:",
    "choices": [
-    "Pays off all liens at closing",
+    "Pays off all existing liens and loans in full at the closing table",
     "Rents the home back",
     "Insures the title",
     "Keeps the old loan and wraps it into a new larger loan to the buyer"
@@ -1140,7 +1140,7 @@
    "category": "valuation",
    "q": "Usury laws limit:",
    "choices": [
-    "Commission rates",
+    "Commission rates charged by real estate brokers",
     "Property tax rates",
     "Appraisal fees only",
     "The interest rate that may be charged"
@@ -1154,7 +1154,7 @@
    "category": "valuation",
    "q": "A qualified mortgage rule mainly requires lenders to:",
    "choices": [
-    "Approve every applicant",
+    "Approve every applicant who applies for a mortgage",
     "Charge no interest",
     "Verify the borrower's ability to repay",
     "Use only ARMs"
@@ -1168,7 +1168,7 @@
    "category": "valuation",
    "q": "An escrow account for taxes and insurance helps the lender by:",
    "choices": [
-    "Increasing the interest rate",
+    "Increasing the interest rate charged on the loan",
     "Making sure those bills are paid to protect the collateral",
     "Replacing title insurance",
     "Paying the broker commission"

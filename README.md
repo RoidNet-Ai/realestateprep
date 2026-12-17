@@ -17,7 +17,7 @@ the license exam itself is in English.
   is wrong. Tap an answer in practice and the result, correct
   answer and explanation appear at once.
 
-- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 178 of 588 questions (30.3%), under the 40% test cap.
+- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 120 of 588 questions (20.4%), under the 40% test cap.
 
 - The RESPA & Settlement section cites 12 CFR 1024.14 (ecfr.gov, fetched
   2026-12-01): no referral fees, no split charges except for actual

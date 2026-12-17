@@ -679,7 +679,7 @@
    "q": "The Civil Rights Act of 1866 is important in housing because it:",
    "choices": [
     "Bans racial discrimination in property transactions with no exemptions",
-    "Created the 7 protected classes",
+    "Created the 7 protected classes listed in the Fair Housing Act",
     "Only covers federally funded housing",
     "Set lead paint rules"
    ],
@@ -706,7 +706,7 @@
    "category": "law",
    "q": "Housing for older persons may lawfully exclude children if it meets federal rules, such as:",
    "choices": [
-    "Any building with a pool",
+    "Any building with a pool and a clubhouse for residents",
     "Owner lives on site",
     "At least 80% of units occupied by someone 55 or older",
     "Rent is above market"
@@ -720,7 +720,7 @@
    "category": "law",
    "q": "A housing ad says 'Christian home, no others.' This likely violates fair housing rules on:",
    "choices": [
-    "Lead disclosure",
+    "Lead disclosure for homes built before 1978",
     "Discriminatory advertising",
     "Zoning",
     "Eminent domain"
@@ -735,7 +735,7 @@
    "q": "New multifamily buildings built for first occupancy after March 13, 1991, with 4 or more units must generally have:",
    "choices": [
     "Accessible common areas and adaptable units",
-    "An elevator in every building",
+    "An elevator in every building, whatever its height",
     "No families with children",
     "Free parking for all"
    ],
@@ -776,7 +776,7 @@
    "category": "law",
    "q": "Before buying pre-1978 housing, the buyer generally must be given:",
    "choices": [
-    "A free new roof",
+    "A free new roof and new windows installed before closing",
     "A 10-day opportunity to inspect for lead hazards, unless waived",
     "A 1-year warranty",
     "A zoning variance"
@@ -874,7 +874,7 @@
    "category": "law",
    "q": "A church wants to operate in a residential zone where churches are allowed with approval. This needs a:",
    "choices": [
-    "Variance",
+    "Variance from the setback rules for a hardship",
     "Spot zoning",
     "Conditional use permit",
     "Escheat"
@@ -972,7 +972,7 @@
    "category": "law",
    "q": "Radon is best described as:",
    "choices": [
-    "A type of mold",
+    "A type of mold that grows in damp basements and walls",
     "Lead in paint",
     "A flood zone",
     "A colorless, odorless radioactive gas from soil"
@@ -986,7 +986,7 @@
    "category": "law",
    "q": "CERCLA (Superfund) mainly deals with:",
    "choices": [
-    "Fair housing classes",
+    "Fair housing protected classes and advertising rules",
     "Mortgage disclosures",
     "Cleanup of hazardous waste sites and liability",
     "Zoning variances"
@@ -1000,7 +1000,7 @@
    "category": "law",
    "q": "A buyer of contaminated land may avoid CERCLA liability by showing proper inquiry before purchase. This defense is:",
    "choices": [
-    "Mrs. Murphy exemption",
+    "Mrs. Murphy exemption for small owner-occupied buildings",
     "Innocent landowner / bona fide prospective purchaser",
     "Homestead exemption",
     "1031 exchange"
@@ -1015,7 +1015,7 @@
    "q": "Wetlands rules may limit building because wetlands:",
    "choices": [
     "Filter water and support wildlife and flood control",
-    "Are always owned by the state",
+    "Are always owned by the state and cannot be privately held",
     "Cannot be sold",
     "Have no environmental value"
    ],
@@ -1042,7 +1042,7 @@
    "category": "law",
    "q": "A buyer asks about sex offenders nearby. The safest lawful response is generally to:",
    "choices": [
-    "Promise none live nearby",
+    "Promise that none live nearby and the area is completely safe",
     "Refuse to sell",
     "Direct the buyer to the official registry and follow state law",
     "Steer the buyer elsewhere"
@@ -1056,7 +1056,7 @@
    "category": "law",
    "q": "Property tax is usually calculated from:",
    "choices": [
-    "Sale price only, always",
+    "Sale price only, always, with no assessment ratio applied",
     "Assessed value multiplied by the tax rate",
     "Mortgage balance",
     "Rent collected"
@@ -1098,7 +1098,7 @@
    "category": "law",
    "q": "A 1031 exchange lets an investor defer tax when exchanging:",
    "choices": [
-    "A personal home for a vacation home",
+    "A personal home exchanged for a vacation home of equal value",
     "Stocks for bonds",
     "Like-kind investment or business real property",
     "A car for a truck"
@@ -1127,7 +1127,7 @@
    "q": "ECOA prohibits credit discrimination based on factors including:",
    "choices": [
     "Race, sex, marital status, and age (with limits)",
-    "Credit history",
+    "Credit history, payment record, and outstanding debts",
     "Income amount",
     "Property value"
    ],
@@ -1142,7 +1142,7 @@
    "choices": [
     "Every private single-family home",
     "Only new subdivisions",
-    "All rental apartments",
+    "All rental apartments, including small owner-occupied buildings",
     "Public accommodations and commercial facilities"
    ],
    "answer": 3,
@@ -1154,7 +1154,7 @@
    "category": "law",
    "q": "A flood zone determination matters to a lender because:",
    "choices": [
-    "The home cannot be sold",
+    "The home cannot be sold or financed until the zone changes",
     "Taxes are doubled",
     "Flood insurance may be required in a high-risk flood area",
     "Title cannot transfer"

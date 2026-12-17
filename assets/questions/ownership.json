@@ -916,7 +916,7 @@
    "category": "ownership",
    "q": "Which test helps decide if an item is a fixture?",
    "choices": [
-    "Its color matches the room",
+    "Its color and style match the rest of the room perfectly",
     "It was bought on sale",
     "The seller likes it",
     "How it is attached and intended to stay"
@@ -944,7 +944,7 @@
    "category": "ownership",
    "q": "A restaurant tenant installs a walk-in cooler for the business. At lease end, trade fixtures usually:",
    "choices": [
-    "Always become the landlord's property at once",
+    "Always become the landlord's property at once when installed",
     "May be removed if removal does not seriously damage the building",
     "Must be left even if the lease says otherwise",
     "Turn into an easement"
@@ -1028,7 +1028,7 @@
    "category": "ownership",
    "q": "A homestead exemption mainly helps a homeowner by:",
    "choices": [
-    "Removing all property taxes",
+    "Removing all property taxes on the home every year",
     "Guaranteeing a mortgage approval",
     "Allowing any home business",
     "Protecting some home equity from certain creditors"
@@ -1084,7 +1084,7 @@
    "category": "ownership",
    "q": "In a housing cooperative, the resident typically receives:",
    "choices": [
-    "A deed to the unit",
+    "A deed to the unit and its share of common elements",
     "Fee simple title to the land",
     "A timeshare week",
     "Shares in the corporation plus a proprietary lease"
@@ -1140,7 +1140,7 @@
    "category": "ownership",
    "q": "A deed is signed but kept in the seller's drawer and never given to the buyer. Title generally:",
    "choices": [
-    "Passes at signing alone",
+    "Passes at signing alone, even if kept in a drawer",
     "Passes when taxes are paid",
     "Passes after 30 days",
     "Does not pass until delivery and acceptance"
@@ -1154,7 +1154,7 @@
    "category": "ownership",
    "q": "Recording a deed in the public records mainly gives:",
    "choices": [
-    "A guarantee the deed is valid",
+    "A guarantee from the county that the deed is fully valid",
     "Insurance against all title defects",
     "Constructive notice to later buyers and lenders",
     "Permission to build"

@@ -763,7 +763,7 @@
    "q": "An ALTA survey is commonly required for:",
    "choices": [
     "Commercial property and extended title coverage",
-    "Every cash home sale",
+    "Every cash home sale, whatever the price or location",
     "Zoning variances",
     "Appraisal reconciliation"
    ],
@@ -776,7 +776,7 @@
    "category": "titledeeds",
    "q": "A legal description must be sufficient to:",
    "choices": [
-    "State the sale price",
+    "State the sale price and the commission to be paid",
     "Name the buyer's lender",
     "List all furniture",
     "Identify the parcel with reasonable certainty"
@@ -833,7 +833,7 @@
    "q": "A general warranty deed warrants title against defects:",
    "choices": [
     "Only during the grantor's ownership",
-    "Only after closing",
+    "Only after closing, once the buyer owns the property",
     "Never",
     "Arising at any time, even before the grantor owned it"
    ],
@@ -846,7 +846,7 @@
    "category": "titledeeds",
    "q": "A special warranty deed warrants title only against defects:",
    "choices": [
-    "From the beginning of time",
+    "From the beginning of time, through every prior owner",
     "After the buyer resells",
     "Arising during the grantor's ownership",
     "Caused by zoning"
@@ -860,7 +860,7 @@
    "category": "titledeeds",
    "q": "A bargain and sale deed generally implies the grantor:",
    "choices": [
-    "Guarantees against all defects forever",
+    "Guarantees against all title defects forever, without limit",
     "Holds title and has the right to convey, with limited warranties",
     "Owns nothing",
     "Is the lender"
@@ -875,7 +875,7 @@
    "q": "A quitclaim deed is often used to:",
    "choices": [
     "Clear a possible claim or transfer between family members",
-    "Guarantee perfect title",
+    "Guarantee perfect title free of every possible defect",
     "Replace a mortgage",
     "Create a subdivision plat"
    ],
@@ -888,7 +888,7 @@
    "category": "titledeeds",
    "q": "An executor's deed is used when:",
    "choices": [
-    "A sheriff forecloses",
+    "A sheriff forecloses and sells the property at auction",
     "A trustee sells under a deed of trust",
     "The government grants public land",
     "An estate representative sells a deceased person's property"
@@ -902,7 +902,7 @@
    "category": "titledeeds",
    "q": "A trustee's deed is typically issued after:",
    "choices": [
-    "Probate",
+    "Probate of a deceased owner who left no will",
     "A tax sale only",
     "A nonjudicial foreclosure sale under a deed of trust",
     "Recording a plat"
@@ -931,7 +931,7 @@
    "q": "Acknowledgment of a deed by a notary mainly:",
    "choices": [
     "Verifies identity and voluntary signing for recording",
-    "Guarantees title is clear",
+    "Guarantees that title is clear of all liens and claims",
     "Transfers title by itself",
     "Sets the sale price"
    ],
@@ -945,7 +945,7 @@
    "q": "In a race-notice state, priority generally goes to the buyer who:",
    "choices": [
     "Pays the most money",
-    "Moves in first",
+    "Moves into the home first and changes all the locks",
     "Signs first but never records",
     "Records first without notice of an earlier unrecorded deed"
    ],
@@ -959,7 +959,7 @@
    "q": "A wild deed is a deed that:",
    "choices": [
     "Has no grantor",
-    "Transfers a zoo",
+    "Transfers a zoo, its animals, its land, and all of its buildings",
     "Is recorded outside the chain of title and gives no constructive notice",
     "Is signed by a minor"
    ],
@@ -972,7 +972,7 @@
    "category": "titledeeds",
    "q": "Before closing, an attorney reviews a summary of every recorded document affecting the parcel. That summary is an:",
    "choices": [
-    "A title insurance policy",
+    "A title insurance policy issued by a title company",
     "A summary of recorded documents affecting title",
     "An appraisal",
     "A survey map"
@@ -987,7 +987,7 @@
    "q": "Marketable title is title that is:",
    "choices": [
     "Free from reasonable doubt and defects a buyer must accept",
-    "Insurable with many exceptions only",
+    "Insurable only with many exceptions listed in the policy",
     "Guaranteed by the seller's word",
     "Recorded in another state"
    ],
@@ -1000,7 +1000,7 @@
    "category": "titledeeds",
    "q": "An old unpaid lien appears in the records and makes a buyer hesitate. In title terms, it is a:",
    "choices": [
-    "A weather condition",
+    "A weather condition that damages the roof and siding",
     "A type of easement",
     "A zoning overlay",
     "A claim or defect that casts doubt on ownership"
@@ -1014,7 +1014,7 @@
    "category": "titledeeds",
    "q": "A quiet title action is a lawsuit to:",
    "choices": [
-    "Evict a tenant",
+    "Evict a tenant who stopped paying rent on time",
     "Foreclose a mortgage",
     "Remove a cloud and establish ownership",
     "Change zoning"
@@ -1028,7 +1028,7 @@
    "category": "titledeeds",
    "q": "A lis pendens gives notice that:",
    "choices": [
-    "Taxes are due",
+    "Taxes are due and must be paid before closing",
     "A lawsuit affecting the property is pending",
     "A deed was recorded",
     "An easement was granted"
@@ -1043,7 +1043,7 @@
    "q": "Adverse possession requires possession that is:",
    "choices": [
     "Actual, open, exclusive, hostile, and continuous for the statutory period",
-    "Secret and occasional",
+    "Secret, occasional, and only at night when nobody is watching at all",
     "With the owner's written permission",
     "For 30 days"
    ],
@@ -1057,7 +1057,7 @@
    "q": "Tacking in adverse possession means:",
    "choices": [
     "Recording two deeds",
-    "Paying taxes twice",
+    "Paying the property taxes twice in the same calendar year",
     "Joining two lots",
     "Adding a prior possessor's time to reach the statutory period"
    ],
@@ -1070,7 +1070,7 @@
    "category": "titledeeds",
    "q": "Color of title means the claimant holds:",
    "choices": [
-    "Perfect marketable title",
+    "Perfect marketable title with no defects of any kind",
     "A paint sample",
     "A document that appears to give title but is defective",
     "A title insurance policy"
@@ -1084,7 +1084,7 @@
    "category": "titledeeds",
    "q": "Dedication occurs when an owner:",
    "choices": [
-    "Sells mineral rights",
+    "Sells the mineral rights under the land to a company",
     "Gives land for public use, such as streets in a subdivision",
     "Grants an easement to a neighbor",
     "Records a mortgage"
@@ -1099,7 +1099,7 @@
    "q": "Transferable development rights allow an owner to:",
    "choices": [
     "Sell unused building density to another parcel where allowed",
-    "Avoid all zoning",
+    "Avoid all zoning rules on every parcel the owner holds",
     "Transfer a mortgage",
     "Create a life estate"
    ],
@@ -1112,7 +1112,7 @@
    "category": "titledeeds",
    "q": "A transfer on death (beneficiary) deed, where allowed, passes property:",
    "choices": [
-    "Immediately at signing",
+    "Immediately at signing, while the owner is still alive and living there",
     "Only to the state",
     "After foreclosure",
     "At the owner's death without probate, while revocable during life"
@@ -1126,7 +1126,7 @@
    "category": "titledeeds",
    "q": "Covenants, conditions, and restrictions (CC&Rs) are enforced mainly by:",
    "choices": [
-    "The county tax office",
+    "The county tax office that collects property taxes",
     "The lender only",
     "The HOA and property owners under the documents",
     "The appraiser"
@@ -1140,7 +1140,7 @@
    "category": "titledeeds",
    "q": "An equitable servitude is a restriction enforced in equity even if:",
    "choices": [
-    "Nobody has notice",
+    "Nobody has notice of the restriction at any time",
     "It does not strictly run with the land at law",
     "It was never written anywhere",
     "The owner objects"
@@ -1155,7 +1155,7 @@
    "q": "Air rights above a building can generally be:",
    "choices": [
     "Sold or leased separately from the surface",
-    "Never transferred",
+    "Never transferred separately from the surface land",
     "Owned only by airlines",
     "Taxed as personal property only"
    ],

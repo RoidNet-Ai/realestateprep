@@ -580,7 +580,7 @@
    "category": "settlement",
    "q": "RESPA mainly applies to:",
    "choices": [
-    "All cash sales",
+    "All cash sales with no lender or mortgage involved at all",
     "Federally related mortgage loans on residential property",
     "Commercial loans only",
     "Vacant land with no loan"
@@ -595,7 +595,7 @@
    "q": "A lender must deliver or mail the Loan Estimate generally within:",
    "choices": [
     "3 business days after receiving the application",
-    "30 days after closing",
+    "30 days after closing, with the final loan terms",
     "1 day before closing only",
     "At the first showing"
    ],
@@ -622,7 +622,7 @@
    "category": "settlement",
    "q": "If the APR increases beyond tolerance after the Closing Disclosure, the lender generally must:",
    "choices": [
-    "Close the same day anyway",
+    "Close the same day anyway without any new disclosure",
     "Cancel the loan automatically",
     "Give a corrected disclosure and a new 3-business-day wait",
     "Charge a kickback"
@@ -636,7 +636,7 @@
    "category": "settlement",
    "q": "RESPA Section 8 prohibits:",
    "choices": [
-    "All real estate commissions",
+    "All real estate commissions paid to licensed brokers",
     "Kickbacks and unearned fees for referrals",
     "Title insurance",
     "Escrow accounts"
@@ -678,7 +678,7 @@
    "category": "settlement",
    "q": "A lender requires the borrower to use the lender's own title company as a condition of the loan. RESPA Section 9 generally:",
    "choices": [
-    "Allows it if disclosed",
+    "Allows it if the requirement is disclosed in writing",
     "Requires it",
     "Prohibits required use of a particular title insurer",
     "Applies only to cash sales"
@@ -692,7 +692,7 @@
    "category": "settlement",
    "q": "When a broker refers a buyer to a title company the broker partly owns, the broker must give:",
    "choices": [
-    "A lead paint pamphlet only",
+    "A lead paint pamphlet only, for pre-1978 housing",
     "An affiliated business arrangement disclosure",
     "A zoning variance",
     "A 1099-S"
@@ -763,7 +763,7 @@
    "q": "Prepaid interest at closing covers interest:",
    "choices": [
     "From closing until the first payment period begins",
-    "For the whole loan term",
+    "For the whole loan term, paid in advance at closing",
     "Only after default",
     "For the seller's old loan"
    ],
@@ -776,7 +776,7 @@
    "category": "settlement",
    "q": "An owner's title insurance policy mainly protects the owner against:",
    "choices": [
-    "Future zoning changes",
+    "Future zoning changes that reduce how the land can be used",
     "Home repairs",
     "Flood damage",
     "Covered title defects from before the policy date"
@@ -804,7 +804,7 @@
    "category": "settlement",
    "q": "A title commitment shows:",
    "choices": [
-    "The final sale price only",
+    "The final sale price only, with no other requirements listed",
     "Requirements and exceptions before a policy is issued",
     "The appraisal value",
     "The borrower's credit score"
@@ -833,7 +833,7 @@
    "q": "A survey at closing can reveal:",
    "choices": [
     "The borrower's income",
-    "Hidden title liens",
+    "Hidden title liens and unpaid judgments against the seller",
     "Future tax rates",
     "Encroachments and boundary locations"
    ],
@@ -860,7 +860,7 @@
    "category": "settlement",
    "q": "A payoff statement from the seller's lender shows:",
    "choices": [
-    "The home's market value",
+    "The home's market value as shown by the appraisal report",
     "The amount needed to pay off the loan through a date",
     "The buyer's down payment",
     "The broker's split"
@@ -875,7 +875,7 @@
    "q": "After a mortgage is paid off, the lien is released by a:",
    "choices": [
     "Satisfaction or reconveyance recorded in public records",
-    "New deed to the lender",
+    "New deed transferring the home back to the lender",
     "Lis pendens",
     "Variance"
    ],
@@ -916,7 +916,7 @@
    "category": "settlement",
    "q": "Form 1099-S is generally used to report:",
    "choices": [
-    "Rental income only",
+    "Rental income only, reported by the landlord each year",
     "Proceeds from a real estate sale to the IRS",
     "Mortgage interest paid",
     "Broker commissions only"
@@ -931,7 +931,7 @@
    "q": "FIRPTA withholding may apply when:",
    "choices": [
     "A foreign person sells U.S. real property",
-    "A buyer uses an FHA loan",
+    "A buyer uses an FHA loan with a low down payment",
     "A home is in a flood zone",
     "A broker earns a commission"
    ],
@@ -959,7 +959,7 @@
    "q": "Cash to close on the Closing Disclosure means:",
    "choices": [
     "The sale price",
-    "The loan amount",
+    "The loan amount approved by the lender for the purchase",
     "The amount the borrower must bring, or receive if negative",
     "Total interest over the loan"
    ],
@@ -988,7 +988,7 @@
    "choices": [
     "Deposits and payments expected in the escrow account in year one",
     "The final sale price",
-    "Title exceptions",
+    "Title exceptions listed in the title commitment for the property",
     "The appraisal approaches"
    ],
    "answer": 0,
@@ -1014,7 +1014,7 @@
    "category": "settlement",
    "q": "If escrow analysis shows a shortage, the lender may:",
    "choices": [
-    "Demand the home be sold",
+    "Demand that the home be sold at once to cover the whole shortage",
     "Cancel title insurance",
     "Spread repayment over at least 12 months if the shortage is large enough",
     "Charge a referral fee"
@@ -1028,7 +1028,7 @@
    "category": "settlement",
    "q": "PMI on many conventional loans must be automatically terminated when the balance reaches:",
    "choices": [
-    "50% of value",
+    "50% of the original value, whatever the payment history",
     "78% of the original value, if payments are current",
     "90% of value",
     "100% of value"
@@ -1043,7 +1043,7 @@
    "q": "Wire fraud at closing is best prevented by:",
    "choices": [
     "Verifying wiring instructions by a known phone number before sending",
-    "Using email instructions without checking",
+    "Using the email instructions without checking them by phone",
     "Sending cash by mail",
     "Posting instructions online"
    ],
@@ -1056,7 +1056,7 @@
    "category": "settlement",
    "q": "Good funds laws generally require closing funds to be:",
    "choices": [
-    "Personal checks in all cases",
+    "Personal checks in all cases, even if not yet collected",
     "Promissory notes",
     "Paid after recording only",
     "Collected and available before disbursement"
@@ -1070,7 +1070,7 @@
    "category": "settlement",
    "q": "A resale certificate for a condo or HOA usually provides:",
    "choices": [
-    "The appraisal value",
+    "The appraisal value of the unit and common areas",
     "The buyer's credit report",
     "Fees, assessments, rules, and pending issues",
     "A guarantee of no defects"
@@ -1099,7 +1099,7 @@
    "q": "A short sale requires:",
    "choices": [
     "Lender approval to accept less than the amount owed",
-    "A sale within 30 days",
+    "A sale that must close within 30 days of listing",
     "No lender involvement",
     "A cash buyer only"
    ],
@@ -1113,7 +1113,7 @@
    "q": "A deed in lieu of foreclosure means the borrower:",
    "choices": [
     "Sells to a third party",
-    "Refinances the loan",
+    "Refinances the loan into a new loan with a lower rate",
     "Records a lis pendens",
     "Voluntarily transfers title to the lender to avoid foreclosure"
    ],
@@ -1155,7 +1155,7 @@
    "q": "Homeowner's insurance prepaid at closing usually covers:",
    "choices": [
     "The first year premium, with escrow reserves collected",
-    "The whole loan term",
+    "The whole loan term, prepaid in full at closing",
     "Only fire damage to the lender",
     "The seller's old policy"
    ],

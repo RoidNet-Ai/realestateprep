@@ -709,7 +709,7 @@
     "Puffing",
     "A contingency",
     "Fraud or misrepresentation",
-    "An opinion only"
+    "An opinion only, like saying the home feels cozy"
    ],
    "answer": 2,
    "explanation": "A false statement of material fact to induce the sale is fraud/misrepresentation. Puffing is vague praise, a contingency is a contract condition, and 'never had water' is a factual claim, not mere opinion.",
@@ -748,7 +748,7 @@
    "category": "contracts",
    "q": "An implied contract is created by:",
    "choices": [
-    "A signed writing only",
+    "A signed writing only, with signatures from both parties",
     "A court judgment",
     "Recording a deed",
     "The actions and conduct of the parties"
@@ -792,7 +792,7 @@
    "choices": [
     "Equitable title while the seller keeps legal title",
     "Legal title from day one",
-    "No interest until the last payment",
+    "No interest of any kind until the very last payment is made",
     "Only a license"
    ],
    "answer": 0,
@@ -1056,7 +1056,7 @@
    "category": "contracts",
    "q": "Brokers agree together to charge the same commission rate. This is likely:",
    "choices": [
-    "Legal if rates are fair",
+    "Legal if the agreed rates are fair to consumers",
     "Price fixing, an antitrust violation",
     "Puffing",
     "A contingency"
