@@ -1,0 +1,11 @@
+name: RevenueCat inspect (read-only)
+on:
+  workflow_dispatch:
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          REVENUECAT_DEV_KEY: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: python3 .github/rc_inspect.py
