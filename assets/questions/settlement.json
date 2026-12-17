@@ -574,6 +574,594 @@
    "answer": 0,
    "explanation": "Settlement agents file 1099-S for most real estate sales.",
    "source": "Original study question; RESPA (12 CFR 1024) and standard settlement practice"
+  },
+  {
+   "id": "rs-042",
+   "category": "settlement",
+   "q": "RESPA mainly applies to:",
+   "choices": [
+    "All cash sales",
+    "Federally related mortgage loans on residential property",
+    "Commercial loans only",
+    "Vacant land with no loan"
+   ],
+   "answer": 1,
+   "explanation": "RESPA covers settlement services for federally related residential mortgage loans. Cash sales, most commercial loans, and no-loan land sales fall outside it.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-043",
+   "category": "settlement",
+   "q": "A lender must deliver or mail the Loan Estimate generally within:",
+   "choices": [
+    "3 business days after receiving the application",
+    "30 days after closing",
+    "1 day before closing only",
+    "At the first showing"
+   ],
+   "answer": 0,
+   "explanation": "TRID requires the Loan Estimate within 3 business days of application and at least 7 business days before closing. It is not a closing-day or showing document.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-044",
+   "category": "settlement",
+   "q": "The borrower must receive the Closing Disclosure generally at least:",
+   "choices": [
+    "At the closing table first",
+    "30 days after closing",
+    "Before applying for the loan",
+    "3 business days before closing"
+   ],
+   "answer": 3,
+   "explanation": "The Closing Disclosure must be received 3 business days before consummation, with new waiting periods for certain changes. It is not first seen at the table or after closing.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-045",
+   "category": "settlement",
+   "q": "If the APR increases beyond tolerance after the Closing Disclosure, the lender generally must:",
+   "choices": [
+    "Close the same day anyway",
+    "Cancel the loan automatically",
+    "Give a corrected disclosure and a new 3-business-day wait",
+    "Charge a kickback"
+   ],
+   "answer": 2,
+   "explanation": "Certain changes, like APR beyond tolerance or a prepayment penalty added, restart the 3-day review. Closing anyway violates TRID, and cancellation or kickbacks are not the rule.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-046",
+   "category": "settlement",
+   "q": "RESPA Section 8 prohibits:",
+   "choices": [
+    "All real estate commissions",
+    "Kickbacks and unearned fees for referrals",
+    "Title insurance",
+    "Escrow accounts"
+   ],
+   "answer": 1,
+   "explanation": "Section 8 bans referral kickbacks and unearned fee splits. Legitimate commissions for actual services, title insurance, and escrows are allowed.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-047",
+   "category": "settlement",
+   "q": "A title company pays an agent $200 for each client sent to it. Under RESPA this is:",
+   "choices": [
+    "A prohibited kickback",
+    "A permitted cooperative split",
+    "An affiliated business disclosure",
+    "A bona fide salary"
+   ],
+   "answer": 0,
+   "explanation": "Paying for referrals of settlement business is a kickback. Cooperative brokerage splits, disclosed affiliations, and bona fide employee pay are different permitted categories.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-048",
+   "category": "settlement",
+   "q": "Two brokers split a commission for brokerage services actually performed. This is generally:",
+   "choices": [
+    "A kickback",
+    "An unearned fee",
+    "Required use",
+    "Permitted under RESPA"
+   ],
+   "answer": 3,
+   "explanation": "RESPA permits cooperative brokerage arrangements and payment for actual services. It bans referral fees without services and required use of a provider.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-049",
+   "category": "settlement",
+   "q": "A lender requires the borrower to use the lender's own title company as a condition of the loan. RESPA Section 9 generally:",
+   "choices": [
+    "Allows it if disclosed",
+    "Requires it",
+    "Prohibits required use of a particular title insurer",
+    "Applies only to cash sales"
+   ],
+   "answer": 2,
+   "explanation": "Section 9 bars requiring a specific title insurance provider. Disclosure alone does not cure required use, and RESPA concerns mortgage loans, not cash sales.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-050",
+   "category": "settlement",
+   "q": "When a broker refers a buyer to a title company the broker partly owns, the broker must give:",
+   "choices": [
+    "A lead paint pamphlet only",
+    "An affiliated business arrangement disclosure",
+    "A zoning variance",
+    "A 1099-S"
+   ],
+   "answer": 1,
+   "explanation": "Affiliated business arrangements need written disclosure of the relationship and estimated charges, and the consumer generally cannot be required to use it. The other items address different topics.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-051",
+   "category": "settlement",
+   "q": "TRID combines disclosures from which two laws?",
+   "choices": [
+    "TILA and RESPA",
+    "Fair Housing and ECOA",
+    "CERCLA and ADA",
+    "Sherman Act and RESPA"
+   ],
+   "answer": 0,
+   "explanation": "TRID is the TILA-RESPA Integrated Disclosure rule, creating the Loan Estimate and Closing Disclosure. The other pairs govern housing, credit, environment, access, and antitrust.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-052",
+   "category": "settlement",
+   "q": "On a closing statement, a debit to the buyer means the buyer:",
+   "choices": [
+    "Receives that amount",
+    "Pays no closing costs",
+    "Gets a credit from the seller",
+    "Owes that amount at closing"
+   ],
+   "answer": 3,
+   "explanation": "Debits are charges the party must pay; credits reduce what is owed. A buyer debit is not money received or a seller credit.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-053",
+   "category": "settlement",
+   "q": "A credit to the seller on the settlement statement means the seller:",
+   "choices": [
+    "Owes that amount",
+    "Must pay the buyer's loan",
+    "Receives or is credited that amount",
+    "Loses the earnest money"
+   ],
+   "answer": 2,
+   "explanation": "Credits increase the seller's proceeds or offset debits. They are not amounts owed, loan payments, or forfeited deposits.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-054",
+   "category": "settlement",
+   "q": "Property taxes for the year are prorated at closing so that:",
+   "choices": [
+    "The buyer pays the whole year always",
+    "Each party pays for the time they own the home",
+    "The seller pays after moving out",
+    "No taxes are paid"
+   ],
+   "answer": 1,
+   "explanation": "Proration splits recurring costs by ownership period. Neither party automatically pays the whole year, and taxes still must be paid.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-055",
+   "category": "settlement",
+   "q": "Prepaid interest at closing covers interest:",
+   "choices": [
+    "From closing until the first payment period begins",
+    "For the whole loan term",
+    "Only after default",
+    "For the seller's old loan"
+   ],
+   "answer": 0,
+   "explanation": "Borrowers prepay interest from closing to the start of the first payment cycle. It is not whole-term interest, default interest, or the seller's loan interest.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-056",
+   "category": "settlement",
+   "q": "An owner's title insurance policy mainly protects the owner against:",
+   "choices": [
+    "Future zoning changes",
+    "Home repairs",
+    "Flood damage",
+    "Covered title defects from before the policy date"
+   ],
+   "answer": 3,
+   "explanation": "Owner's title insurance covers covered past title problems like liens or ownership claims. It does not cover future zoning, repairs, or flood damage.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-057",
+   "category": "settlement",
+   "q": "A lender's title policy protects:",
+   "choices": [
+    "The owner's equity fully",
+    "The borrower from foreclosure",
+    "The lender's lien priority and validity",
+    "The broker's commission"
+   ],
+   "answer": 2,
+   "explanation": "The loan policy protects the lender's security interest. Owners need their own policy for equity, and it does not prevent foreclosure or pay commissions.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-058",
+   "category": "settlement",
+   "q": "A title commitment shows:",
+   "choices": [
+    "The final sale price only",
+    "Requirements and exceptions before a policy is issued",
+    "The appraisal value",
+    "The borrower's credit score"
+   ],
+   "answer": 1,
+   "explanation": "A commitment lists what must be done and what will be excepted from coverage. Price, appraisal, and credit score are separate matters.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-059",
+   "category": "settlement",
+   "q": "Exceptions in a title policy are matters:",
+   "choices": [
+    "Not covered by the policy",
+    "Guaranteed by the insurer",
+    "Paid by the seller always",
+    "Recorded after closing"
+   ],
+   "answer": 0,
+   "explanation": "Exceptions exclude specific risks, such as easements or restrictions. They are not guarantees, automatic seller payments, or post-closing recordings.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-060",
+   "category": "settlement",
+   "q": "A survey at closing can reveal:",
+   "choices": [
+    "The borrower's income",
+    "Hidden title liens",
+    "Future tax rates",
+    "Encroachments and boundary locations"
+   ],
+   "answer": 3,
+   "explanation": "Surveys show boundaries, improvements, and encroachments. Income, liens, and tax rates come from underwriting, title search, and tax authorities.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-061",
+   "category": "settlement",
+   "q": "Recording the deed and mortgage promptly helps establish:",
+   "choices": [
+    "Appraised value",
+    "Fair housing compliance",
+    "Priority and constructive notice",
+    "Loan approval"
+   ],
+   "answer": 2,
+   "explanation": "Recording gives public notice and protects priority against later claimants. It does not set value, prove fair housing compliance, or approve the loan.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-062",
+   "category": "settlement",
+   "q": "A payoff statement from the seller's lender shows:",
+   "choices": [
+    "The home's market value",
+    "The amount needed to pay off the loan through a date",
+    "The buyer's down payment",
+    "The broker's split"
+   ],
+   "answer": 1,
+   "explanation": "A payoff demand states principal, interest, and fees to release the lien by a date. Value, down payment, and commission splits are different figures.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-063",
+   "category": "settlement",
+   "q": "After a mortgage is paid off, the lien is released by a:",
+   "choices": [
+    "Satisfaction or reconveyance recorded in public records",
+    "New deed to the lender",
+    "Lis pendens",
+    "Variance"
+   ],
+   "answer": 0,
+   "explanation": "A satisfaction (or deed of reconveyance) clears the lien of record. A deed to the lender, lis pendens notice, or zoning variance does not release it.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-064",
+   "category": "settlement",
+   "q": "An escrow holder who follows written instructions from both sides is acting as a:",
+   "choices": [
+    "Dual agent for commission",
+    "Appraiser",
+    "Lender",
+    "Neutral stakeholder"
+   ],
+   "answer": 3,
+   "explanation": "Escrow agents hold funds/documents neutrally under instructions. They are not the appraiser or lender, and escrow alone is not dual agency.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-065",
+   "category": "settlement",
+   "q": "Wet funding means loan funds are:",
+   "choices": [
+    "Held until after recording in all cases",
+    "Paid in cash only",
+    "Disbursed at closing when documents are signed",
+    "Never disbursed"
+   ],
+   "answer": 2,
+   "explanation": "Wet funding disburses at the closing table; dry funding waits for recording or conditions. It is not cash-only or never funded.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-066",
+   "category": "settlement",
+   "q": "Form 1099-S is generally used to report:",
+   "choices": [
+    "Rental income only",
+    "Proceeds from a real estate sale to the IRS",
+    "Mortgage interest paid",
+    "Broker commissions only"
+   ],
+   "answer": 1,
+   "explanation": "Settlement agents report gross proceeds on Form 1099-S, with exceptions such as some main-home sales. Mortgage interest is on Form 1098 and rental income on other schedules.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-067",
+   "category": "settlement",
+   "q": "FIRPTA withholding may apply when:",
+   "choices": [
+    "A foreign person sells U.S. real property",
+    "A buyer uses an FHA loan",
+    "A home is in a flood zone",
+    "A broker earns a commission"
+   ],
+   "answer": 0,
+   "explanation": "FIRPTA can require withholding on dispositions by foreign persons, with exceptions and certificates. Loan type, flood zone, and commissions do not trigger it.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-068",
+   "category": "settlement",
+   "q": "Transfer taxes are usually calculated based on:",
+   "choices": [
+    "The loan amount only",
+    "The broker's commission",
+    "The assessed value in every state",
+    "The sale price or consideration"
+   ],
+   "answer": 3,
+   "explanation": "Recordation/transfer taxes commonly use consideration or price, though formulas vary by state. They are not based only on loan amount or commission.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-069",
+   "category": "settlement",
+   "q": "Cash to close on the Closing Disclosure means:",
+   "choices": [
+    "The sale price",
+    "The loan amount",
+    "The amount the borrower must bring, or receive if negative",
+    "Total interest over the loan"
+   ],
+   "answer": 2,
+   "explanation": "Cash to close is the final amount due from or to the borrower after credits and costs. It is not price, loan amount, or lifetime interest.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-070",
+   "category": "settlement",
+   "q": "Loan Estimate tolerances limit how much certain charges can increase. Charges that cannot increase at all include:",
+   "choices": [
+    "Prepaid interest for extra days",
+    "Lender origination charges, generally",
+    "Property taxes",
+    "Homeowner's insurance premiums"
+   ],
+   "answer": 1,
+   "explanation": "Zero-tolerance items include lender charges and certain third-party fees when the borrower cannot shop. Prepaid interest, taxes, and insurance can vary with timing and actual bills.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-071",
+   "category": "settlement",
+   "q": "An initial escrow statement shows:",
+   "choices": [
+    "Deposits and payments expected in the escrow account in year one",
+    "The final sale price",
+    "Title exceptions",
+    "The appraisal approaches"
+   ],
+   "answer": 0,
+   "explanation": "RESPA escrow statements project the first year of escrow activity and cushion. Price, title exceptions, and appraisal methods are elsewhere.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-072",
+   "category": "settlement",
+   "q": "RESPA generally limits the escrow cushion a lender may require to:",
+   "choices": [
+    "Twelve months",
+    "No cushion is ever allowed",
+    "Six months in all cases",
+    "Two months of escrow payments"
+   ],
+   "answer": 3,
+   "explanation": "The cushion is generally capped at 2 months unless law or loan terms require less. Twelve or six months exceeds the usual limit, and some cushion is allowed.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-073",
+   "category": "settlement",
+   "q": "If escrow analysis shows a shortage, the lender may:",
+   "choices": [
+    "Demand the home be sold",
+    "Cancel title insurance",
+    "Spread repayment over at least 12 months if the shortage is large enough",
+    "Charge a referral fee"
+   ],
+   "answer": 2,
+   "explanation": "Shortages are handled under RESPA escrow rules, often spread over 12 months. They do not force a sale, cancel title coverage, or allow kickbacks.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-074",
+   "category": "settlement",
+   "q": "PMI on many conventional loans must be automatically terminated when the balance reaches:",
+   "choices": [
+    "50% of value",
+    "78% of the original value, if payments are current",
+    "90% of value",
+    "100% of value"
+   ],
+   "answer": 1,
+   "explanation": "Under the Homeowners Protection Act, automatic termination is generally at 78% of original value for current borrowers. Borrowers may request cancellation at 80% under conditions.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-075",
+   "category": "settlement",
+   "q": "Wire fraud at closing is best prevented by:",
+   "choices": [
+    "Verifying wiring instructions by a known phone number before sending",
+    "Using email instructions without checking",
+    "Sending cash by mail",
+    "Posting instructions online"
+   ],
+   "answer": 0,
+   "explanation": "Call a known number to confirm instructions; email accounts are often spoofed. Blindly following email, mailing cash, or posting instructions invites loss.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-076",
+   "category": "settlement",
+   "q": "Good funds laws generally require closing funds to be:",
+   "choices": [
+    "Personal checks in all cases",
+    "Promissory notes",
+    "Paid after recording only",
+    "Collected and available before disbursement"
+   ],
+   "answer": 3,
+   "explanation": "Good-funds rules ensure money is actually available before the settlement agent disburses. Personal checks and notes may not qualify, and timing rules vary by state.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-077",
+   "category": "settlement",
+   "q": "A resale certificate for a condo or HOA usually provides:",
+   "choices": [
+    "The appraisal value",
+    "The buyer's credit report",
+    "Fees, assessments, rules, and pending issues",
+    "A guarantee of no defects"
+   ],
+   "answer": 2,
+   "explanation": "Resale documents disclose association finances, dues, rules, and litigation. They do not appraise the unit, report buyer credit, or guarantee condition.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-078",
+   "category": "settlement",
+   "q": "Seller concessions toward buyer closing costs are:",
+   "choices": [
+    "Unlimited on every loan",
+    "Limited by loan program rules",
+    "Always illegal",
+    "Paid to the broker"
+   ],
+   "answer": 1,
+   "explanation": "FHA, VA, and conventional loans cap interested-party contributions by down payment and occupancy. They are legal within limits and go toward buyer costs, not broker pay.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-079",
+   "category": "settlement",
+   "q": "A short sale requires:",
+   "choices": [
+    "Lender approval to accept less than the amount owed",
+    "A sale within 30 days",
+    "No lender involvement",
+    "A cash buyer only"
+   ],
+   "answer": 0,
+   "explanation": "In a short sale the lienholder agrees to release the lien for less than owed. Speed, cash, and avoiding the lender are not the defining features.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-080",
+   "category": "settlement",
+   "q": "A deed in lieu of foreclosure means the borrower:",
+   "choices": [
+    "Sells to a third party",
+    "Refinances the loan",
+    "Records a lis pendens",
+    "Voluntarily transfers title to the lender to avoid foreclosure"
+   ],
+   "answer": 3,
+   "explanation": "The borrower deeds the property to the lender in exchange for release terms. It is not a third-party sale, refinance, or lawsuit notice.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-081",
+   "category": "settlement",
+   "q": "REO property is property:",
+   "choices": [
+    "Sold by the owner before foreclosure",
+    "Under contract with earnest money",
+    "Owned by the lender after foreclosure",
+    "Exempt from taxes"
+   ],
+   "answer": 2,
+   "explanation": "Real estate owned (REO) is lender-owned after foreclosure or deed in lieu. Pre-foreclosure sales, pending contracts, and tax status are different.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-082",
+   "category": "settlement",
+   "q": "The right to rescind certain refinance loans under TILA generally lasts:",
+   "choices": [
+    "30 days after closing",
+    "3 business days after closing",
+    "Until the first payment",
+    "1 year"
+   ],
+   "answer": 1,
+   "explanation": "For covered home-secured refinances, borrowers generally have 3 business days to rescind. Purchase-money mortgages usually have no such right.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
+  },
+  {
+   "id": "rs-083",
+   "category": "settlement",
+   "q": "Homeowner's insurance prepaid at closing usually covers:",
+   "choices": [
+    "The first year premium, with escrow reserves collected",
+    "The whole loan term",
+    "Only fire damage to the lender",
+    "The seller's old policy"
+   ],
+   "answer": 0,
+   "explanation": "Borrowers typically prepay a year of hazard insurance and fund escrow reserves. It is not whole-term coverage or the seller's policy.",
+   "source": "CFPB TRID/RESPA guidance (12 CFR 1024, 1026); state law varies"
   }
  ]
 }

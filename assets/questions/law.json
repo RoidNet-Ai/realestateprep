@@ -588,6 +588,594 @@
    "answer": 2,
    "explanation": "Tax = assessed value x millage rate, minus exemptions.",
    "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-043",
+   "category": "law",
+   "q": "A landlord refuses to rent to a family because they have a baby. Under federal law this is generally:",
+   "choices": [
+    "Allowed for small buildings in all cases",
+    "A reasonable accommodation",
+    "Familial status discrimination",
+    "Steering"
+   ],
+   "answer": 2,
+   "explanation": "Refusing families with children under 18 is familial status discrimination, with narrow senior-housing exemptions. It is not an accommodation, and steering is directing people to areas.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-044",
+   "category": "law",
+   "q": "A housing provider must allow a tenant with a disability to keep an assistance animal despite a no-pets rule, when needed. This is a:",
+   "choices": [
+    "Reasonable modification",
+    "Reasonable accommodation",
+    "Variance",
+    "Exemption"
+   ],
+   "answer": 1,
+   "explanation": "Changing a rule or policy for a person with a disability is a reasonable accommodation. A modification is a physical change, a variance is zoning relief, and an exemption removes coverage.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-045",
+   "category": "law",
+   "q": "A tenant with a disability installs grab bars at the tenant's expense in a private rental. This physical change is a:",
+   "choices": [
+    "Reasonable modification",
+    "Reasonable accommodation",
+    "Blockbusting",
+    "Nonconforming use"
+   ],
+   "answer": 0,
+   "explanation": "Physical changes are modifications, usually paid by the tenant in private housing. Accommodations change rules, blockbusting induces sales by fear, and nonconforming use is a zoning concept.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-046",
+   "category": "law",
+   "q": "An agent shows a buyer only neighborhoods where people of the buyer's race live. This is:",
+   "choices": [
+    "Blockbusting",
+    "Redlining",
+    "Puffing",
+    "Steering"
+   ],
+   "answer": 3,
+   "explanation": "Guiding buyers by protected class is steering and illegal. Blockbusting uses fear of change to get listings, redlining denies services by area, and puffing is vague praise.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-047",
+   "category": "law",
+   "q": "An agent tells owners to sell fast because 'different people are moving in.' This is:",
+   "choices": [
+    "Steering",
+    "Redlining",
+    "Blockbusting",
+    "Disclosure"
+   ],
+   "answer": 2,
+   "explanation": "Inducing sales by fear of protected-class neighbors is blockbusting. Steering directs buyers, redlining denies credit or services by area, and disclosure is sharing material facts.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-048",
+   "category": "law",
+   "q": "A lender refuses loans in a whole neighborhood because of its racial makeup. This is:",
+   "choices": [
+    "Steering",
+    "Redlining",
+    "Blockbusting",
+    "A variance"
+   ],
+   "answer": 1,
+   "explanation": "Denying services based on area demographics is redlining. Steering and blockbusting are agent practices, and a variance is zoning relief.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-049",
+   "category": "law",
+   "q": "The Civil Rights Act of 1866 is important in housing because it:",
+   "choices": [
+    "Bans racial discrimination in property transactions with no exemptions",
+    "Created the 7 protected classes",
+    "Only covers federally funded housing",
+    "Set lead paint rules"
+   ],
+   "answer": 0,
+   "explanation": "The 1866 Act bars racial discrimination in buying, selling, and leasing property without the Fair Housing Act exemptions. The 7 classes and lead rules come from later laws.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-050",
+   "category": "law",
+   "q": "An owner-occupied building with 4 units may be exempt from parts of the Fair Housing Act. This is often called the:",
+   "choices": [
+    "Senior housing exemption",
+    "Religious exemption",
+    "ECOA exemption",
+    "Mrs. Murphy exemption"
+   ],
+   "answer": 3,
+   "explanation": "The small owner-occupied exemption is nicknamed Mrs. Murphy, though advertising and racial discrimination rules still apply. Senior and religious exemptions are different, and ECOA covers credit.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-051",
+   "category": "law",
+   "q": "Housing for older persons may lawfully exclude children if it meets federal rules, such as:",
+   "choices": [
+    "Any building with a pool",
+    "Owner lives on site",
+    "At least 80% of units occupied by someone 55 or older",
+    "Rent is above market"
+   ],
+   "answer": 2,
+   "explanation": "The 55+ exemption requires, among other rules, 80% of occupied units with a person 55 or older and policies showing intent. A pool, owner occupancy, or high rent does not qualify.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-052",
+   "category": "law",
+   "q": "A housing ad says 'Christian home, no others.' This likely violates fair housing rules on:",
+   "choices": [
+    "Lead disclosure",
+    "Discriminatory advertising",
+    "Zoning",
+    "Eminent domain"
+   ],
+   "answer": 1,
+   "explanation": "Ads may not state a preference based on protected class, including religion. Lead disclosure, zoning, and eminent domain address different subjects.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-053",
+   "category": "law",
+   "q": "New multifamily buildings built for first occupancy after March 13, 1991, with 4 or more units must generally have:",
+   "choices": [
+    "Accessible common areas and adaptable units",
+    "An elevator in every building",
+    "No families with children",
+    "Free parking for all"
+   ],
+   "answer": 0,
+   "explanation": "Fair Housing design rules require accessible routes/common areas and adaptable features. They do not require every building to have an elevator, exclude children, or provide free parking.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-054",
+   "category": "law",
+   "q": "A person who believes fair housing rights were violated may file a HUD complaint generally within:",
+   "choices": [
+    "30 days only",
+    "10 years",
+    "Only before moving in",
+    "1 year of the alleged act"
+   ],
+   "answer": 3,
+   "explanation": "HUD complaints are generally due within 1 year; court actions have a longer period. It is not limited to 30 days, 10 years, or before occupancy.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-055",
+   "category": "law",
+   "q": "Lead-based paint disclosure applies to most housing built before:",
+   "choices": [
+    "1991",
+    "1968",
+    "1978",
+    "2000"
+   ],
+   "answer": 2,
+   "explanation": "The federal lead disclosure rule covers most pre-1978 housing. 1991 relates to fair housing design, 1968 to the Fair Housing Act, and 2000 is not the cutoff.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-056",
+   "category": "law",
+   "q": "Before buying pre-1978 housing, the buyer generally must be given:",
+   "choices": [
+    "A free new roof",
+    "A 10-day opportunity to inspect for lead hazards, unless waived",
+    "A 1-year warranty",
+    "A zoning variance"
+   ],
+   "answer": 1,
+   "explanation": "Buyers get a 10-day lead inspection opportunity unless they waive it in writing. The rule does not provide a roof, warranty, or zoning relief.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-057",
+   "category": "law",
+   "q": "Government takes private land for a highway and must pay just compensation. This power is:",
+   "choices": [
+    "Eminent domain",
+    "Police power",
+    "Escheat",
+    "Taxation"
+   ],
+   "answer": 0,
+   "explanation": "Taking property for public use with just compensation is eminent domain, exercised through condemnation. Police power regulates, escheat takes ownerless property, and taxation raises revenue.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-058",
+   "category": "law",
+   "q": "A regulation so restricts land that the owner claims it is effectively a taking. This claim is:",
+   "choices": [
+    "Escheat",
+    "A variance",
+    "Spot zoning",
+    "Inverse condemnation"
+   ],
+   "answer": 3,
+   "explanation": "When regulation goes too far, the owner may sue for inverse condemnation. Escheat is ownerless property, a variance is relief, and spot zoning is singling out a parcel.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-059",
+   "category": "law",
+   "q": "Zoning, building codes, and health rules are exercises of:",
+   "choices": [
+    "Eminent domain",
+    "Escheat",
+    "Police power",
+    "Taxation only"
+   ],
+   "answer": 2,
+   "explanation": "Government regulation for health, safety, and welfare is police power. Eminent domain takes property, escheat claims ownerless property, and taxation raises money.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-060",
+   "category": "law",
+   "q": "A person dies with no will and no heirs. The property may pass to the state by:",
+   "choices": [
+    "Eminent domain",
+    "Escheat",
+    "Adverse possession",
+    "Dedication"
+   ],
+   "answer": 1,
+   "explanation": "Ownerless property passes to the state by escheat. Eminent domain is a compensated taking, adverse possession is a private claim by use, and dedication gives land for public use.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-061",
+   "category": "law",
+   "q": "The four government powers over real estate are often remembered as PETE. They are:",
+   "choices": [
+    "Police power, eminent domain, taxation, escheat",
+    "Permits, easements, taxes, estates",
+    "Police, equity, title, escrow",
+    "Probate, eminent domain, tenancy, easement"
+   ],
+   "answer": 0,
+   "explanation": "PETE stands for police power, eminent domain, taxation, and escheat. The other lists mix private rights and procedures with government powers.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-062",
+   "category": "law",
+   "q": "A homeowner needs permission to build closer to the lot line than zoning allows. The relief is a:",
+   "choices": [
+    "Conditional use permit",
+    "Nonconforming use",
+    "Building permit only",
+    "Variance"
+   ],
+   "answer": 3,
+   "explanation": "A variance allows deviation from zoning standards due to hardship. A conditional use allows a listed use with conditions, nonconforming use predates the rule, and a building permit checks code compliance.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-063",
+   "category": "law",
+   "q": "A church wants to operate in a residential zone where churches are allowed with approval. This needs a:",
+   "choices": [
+    "Variance",
+    "Spot zoning",
+    "Conditional use permit",
+    "Escheat"
+   ],
+   "answer": 2,
+   "explanation": "A use allowed in a zone only with special approval is a conditional (special) use. A variance changes dimensional rules, spot zoning rezones one parcel, and escheat is ownerless property.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-064",
+   "category": "law",
+   "q": "A store existed before the area was zoned residential and may keep operating. It is a:",
+   "choices": [
+    "Variance",
+    "Legal nonconforming use",
+    "Conditional use",
+    "Encroachment"
+   ],
+   "answer": 1,
+   "explanation": "A use that predates zoning and may continue is legal nonconforming (grandfathered). Variances and conditional uses are approvals, and an encroachment crosses a boundary.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-065",
+   "category": "law",
+   "q": "Rezoning one small parcel for a use unlike surrounding land, mainly to benefit the owner, is:",
+   "choices": [
+    "Spot zoning",
+    "Buffer zoning",
+    "Density zoning",
+    "Downzoning"
+   ],
+   "answer": 0,
+   "explanation": "Singling out one parcel inconsistently is spot zoning and may be invalid. Buffer zones separate uses, density controls units per acre, and downzoning reduces allowed intensity.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-066",
+   "category": "law",
+   "q": "A strip of parks or offices between homes and a factory is an example of:",
+   "choices": [
+    "Spot zoning",
+    "Nonconforming use",
+    "Setback",
+    "Buffer zone"
+   ],
+   "answer": 3,
+   "explanation": "A buffer separates incompatible uses. Spot zoning singles out a parcel, nonconforming use predates a rule, and a setback is a required distance from a line.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-067",
+   "category": "law",
+   "q": "The minimum distance a building must sit from the street or lot line is a:",
+   "choices": [
+    "Variance",
+    "Easement",
+    "Setback",
+    "Frontage"
+   ],
+   "answer": 2,
+   "explanation": "Setbacks control building placement from lines. A variance grants relief, an easement is a use right, and frontage is the width along a street.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-068",
+   "category": "law",
+   "q": "After construction, the city confirms a building meets code and may be occupied by issuing a:",
+   "choices": [
+    "Building permit",
+    "Certificate of occupancy",
+    "Variance",
+    "Deed"
+   ],
+   "answer": 1,
+   "explanation": "A certificate of occupancy follows final inspection. A building permit is issued before work, a variance is zoning relief, and a deed transfers title.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-069",
+   "category": "law",
+   "q": "Asbestos is most concerning in real estate when it is:",
+   "choices": [
+    "Disturbed and fibers become airborne",
+    "Sealed and intact in all cases",
+    "Painted bright colors",
+    "Underground only"
+   ],
+   "answer": 0,
+   "explanation": "Asbestos risk rises when material is damaged or disturbed and fibers are inhaled. Intact sealed material is lower risk, and color or location alone is not the test.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-070",
+   "category": "law",
+   "q": "Radon is best described as:",
+   "choices": [
+    "A type of mold",
+    "Lead in paint",
+    "A flood zone",
+    "A colorless, odorless radioactive gas from soil"
+   ],
+   "answer": 3,
+   "explanation": "Radon is a naturally occurring radioactive gas that can collect indoors and is tested, not seen or smelled. It is not mold, lead paint, or a flood designation.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-071",
+   "category": "law",
+   "q": "CERCLA (Superfund) mainly deals with:",
+   "choices": [
+    "Fair housing classes",
+    "Mortgage disclosures",
+    "Cleanup of hazardous waste sites and liability",
+    "Zoning variances"
+   ],
+   "answer": 2,
+   "explanation": "CERCLA assigns cleanup responsibility for hazardous substances. Fair housing, loan disclosures, and zoning are covered by other laws.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-072",
+   "category": "law",
+   "q": "A buyer of contaminated land may avoid CERCLA liability by showing proper inquiry before purchase. This defense is:",
+   "choices": [
+    "Mrs. Murphy exemption",
+    "Innocent landowner / bona fide prospective purchaser",
+    "Homestead exemption",
+    "1031 exchange"
+   ],
+   "answer": 1,
+   "explanation": "Environmental due diligence can support an innocent landowner or bona fide prospective purchaser defense. The other choices concern housing exemptions, creditor protection, and tax exchanges.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-073",
+   "category": "law",
+   "q": "Wetlands rules may limit building because wetlands:",
+   "choices": [
+    "Filter water and support wildlife and flood control",
+    "Are always owned by the state",
+    "Cannot be sold",
+    "Have no environmental value"
+   ],
+   "answer": 0,
+   "explanation": "Federal and state rules protect wetlands for water quality, habitat, and flood storage. They can be privately owned and sold, but development may need permits.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-074",
+   "category": "law",
+   "q": "A seller knows a death occurred in the home years ago. Disclosure of such stigma:",
+   "choices": [
+    "Is always required federally",
+    "Is never allowed",
+    "Is covered by RESPA",
+    "Varies by state law"
+   ],
+   "answer": 3,
+   "explanation": "Stigmatized-property disclosure is state-specific; some states require it, others do not. There is no single federal rule, and RESPA covers settlement services.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-075",
+   "category": "law",
+   "q": "A buyer asks about sex offenders nearby. The safest lawful response is generally to:",
+   "choices": [
+    "Promise none live nearby",
+    "Refuse to sell",
+    "Direct the buyer to the official registry and follow state law",
+    "Steer the buyer elsewhere"
+   ],
+   "answer": 2,
+   "explanation": "Agents should point buyers to official sources rather than guarantee safety or steer. Promising none nearby can be false, and refusing or steering can violate fair housing law.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-076",
+   "category": "law",
+   "q": "Property tax is usually calculated from:",
+   "choices": [
+    "Sale price only, always",
+    "Assessed value multiplied by the tax rate",
+    "Mortgage balance",
+    "Rent collected"
+   ],
+   "answer": 1,
+   "explanation": "Tax equals assessed value times the rate, after exemptions. Sale price may influence assessment but is not always the base, and loan balance or rent is not the formula.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-077",
+   "category": "law",
+   "q": "A tax exemption for a primary residence in many areas is called a:",
+   "choices": [
+    "Homestead exemption",
+    "1031 exchange",
+    "Capital gains exclusion",
+    "Variance"
+   ],
+   "answer": 0,
+   "explanation": "Homestead exemptions reduce taxable value for a main home in many jurisdictions. A 1031 exchange defers investment gains, capital gains exclusion shelters sale profit, and a variance is zoning relief.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-078",
+   "category": "law",
+   "q": "A single seller who lived in and owned a main home 2 of the last 5 years may exclude up to:",
+   "choices": [
+    "$500,000 as a single filer",
+    "All gain with no limit",
+    "$25,000 only",
+    "$250,000 of capital gain"
+   ],
+   "answer": 3,
+   "explanation": "The federal exclusion is up to $250,000 single and $500,000 married filing jointly if ownership and use tests are met. It is not unlimited or only $25,000.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-079",
+   "category": "law",
+   "q": "A 1031 exchange lets an investor defer tax when exchanging:",
+   "choices": [
+    "A personal home for a vacation home",
+    "Stocks for bonds",
+    "Like-kind investment or business real property",
+    "A car for a truck"
+   ],
+   "answer": 2,
+   "explanation": "Section 1031 now applies to like-kind real property held for business or investment. Personal-use property and stocks do not qualify.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-080",
+   "category": "law",
+   "q": "In a 1031 exchange, cash or unlike property received is called:",
+   "choices": [
+    "Basis",
+    "Boot",
+    "Depreciation",
+    "Escrow"
+   ],
+   "answer": 1,
+   "explanation": "Boot is unlike property or cash that can trigger taxable gain. Basis is tax cost, depreciation is cost recovery, and escrow holds funds or documents.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-081",
+   "category": "law",
+   "q": "ECOA prohibits credit discrimination based on factors including:",
+   "choices": [
+    "Race, sex, marital status, and age (with limits)",
+    "Credit history",
+    "Income amount",
+    "Property value"
+   ],
+   "answer": 0,
+   "explanation": "The Equal Credit Opportunity Act bars discrimination on protected bases. Lenders may still consider credit history, income, and collateral value.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-082",
+   "category": "law",
+   "q": "The ADA mainly requires accessibility in:",
+   "choices": [
+    "Every private single-family home",
+    "Only new subdivisions",
+    "All rental apartments",
+    "Public accommodations and commercial facilities"
+   ],
+   "answer": 3,
+   "explanation": "The Americans with Disabilities Act covers public accommodations and commercial facilities, while fair housing rules cover dwellings. It does not impose the same rules on every private home or apartment.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-083",
+   "category": "law",
+   "q": "A flood zone determination matters to a lender because:",
+   "choices": [
+    "The home cannot be sold",
+    "Taxes are doubled",
+    "Flood insurance may be required in a high-risk flood area",
+    "Title cannot transfer"
+   ],
+   "answer": 2,
+   "explanation": "Federally backed loans in special flood hazard areas require flood insurance. Flood zones do not ban sales, double taxes automatically, or block title transfer.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
+  },
+  {
+   "id": "lw-084",
+   "category": "law",
+   "q": "Seller disclosure laws generally require sellers to disclose:",
+   "choices": [
+    "Every rumor about neighbors",
+    "Known material defects",
+    "The lowest price they will take",
+    "Future zoning changes they guess"
+   ],
+   "answer": 1,
+   "explanation": "Disclosure covers known material facts about condition. Rumors, negotiating limits, and guesses about future zoning are not the standard, though known planned changes may be material in some states.",
+   "source": "HUD Fair Housing Act guidance and general national principles; state law varies"
   }
  ]
 }

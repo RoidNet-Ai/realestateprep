@@ -1,6 +1,5 @@
-// Every manifest category must have a localised title (cat_<id>) in every
-// locale table, so a new bank never renders its English title in the
-// Arabic UI. Generated check, keep in sync with assets/questions/manifest.json.
+// Every manifest category must have a title (cat_<id>) in the English
+// table. Keep in sync with assets/questions/manifest.json.
 import 'dart:convert';
 import 'dart:io';
 

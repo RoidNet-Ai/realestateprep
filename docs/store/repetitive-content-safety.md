@@ -13,28 +13,23 @@ change; nothing was published to any store.
   keyword, adds the house-tour identity.
 - Apple name EN: same change (28/30). Subtitle EN:
   "License exam practice" (21/30) -> "Room-by-room license prep" (25/30).
-- Play title AR: "التحضير لامتحان العقارات" (24/30) ->
-  "جولة البيت: امتحان العقارات" (27/30).
-- Apple name AR: same change (27/30). Subtitle AR:
-  "أسئلة تدريب مع شرح لكل إجابة" (28/30) ->
-  "غرفة بعد غرفة نحو الرخصة" (24/30).
+- Arabic store metadata removed 2026-12-17: English only for this
+  app (owner exception, docs/identity.md).
 - Play short description EN (70/80): "Walk room by room through
   ownership, contracts, finance and exam math."
-- Play short description AR (62/80): room-by-room wording in Arabic.
 - Apple keywords EN were 108/100 characters, now within 100 and with
-  no title-word repeats. Arabic keywords within 100 too.
+  no title-word repeats.
 
-## Disclaimer (both locales, Play + iOS descriptions)
+## Disclaimer (EN, Play + iOS descriptions)
 
-EN and AR full descriptions now both state, in simple language:
+EN full descriptions state, in simple language:
 all questions are original practice questions, not official exam
 questions; the app is not affiliated with or endorsed by any state
 licensing authority (or state commission / exam vendor); real estate
 and licensing law varies by state and changes over time, so check the
 state regulator; not legal or financial advice. The EN text already
 had honest limits; the exact "state licensing authority" wording and
-the house-tour paragraph were added. The AR text was thin and was
-expanded to match. App Review Notes (docs/store/app-review-notes.txt)
+the house-tour paragraph were added. App Review Notes (docs/store/app-review-notes.txt)
 carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
 
 ## Distinct assets verified in repo (2026-12-17, main f8a8aaa)
@@ -43,7 +38,7 @@ carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
   golden key, arched door, emerald blueprint grid. Visually checked.
 - Feature graphic fastlane/metadata/android/en-US/images/
   featureGraphic.png 1024x500: same identity, "Get the keys to your
-  license", "294 questions - 7 rooms - 35% free". Visually checked.
+  license", "294 questions - 7 rooms - 35% free" (STALE: bank is now 588, regenerate). Visually checked.
 - Screenshots store/screenshots/en/01.png to 06.png, 1080x1920, real
   release screens in emerald/gold frames with house-tour headlines
   ("Get the keys to your license", "Your house tour to exam day",
@@ -52,11 +47,12 @@ carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
 
 ## Known asset gaps (not fixed here, metadata/docs only)
 
-- Only 6 EN screenshots; no AR set, no iPad set, no Apple header or
-  search asset in repo. Play needs 8 per language, Apple 10 per
-  locale/size plus header and search assets before submission.
-- Feature graphic exists for en-US only; Arabic feature graphic
-  missing.
+- Only 6 EN screenshots; no iPad set, no Apple header or search
+  asset in repo. Play needs 8, Apple 10 per size plus header and
+  search assets before submission. English only: no AR set needed.
+- Feature graphic exists for en-US only and still says 294
+  questions; regenerate with 588 and the new top bar / instant
+  answer screens (Omar, musa #14).
 - store/screenshots/README.md still calls the set a draft (test ad
   banner concern, AdMob app not created yet). Regenerate the full set
   after real AdMob ids land, before any store submission.

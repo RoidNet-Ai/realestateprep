@@ -3,12 +3,13 @@ App Review Notes - House Tour: Real Estate Exam (com.roidnet.realestateprep)
 Purpose: practice for the US real estate salesperson license exam
 (national portion topics). Audience: exam candidates.
 No account or login. Everything works offline; questions are bundled.
-Free tier: 35% of every section is open (106 of 294 questions), with
+English only, like the license exam itself.
+Free tier: 35% of every section is open (211 of 588 questions), with
 lock counts shown. A rewarded video opens 10 more questions in a
 section. The paywall appears once after onboarding and when locked
 content is tapped; closing it shows a discount offer, closing that
 returns home.
-Paid content: Pro unlocks all 294 questions, unlimited mock exams,
+Paid content: Pro unlocks all 588 questions, unlimited mock exams,
 weak-area drills, and removes all ads.
 Products (all unlock the same "pro" entitlement):
 - pro_weekly $3.99/week, pro_monthly $8.99/month,
@@ -19,7 +20,7 @@ consent, ATT on iOS), no backend, no user data collected by us.
 Regional differences: none; content is the national portion, state law
 varies and the app says so in its disclaimer and store description.
 Not affiliated with or endorsed by any state licensing authority,
-state real estate commission, or exam provider. All 294 questions are
+state real estate commission, or exam provider. All 588 questions are
 original practice questions, not official exam questions.
 
 Distinctness (Guideline 4.3): this is not a recolored copy of our other

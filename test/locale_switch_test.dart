@@ -12,12 +12,12 @@ import 'package:shared_preferences/shared_preferences.dart';
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('shell pages rebuild after a language switch', (tester) async {
+  testWidgets('stored Arabic choice from old build still shows English', (tester) async {
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
         'onboarded': true,
         'disclaimerAccepted': true,
-        'localeCode': 'en',
+        'localeCode': 'ar',
       }),
     });
     final prefs = await SharedPreferences.getInstance();
@@ -34,14 +34,8 @@ void main() {
     await tester.pump(const Duration(milliseconds: 200));
     final table = Strings.debugTable;
     expect(find.text(table['en']!['tabSettings']!), findsWidgets);
-    await container.read(progressProvider.notifier).setLocale('ar');
-    await tester.runAsync(
-        () => Future<void>.delayed(const Duration(milliseconds: 300)));
-    await tester.pump(const Duration(milliseconds: 300));
-    expect(find.text(table['ar']!['tabSettings']!), findsWidgets);
-    // The home page itself (inside the IndexedStack) must switch too.
-    expect(find.text(table['ar']!['homeCategories']!), findsWidgets);
-    expect(find.text(table['en']!['homeCategories']!), findsNothing);
+    // English only: a stored 'ar' must not switch the UI or break it.
+    expect(find.text(table['en']!['homeCategories']!), findsWidgets);
   });
 
   testWidgets('first-run gate sends a new user to onboarding', (tester) async {

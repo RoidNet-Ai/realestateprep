@@ -109,10 +109,11 @@ class RealEstatePrepApp extends ConsumerWidget {
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
-      locale: progress.localeCode == 'system'
-          ? null
-          : Locale(progress.localeCode),
-      supportedLocales: const [Locale('en'), Locale('ar')],
+      // English only for this app (owner decision 2026-12-17): the exam
+      // is in English, and a stored 'ar' choice from an older build must
+      // not break the UI. Progress data is untouched.
+      locale: const Locale('en'),
+      supportedLocales: const [Locale('en')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );

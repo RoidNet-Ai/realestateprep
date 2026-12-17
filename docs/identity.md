@@ -1,4 +1,4 @@
-# Identity (v1.2.0, 2026-12-17)
+# Identity (v1.3.0, 2026-12-17)
 
 Muhammad flagged that the six new apps looked like one template and feared
 store penalties for similarity. This app now has its own identity, not a
@@ -27,12 +27,22 @@ recolor:
 
 ## Store identity (2026-12-17)
 
-Store name carries the concept, not only the generic keyword:
 "House Tour: Real Estate Exam" (28/30) with subtitle "Room-by-room
-license prep" (25/30); Arabic "جولة البيت: امتحان العقارات" (27/30)
-with subtitle "غرفة بعد غرفة نحو الرخصة" (24/30). Play short
-descriptions and both full descriptions (EN + AR, Play + iOS) say the
-same: rooms, open/locked doors, golden key, plus the disclaimer -
-original questions only, not official questions, not affiliated with
-any state licensing authority, state law varies. Evidence and asset
-gaps: docs/store/repetitive-content-safety.md.
+license prep" (25/30). Play short description and both full
+descriptions (EN only, Play + iOS) say the same: rooms, open/locked
+doors, golden key, plus the disclaimer - original questions only, not
+official questions, not affiliated with any state licensing
+authority, state law varies. Evidence and asset gaps:
+docs/store/repetitive-content-safety.md.
+
+## English-only exception (Muhammad, 2026-12-17)
+
+This app is English only, as an explicit exception to the usual
+EN/AR rule: Muhammad said the Arabic had problems and is not needed
+here, because the license exam itself is in English. Arabic was
+removed from the UI, onboarding, settings, store metadata, store
+images and dashboard page for this app only. A stored 'ar' language
+choice from an older build is ignored safely (the app always opens
+in English) and user progress/bookmarks are untouched. English
+strings live in lib/core/l10n/strings.dart mirrored by
+lib/l10n/app_en.arb, kept in sync by test/strings_test.dart.

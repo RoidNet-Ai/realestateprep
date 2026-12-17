@@ -111,14 +111,17 @@ class AppTheme {
       ),
       appBarTheme: AppBarTheme(
         centerTitle: false,
-        backgroundColor: scheme.surface,
-        foregroundColor: scheme.onSurface,
+        // Clear top bar on every screen: deep emerald with ivory text so
+        // the user always sees where they are (owner feedback 2026-12-17).
+        backgroundColor: AppColors.emeraldDeep,
+        foregroundColor: AppColors.ivory,
         elevation: 0,
-        titleTextStyle: TextStyle(
-          fontSize: 22,
+        titleTextStyle: const TextStyle(
+          fontSize: 23,
           fontWeight: FontWeight.bold,
-          color: scheme.onSurface,
+          color: AppColors.ivory,
         ),
+        iconTheme: const IconThemeData(color: AppColors.ivory, size: 27),
       ),
       navigationBarTheme: NavigationBarThemeData(
         backgroundColor:
@@ -177,8 +180,24 @@ class AppTheme {
             fontSize: 19,
             fontWeight: FontWeight.bold,
             color: scheme.onSurface),
-        bodyLarge: TextStyle(fontSize: 18, color: scheme.onSurface),
-        bodyMedium: TextStyle(fontSize: 16, color: scheme.onSurface),
+        bodyLarge: TextStyle(
+            fontSize: 19, height: 1.4, color: scheme.onSurface),
+        bodyMedium: TextStyle(
+            fontSize: 17, height: 1.4, color: scheme.onSurface),
+        bodySmall: TextStyle(
+            fontSize: 15, height: 1.35, color: scheme.onSurface),
+        titleSmall: TextStyle(
+            fontSize: 17,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
+        labelLarge: TextStyle(
+            fontSize: 16,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
+        labelMedium: TextStyle(
+            fontSize: 14,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
       ),
     );
   }

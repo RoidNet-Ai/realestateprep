@@ -57,10 +57,13 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   @override
   void dispose() {
     _timer?.cancel();
+    _scroll.dispose();
     super.dispose();
   }
 
   QuizConfig get config => widget.config;
+
+  final ScrollController _scroll = ScrollController();
 
   void _pick(int i) {
     if (config.mode == QuizMode.practice && _checked) return;
@@ -68,6 +71,19 @@ class _QuizPageState extends ConsumerState<QuizPage> {
       _picked = i;
       if (config.mode == QuizMode.exam) _answers[_index] = i;
     });
+    // Practice: one tap answers AND shows correct/wrong + explanation
+    // immediately (owner feedback: the answer did not appear). Exam mode
+    // keeps feedback until the results screen, like the real exam.
+    if (config.mode == QuizMode.practice) {
+      _check();
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (_scroll.hasClients) {
+          _scroll.animateTo(_scroll.position.maxScrollExtent,
+              duration: const Duration(milliseconds: 350),
+              curve: Curves.easeOut);
+        }
+      });
+    }
   }
 
   Future<void> _check() async {
@@ -104,6 +120,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
       _picked = config.mode == QuizMode.exam ? _answers[_index] : null;
       _checked = false;
     });
+    if (_scroll.hasClients) _scroll.jumpTo(0);
   }
 
   Future<void> _finish() async {
@@ -203,6 +220,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
             ),
             Expanded(
               child: ListView(
+                controller: _scroll,
                 padding: const EdgeInsets.all(16),
                 children: [
                   Text(
@@ -229,12 +247,6 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                       ),
                     ],
                   ),
-                  if (Localizations.localeOf(context).languageCode != 'en')
-                    Padding(
-                      padding: const EdgeInsets.only(top: 4),
-                      child: Text(context.tr('questionsEnglishNote'),
-                          style: Theme.of(context).textTheme.bodySmall),
-                    ),
                   const SizedBox(height: 16),
                   for (var i = 0; i < q.choices.length; i++)
                     _ChoiceTile(
@@ -274,9 +286,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                                       ? context.tr('finishQuiz')
                                       : context.tr('nextQuestion')),
                             )
-                          : FilledButton(
-                              onPressed: _picked == null ? null : _check,
-                              child: Text(context.tr('checkAnswer')),
+                          : Text(
+                              context.tr('tapAnswerHint'),
+                              textAlign: TextAlign.center,
+                              style: Theme.of(context).textTheme.titleMedium,
                             ),
                 ),
               ),
@@ -363,7 +376,11 @@ class _ChoiceTile extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(width: 12),
-                Expanded(child: Text(text, textDirection: TextDirection.ltr)),
+                Expanded(
+                    child: Text(text,
+                        textDirection: TextDirection.ltr,
+                        style: const TextStyle(
+                            fontSize: 18, height: 1.35))),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
                   Icon(icon,
@@ -386,9 +403,15 @@ class _ExplanationCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final accent =
+        correct ? AppColors.correct(context) : AppColors.wrong(context);
     return Card(
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: BorderSide(color: accent, width: 2.2),
+      ),
       child: Padding(
-        padding: const EdgeInsets.all(14),
+        padding: const EdgeInsets.all(16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -403,17 +426,27 @@ class _ExplanationCard extends StatelessWidget {
                       ? context.tr('correctAnswer')
                       : context.tr('wrongAnswer'),
                   style: TextStyle(
+                    fontSize: 21,
                     fontWeight: FontWeight.bold,
                     color: correct ? AppColors.correct(context) : AppColors.wrong(context),
                   ),
                 ),
               ],
             ),
-            const SizedBox(height: 8),
+            const SizedBox(height: 10),
+            Text(
+              '${context.tr('correctAnswerIs')} '
+              '${String.fromCharCode(65 + question.answerIndex)}. '
+              '${question.choices[question.answerIndex]}',
+              style: TextStyle(
+                  fontSize: 18, fontWeight: FontWeight.bold, color: accent),
+            ),
+            const SizedBox(height: 10),
             Text(context.tr('explanation'),
                 style: Theme.of(context).textTheme.labelLarge),
             const SizedBox(height: 4),
-            ExplanationText(question),
+            ExplanationText(question,
+                style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 10),
             Chip(
               avatar: const Icon(Icons.menu_book_outlined, size: 16),

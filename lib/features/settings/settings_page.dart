@@ -67,33 +67,6 @@ class SettingsPage extends ConsumerWidget {
                   ),
                 ),
                 ListTile(
-                  leading: const Icon(Icons.language),
-                  title: Text(context.tr('settingsLanguage')),
-                  trailing: DropdownButton<String>(
-                    value: progress.localeCode,
-                    underline: const SizedBox.shrink(),
-                    items: [
-                      DropdownMenuItem(
-                        value: 'system',
-                        child: Text(context.tr('langSystem')),
-                      ),
-                      const DropdownMenuItem(
-                        value: 'en',
-                        child: Text('English'),
-                      ),
-                      const DropdownMenuItem(
-                        value: 'ar',
-                        child: Text('العربية'),
-                      ),
-                    ],
-                    onChanged: (v) {
-                      if (v != null) {
-                        ref.read(progressProvider.notifier).setLocale(v);
-                      }
-                    },
-                  ),
-                ),
-                ListTile(
                   leading: const Icon(Icons.flag_outlined),
                   title: Text(context.tr('settingsDailyGoal')),
                   subtitle: Text(
@@ -222,7 +195,7 @@ class SettingsPage extends ConsumerWidget {
                     TextButton.icon(
                       icon: const Icon(Icons.chat),
                       label: Text(context.tr('contactWhatsapp')),
-                      onPressed: () => _openUrl(AppConfig.whatsapp),
+                      onPressed: () => _openUrl(AppConfig.getWhatsappUrl('en')),
                     ),
                     TextButton.icon(
                       icon: const Icon(Icons.language),

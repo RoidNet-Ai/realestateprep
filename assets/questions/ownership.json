@@ -588,6 +588,594 @@
    "answer": 1,
    "explanation": "Homestead laws shield a set amount of equity and often reduce property taxes.",
    "source": "Original study question; standard real estate principles (ownership and estates)"
+  },
+  {
+   "id": "ow-043",
+   "category": "ownership",
+   "q": "A married couple buys a home in a state that recognizes tenancy by the entirety. The key feature is:",
+   "choices": [
+    "Each spouse can sell a half share alone",
+    "The home passes through probate to children",
+    "The survivor automatically owns the whole home",
+    "A creditor of one spouse can always force a sale"
+   ],
+   "answer": 2,
+   "explanation": "Tenancy by the entirety treats the married couple as one owner, so the survivor takes all. Neither spouse can convey alone, it avoids probate for that transfer, and in many states one spouse's separate creditor cannot force a sale.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-044",
+   "category": "ownership",
+   "q": "One person owns a rental house alone, with no co-owner. This is ownership in:",
+   "choices": [
+    "Joint tenancy",
+    "Severalty",
+    "Tenancy in common",
+    "Community property"
+   ],
+   "answer": 1,
+   "explanation": "Severalty means sole ownership by one person or entity. Joint tenancy and tenancy in common need co-owners, and community property is a marital system used in some states.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-045",
+   "category": "ownership",
+   "q": "A deed gives land to a school 'so long as it is used for education.' If classes stop, title may return automatically. This is a:",
+   "choices": [
+    "Fee simple determinable",
+    "Life estate",
+    "Leasehold estate",
+    "Fee simple absolute"
+   ],
+   "answer": 0,
+   "explanation": "Words like 'so long as' create a determinable fee that can end automatically. A life estate is measured by a life, a leasehold is a tenant's interest, and fee simple absolute has no such condition.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-046",
+   "category": "ownership",
+   "q": "Land is granted 'on condition that no bar is built; if one is built, the grantor may reclaim it.' The grantor holds a:",
+   "choices": [
+    "Remainder interest",
+    "Reversion after a lease",
+    "Profit a prendre",
+    "Right of re-entry"
+   ],
+   "answer": 3,
+   "explanation": "A condition subsequent gives the grantor a right of re-entry that must be exercised. A remainder follows a life estate, a reversion follows a lesser estate, and a profit is a right to take resources from land.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-047",
+   "category": "ownership",
+   "q": "Ana holds a life estate measured by her father's life, not her own. This is a life estate:",
+   "choices": [
+    "In severalty",
+    "By the entirety",
+    "Pur autre vie",
+    "At sufferance"
+   ],
+   "answer": 2,
+   "explanation": "Pur autre vie means 'for another's life.' Severalty and entirety describe co-ownership forms, and sufferance describes a holdover tenant, not a life estate.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-048",
+   "category": "ownership",
+   "q": "After a life tenant dies, the property goes to a named third person. That third person holds a:",
+   "choices": [
+    "Reversion",
+    "Remainder interest",
+    "License",
+    "Easement in gross"
+   ],
+   "answer": 1,
+   "explanation": "A remainder is the future interest of a third person after a life estate. A reversion returns to the grantor, a license is permission to use land, and an easement in gross benefits a person, not a parcel.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-049",
+   "category": "ownership",
+   "q": "A tenant rents month to month with no fixed end date. This tenancy is:",
+   "choices": [
+    "Periodic tenancy",
+    "Tenancy at sufferance",
+    "Estate for years",
+    "Tenancy in common"
+   ],
+   "answer": 0,
+   "explanation": "A periodic tenancy renews for successive periods until proper notice. Sufferance is holding over without consent, an estate for years has a fixed end, and tenancy in common is co-ownership.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-050",
+   "category": "ownership",
+   "q": "A shop lease charges base rent plus a share of the shop's sales. This is a:",
+   "choices": [
+    "Gross lease",
+    "Net lease",
+    "Ground lease",
+    "Percentage lease"
+   ],
+   "answer": 3,
+   "explanation": "A percentage lease ties part of the rent to sales. In a gross lease the landlord pays most expenses, in a net lease the tenant pays expenses, and a ground lease is for land itself.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-051",
+   "category": "ownership",
+   "q": "A tenant pays rent plus taxes, insurance, and maintenance. This lease is best called a:",
+   "choices": [
+    "Gross lease",
+    "Percentage lease",
+    "Net lease",
+    "Sale-leaseback"
+   ],
+   "answer": 2,
+   "explanation": "When the tenant pays operating costs on top of rent, it is a net lease. A gross lease puts those costs on the landlord, a percentage lease uses sales, and a sale-leaseback is a sale followed by renting back.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-052",
+   "category": "ownership",
+   "q": "A developer leases vacant land for 60 years and builds a store on it. This is most likely a:",
+   "choices": [
+    "Gross lease",
+    "Ground lease",
+    "Periodic tenancy",
+    "License"
+   ],
+   "answer": 1,
+   "explanation": "A long lease of land for building is a ground lease. A gross lease is about who pays expenses, a periodic tenancy renews by period, and a license is mere permission, not a leasehold estate.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-053",
+   "category": "ownership",
+   "q": "A company sells its building to an investor and immediately rents it back. This is a:",
+   "choices": [
+    "Sale-leaseback",
+    "Option contract",
+    "Installment sale",
+    "Exchange"
+   ],
+   "answer": 0,
+   "explanation": "Selling and renting back the same property is a sale-leaseback. An option is a right to buy later, an installment sale pays over time, and an exchange swaps properties.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-054",
+   "category": "ownership",
+   "q": "A driveway easement benefits the neighboring lot no matter who owns it. This easement is:",
+   "choices": [
+    "In gross",
+    "By necessity only",
+    "A license",
+    "Appurtenant"
+   ],
+   "answer": 3,
+   "explanation": "An appurtenant easement benefits a parcel and runs with the land. An easement in gross benefits a person or company, necessity is one way an easement can arise, and a license is revocable permission.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-055",
+   "category": "ownership",
+   "q": "A power company has the right to run lines across many farms. This right is usually an:",
+   "choices": [
+    "Appurtenant easement",
+    "Life estate",
+    "Easement in gross",
+    "Remainder"
+   ],
+   "answer": 2,
+   "explanation": "Utility rights benefit the company, not a neighboring parcel, so they are easements in gross. Appurtenant easements benefit land, while life estates and remainders are ownership interests.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-056",
+   "category": "ownership",
+   "q": "Neighbors have openly used a path across a lot for the full legal period without permission. They may claim an easement by:",
+   "choices": [
+    "Grant",
+    "Prescription",
+    "Necessity",
+    "Reservation"
+   ],
+   "answer": 1,
+   "explanation": "Long, open, continuous, hostile use can create a prescriptive easement, like adverse possession for a right of use. Grant and reservation are written creations, and necessity arises when land is landlocked.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-057",
+   "category": "ownership",
+   "q": "A seller keeps a right to cross the sold land by writing it into the deed. The easement was created by:",
+   "choices": [
+    "Reservation",
+    "Prescription",
+    "Implication from a map only",
+    "Escheat"
+   ],
+   "answer": 0,
+   "explanation": "Keeping a right in the deed is reservation; granting a right to the buyer is a grant. Prescription needs long use, implication needs prior use and necessity, and escheat is the state taking ownerless property.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-058",
+   "category": "ownership",
+   "q": "A friend may park on your lot until you tell him to stop. He most likely has a:",
+   "choices": [
+    "Easement appurtenant",
+    "Leasehold estate",
+    "Profit",
+    "License"
+   ],
+   "answer": 3,
+   "explanation": "Personal, revocable permission is a license. An easement is an interest in land, a leasehold gives possession for a term, and a profit allows taking resources such as timber or minerals.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-059",
+   "category": "ownership",
+   "q": "A fence built by one owner sits 2 feet over the neighbor's line. This is an:",
+   "choices": [
+    "Easement",
+    "Encumbrance by lien",
+    "Encroachment",
+    "Variance"
+   ],
+   "answer": 2,
+   "explanation": "A physical intrusion over a boundary is an encroachment. An easement is a legal right to use land, a lien is a money claim, and a variance is zoning relief.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-060",
+   "category": "ownership",
+   "q": "The right to enter land and remove timber or gravel is called a:",
+   "choices": [
+    "License",
+    "Profit a prendre",
+    "Covenant",
+    "Reversion"
+   ],
+   "answer": 1,
+   "explanation": "A profit a prendre allows taking part of the land's produce or minerals. A license is permission to enter, a covenant is a promise about use, and a reversion is a future ownership interest.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-061",
+   "category": "ownership",
+   "q": "A subdivision rule limits homes to one story and binds later buyers. It is most likely a:",
+   "choices": [
+    "Restrictive covenant",
+    "Zoning variance",
+    "Easement in gross",
+    "Building permit"
+   ],
+   "answer": 0,
+   "explanation": "Private use limits that run with the land are restrictive covenants, often in CC&Rs. A variance and a permit are government actions, and an easement in gross is a personal use right.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-062",
+   "category": "ownership",
+   "q": "A contractor who was not paid for remodeling files a claim against the house. This is a:",
+   "choices": [
+    "Judgment lien",
+    "Tax lien",
+    "Mortgage lien",
+    "Mechanic's lien"
+   ],
+   "answer": 3,
+   "explanation": "Unpaid construction work supports a mechanic's lien, subject to state filing rules. A judgment lien comes from a court case, a tax lien from unpaid taxes, and a mortgage lien from a loan.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-063",
+   "category": "ownership",
+   "q": "Which lien is generally involuntary and specific to one property?",
+   "choices": [
+    "Mortgage signed by the owner",
+    "Judgment against all assets",
+    "Property tax lien",
+    "Easement by grant"
+   ],
+   "answer": 2,
+   "explanation": "A property tax lien attaches to that parcel by law, without the owner's agreement. A mortgage is voluntary, a judgment lien is usually general, and an easement is not a lien at all.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-064",
+   "category": "ownership",
+   "q": "Two mortgages are recorded on the same house. In most states, priority is usually set by:",
+   "choices": [
+    "Size of the loan",
+    "Order of recording",
+    "Age of the borrower",
+    "Date the house was built"
+   ],
+   "answer": 1,
+   "explanation": "First in time, first in right is the usual recording rule, with exceptions such as tax liens. Loan size, borrower age, and house age do not set priority.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-065",
+   "category": "ownership",
+   "q": "A first lender agrees to let a later loan take priority. This agreement is:",
+   "choices": [
+    "Subordination",
+    "Novation",
+    "Assignment",
+    "Satisfaction"
+   ],
+   "answer": 0,
+   "explanation": "Subordination moves a lien behind another by agreement. Novation replaces a contract, assignment transfers rights, and satisfaction releases a lien after payment.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-066",
+   "category": "ownership",
+   "q": "Which test helps decide if an item is a fixture?",
+   "choices": [
+    "Its color matches the room",
+    "It was bought on sale",
+    "The seller likes it",
+    "How it is attached and intended to stay"
+   ],
+   "answer": 3,
+   "explanation": "Attachment, adaptation, agreement, and intent (often remembered as MARIA) decide fixture status. Color, price, and the seller's taste do not.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-067",
+   "category": "ownership",
+   "q": "Crops planted by a tenant farmer are generally treated as:",
+   "choices": [
+    "Fixtures that stay with the land",
+    "Part of the landlord's fee estate",
+    "Emblements, the tenant's personal property",
+    "An easement"
+   ],
+   "answer": 2,
+   "explanation": "Annual crops grown by a tenant are emblements and belong to the tenant. They are not fixtures, not part of the landlord's ownership, and not a use right over another's land.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-068",
+   "category": "ownership",
+   "q": "A restaurant tenant installs a walk-in cooler for the business. At lease end, trade fixtures usually:",
+   "choices": [
+    "Always become the landlord's property at once",
+    "May be removed if removal does not seriously damage the building",
+    "Must be left even if the lease says otherwise",
+    "Turn into an easement"
+   ],
+   "answer": 1,
+   "explanation": "Trade fixtures remain the tenant's and can usually be removed before the lease ends, repairing damage. They do not automatically become the landlord's, override the lease, or create an easement.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-069",
+   "category": "ownership",
+   "q": "Land bordering a lake or ocean involves which rights?",
+   "choices": [
+    "Littoral rights",
+    "Riparian rights",
+    "Mineral rights",
+    "Air rights"
+   ],
+   "answer": 0,
+   "explanation": "Littoral rights concern lakes and seas; riparian rights concern flowing water such as rivers. Mineral and air rights concern below and above the surface.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-070",
+   "category": "ownership",
+   "q": "Soil builds up slowly along a riverbank, adding land to a lot. This process is:",
+   "choices": [
+    "Avulsion",
+    "Erosion only",
+    "Escheat",
+    "Accretion"
+   ],
+   "answer": 3,
+   "explanation": "Gradual deposit of soil is accretion and the new land usually belongs to the owner. Avulsion is a sudden shift, erosion is wearing away, and escheat is state ownership of ownerless property.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-071",
+   "category": "ownership",
+   "q": "A flood suddenly tears away a chunk of riverbank land. This sudden loss is:",
+   "choices": [
+    "Accretion",
+    "Alluvion",
+    "Avulsion",
+    "Dedication"
+   ],
+   "answer": 2,
+   "explanation": "A sudden, violent change is avulsion. Accretion and alluvion describe gradual buildup, and dedication is giving land for public use.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-072",
+   "category": "ownership",
+   "q": "The owner sells the rights to oil and gas under a farm but keeps the surface. This is:",
+   "choices": [
+    "An easement by necessity",
+    "Severance of mineral rights",
+    "A life estate",
+    "Subordination"
+   ],
+   "answer": 1,
+   "explanation": "Separating mineral rights from surface rights is severance. Necessity concerns landlocked access, a life estate is measured by a life, and subordination changes lien priority.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-073",
+   "category": "ownership",
+   "q": "In dry western states, water use is often allocated by who used it first. This doctrine is:",
+   "choices": [
+    "Prior appropriation",
+    "Riparian rights",
+    "Littoral rights",
+    "Accretion"
+   ],
+   "answer": 0,
+   "explanation": "Prior appropriation gives priority to earlier beneficial users, common in arid states. Riparian and littoral rights tie water to adjoining land, and accretion is soil buildup.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-074",
+   "category": "ownership",
+   "q": "A homestead exemption mainly helps a homeowner by:",
+   "choices": [
+    "Removing all property taxes",
+    "Guaranteeing a mortgage approval",
+    "Allowing any home business",
+    "Protecting some home equity from certain creditors"
+   ],
+   "answer": 3,
+   "explanation": "Homestead laws shield a set amount of equity from some creditors and may reduce taxes a little. They do not erase all taxes, guarantee loans, or override zoning for a business.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-075",
+   "category": "ownership",
+   "q": "In a community property state, wages earned during marriage are generally:",
+   "choices": [
+    "Owned only by the earner",
+    "Owned by the state",
+    "Owned equally by both spouses",
+    "Separate property of the children"
+   ],
+   "answer": 2,
+   "explanation": "Community property treats most property acquired during marriage as equally owned. It is not solely the earner's, not the state's, and not the children's; gifts and inheritances are often separate.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-076",
+   "category": "ownership",
+   "q": "A condo owner also owns a share of the pool and hallways. Those shared parts are:",
+   "choices": [
+    "Limited common elements only",
+    "Common elements",
+    "The developer's retained fee",
+    "A cooperative lease"
+   ],
+   "answer": 1,
+   "explanation": "Pools and hallways shared by all unit owners are common elements. Limited common elements serve one or few units, the developer does not keep them as a fee, and a cooperative uses shares plus a proprietary lease.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-077",
+   "category": "ownership",
+   "q": "A balcony that only one condo unit may use is usually a:",
+   "choices": [
+    "Limited common element",
+    "General common element",
+    "Separate fee parcel",
+    "Public easement"
+   ],
+   "answer": 0,
+   "explanation": "Areas reserved for one unit, like its balcony or assigned parking, are limited common elements. General common elements serve everyone, and the balcony is not a separate parcel or public right.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-078",
+   "category": "ownership",
+   "q": "In a housing cooperative, the resident typically receives:",
+   "choices": [
+    "A deed to the unit",
+    "Fee simple title to the land",
+    "A timeshare week",
+    "Shares in the corporation plus a proprietary lease"
+   ],
+   "answer": 3,
+   "explanation": "Co-op residents own shares and lease their unit from the corporation. A deed to the unit is a condominium, fee title to land is direct ownership, and a timeshare is interval use.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-079",
+   "category": "ownership",
+   "q": "Several people each own the right to use a vacation unit for one week a year. This is a:",
+   "choices": [
+    "Cooperative",
+    "Planned unit development",
+    "Timeshare",
+    "Tenancy by the entirety"
+   ],
+   "answer": 2,
+   "explanation": "Interval use for set weeks is a timeshare. A co-op is share ownership, a PUD mixes housing and common areas, and entirety is marital co-ownership.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-080",
+   "category": "ownership",
+   "q": "An HOA charges monthly dues and can place a lien for unpaid dues if the documents allow. The dues are:",
+   "choices": [
+    "Special taxes by the county",
+    "Assessments",
+    "Earnest money",
+    "Discount points"
+   ],
+   "answer": 1,
+   "explanation": "HOA charges are assessments under the community documents. County taxes are government levies, earnest money is a contract deposit, and points are loan fees.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-081",
+   "category": "ownership",
+   "q": "A seller promises she owns the property and has the right to sell it. This deed promise is the covenant of:",
+   "choices": [
+    "Seisin",
+    "Quiet enjoyment",
+    "Further assurance",
+    "Encumbrances"
+   ],
+   "answer": 0,
+   "explanation": "Seisin means the grantor owns and can convey the estate. Quiet enjoyment protects against lawful claims, further assurance promises needed documents, and the encumbrance covenant says the title is free of undisclosed liens.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-082",
+   "category": "ownership",
+   "q": "A deed is signed but kept in the seller's drawer and never given to the buyer. Title generally:",
+   "choices": [
+    "Passes at signing alone",
+    "Passes when taxes are paid",
+    "Passes after 30 days",
+    "Does not pass until delivery and acceptance"
+   ],
+   "answer": 3,
+   "explanation": "A deed must be delivered by the grantor and accepted by the grantee to pass title. Signing alone, paying taxes, or waiting does not complete the transfer.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-083",
+   "category": "ownership",
+   "q": "Recording a deed in the public records mainly gives:",
+   "choices": [
+    "A guarantee the deed is valid",
+    "Insurance against all title defects",
+    "Constructive notice to later buyers and lenders",
+    "Permission to build"
+   ],
+   "answer": 2,
+   "explanation": "Recording gives constructive notice and protects priority. It does not prove validity, replace title insurance, or grant building permission.",
+   "source": "General national real estate principles; state law varies"
+  },
+  {
+   "id": "ow-084",
+   "category": "ownership",
+   "q": "A buyer actually saw a neighbor using a shared driveway before buying. The buyer had:",
+   "choices": [
+    "No notice at all",
+    "Actual notice of the possible easement",
+    "Constructive notice only from recording",
+    "Marketable title automatically"
+   ],
+   "answer": 1,
+   "explanation": "Seeing the use is actual notice, so the buyer cannot claim surprise. Recording gives constructive notice, and notice questions do not by themselves make title marketable.",
+   "source": "General national real estate principles; state law varies"
   }
  ]
 }

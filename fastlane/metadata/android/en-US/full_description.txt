@@ -3,13 +3,14 @@ House Tour: Real Estate Exam trains the seven knowledge areas US real estate lic
 Study like a house tour, not a plain question list: the 7 sections are 7 rooms of one house. Open doors are the free questions, locked doors open with Pro or a short rewarded video (the golden key), and your progress shows how close closing day is. The emerald, gold and ivory blueprint design, rooms, doors and keys are made for this app.
 
 What you get:
-• 294 original practice questions across seven sections: Ownership & Rights (estates, deeds, easements, co-ownership); Contracts & Agency (consideration, statute of frauds, fiduciary duty, options); Fair Housing & Law (the 7 protected classes, steering, lead-paint disclosure, eminent domain, zoning); Valuation & Finance (LTV, equity, escrow, ARM vs fixed, APR, amortization); Real Estate Math (commission, proration, area, appreciation); RESPA & Settlement (kickbacks, referrals and unearned fees); Title & Land Description (chain of title and the rectangular survey)
+• 588 original practice questions across seven sections: Ownership & Rights (estates, deeds, easements, co-ownership); Contracts & Agency (consideration, statute of frauds, fiduciary duty, options); Fair Housing & Law (the 7 protected classes, steering, lead-paint disclosure, eminent domain, zoning); Valuation & Finance (LTV, equity, escrow, ARM vs fixed, APR, amortization); Real Estate Math (commission, proration, area, appreciation); RESPA & Settlement (kickbacks, referrals and unearned fees); Title & Land Description (chain of title and the rectangular survey)
 • A worked explanation and a citable public source on every question so you can verify it
 • Study cheat sheet: ownership and law terms, finance terms, and every exam math formula
 • Custom full test: pick sections in any order and sit them under one whole-test timer
 • Timed exam mode, missed-questions review until you answer twice in a row
 • Readiness stats and a daily study streak with optional reminders
-• Interface in English and Arabic
+• English only, like the license exam itself
+• Tap an answer and see right away if it is correct, with the reason why
 
 Honest limits: these are NOT official questions of any state licensing exam and no one outside the exam providers knows the real items. Real estate law and licensing rules vary by state and change over time: verify current rules with your state regulator. Nothing here is legal or financial advice. This app is not affiliated with or endorsed by any state licensing authority, state real estate commission, or exam vendor.
 

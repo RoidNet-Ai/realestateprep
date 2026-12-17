@@ -616,6 +616,594 @@
    "answer": 2,
    "explanation": "Annual rent = $21,600. GRM = $360,000 / $21,600 = 16.7.",
    "source": "Worked example; standard real estate math formulas"
+  },
+  {
+   "id": "ma-045",
+   "category": "math",
+   "q": "A home sells for $380,000 with a 6% commission. The listing agent receives 50% of the commission. The agent receives:",
+   "choices": [
+    "$11,400",
+    "$22,800",
+    "$5,700",
+    "$19,000"
+   ],
+   "answer": 0,
+   "explanation": "Total commission = $380,000 x 6% = $22,800. Agent share = $22,800 x 50% = $11,400. The full commission is the trap; half of the agent share would be $5,700.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-046",
+   "category": "math",
+   "q": "A home sells for $520,000 with a 5% commission. The listing agent receives 60% of the commission. The agent receives:",
+   "choices": [
+    "$26,000",
+    "$10,400",
+    "$31,200",
+    "$15,600"
+   ],
+   "answer": 3,
+   "explanation": "Total commission = $520,000 x 5% = $26,000. Agent share = $26,000 x 60% = $15,600. The full commission and the other side's share are traps.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-047",
+   "category": "math",
+   "q": "A seller wants to net $285,000 after a 5% commission, before other costs. The sale price must be about:",
+   "choices": [
+    "$299,250",
+    "$285,000",
+    "$300,000",
+    "$5,700,000"
+   ],
+   "answer": 2,
+   "explanation": "Net is 95% of price, so price = $285,000 / 0.95 = $300,000. Adding 5% to the net understates the needed price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-048",
+   "category": "math",
+   "q": "A seller wants to net $376,000 after a 6% commission, before other costs. The sale price must be about:",
+   "choices": [
+    "$398,560",
+    "$400,000",
+    "$376,000",
+    "$6,266,666.67"
+   ],
+   "answer": 1,
+   "explanation": "Net is 94% of price, so price = $376,000 / 0.94 = $400,000. Adding 6% to the net understates the needed price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-049",
+   "category": "math",
+   "q": "A lot with 80 feet of frontage sells for $240,000. The price per front foot is:",
+   "choices": [
+    "$3,000",
+    "$30,000",
+    "$80",
+    "$2,400"
+   ],
+   "answer": 0,
+   "explanation": "Price per front foot = $240,000 / 80 = $3,000. Frontage is width along the street, not area.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-050",
+   "category": "math",
+   "q": "A lot with 125 feet of frontage sells for $375,000. The price per front foot is:",
+   "choices": [
+    "$30,000",
+    "$125",
+    "$3,750",
+    "$3,000"
+   ],
+   "answer": 3,
+   "explanation": "Price per front foot = $375,000 / 125 = $3,000. Frontage is width along the street, not area.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-051",
+   "category": "math",
+   "q": "A 2.5-acre parcel sells for $175,000. The price per acre is:",
+   "choices": [
+    "$437,500",
+    "$17,500",
+    "$70,000",
+    "$108,900"
+   ],
+   "answer": 2,
+   "explanation": "Price per acre = $175,000 / 2.5 = $70,000. Multiplying by acres or using square feet answers a different question.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-052",
+   "category": "math",
+   "q": "A 4-acre parcel sells for $260,000. The price per acre is:",
+   "choices": [
+    "$1,040,000",
+    "$65,000",
+    "$26,000",
+    "$174,240"
+   ],
+   "answer": 1,
+   "explanation": "Price per acre = $260,000 / 4 = $65,000. Multiplying by acres or using square feet answers a different question.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-053",
+   "category": "math",
+   "q": "A room is 15 feet by 18 feet. Carpet is sold by the square yard. How many square yards are needed?",
+   "choices": [
+    "30 sq yd",
+    "270 sq yd",
+    "90 sq yd",
+    "33 sq yd"
+   ],
+   "answer": 0,
+   "explanation": "Area = 15 x 18 = 270 sq ft. One square yard is 9 sq ft, so 270 / 9 = 30 sq yd. 270 is square feet, not yards.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-054",
+   "category": "math",
+   "q": "A rectangular yard 60 feet by 90 feet is fenced on all sides at $12 per linear foot. Fencing costs:",
+   "choices": [
+    "$1,800",
+    "$64,800",
+    "$300",
+    "$3,600"
+   ],
+   "answer": 3,
+   "explanation": "Perimeter = 2 x (60 + 90) = 300 feet. Cost = 300 x $12 = $3,600. Area (5,400 sq ft) is not used for fencing length.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-055",
+   "category": "math",
+   "q": "A buyer buys a $420,000 home with 15% down. The loan amount and LTV are:",
+   "choices": [
+    "$63,000 loan, 15% LTV",
+    "$357,000 loan, 15% LTV",
+    "$357,000 loan, 85% LTV",
+    "$420,000 loan, 100% LTV"
+   ],
+   "answer": 2,
+   "explanation": "Down = $420,000 x 15% = $63,000. Loan = $420,000 - $63,000 = $357,000, which is 85% of price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-056",
+   "category": "math",
+   "q": "A buyer buys a $560,000 home with 25% down. The loan amount and LTV are:",
+   "choices": [
+    "$140,000 loan, 25% LTV",
+    "$420,000 loan, 75% LTV",
+    "$420,000 loan, 25% LTV",
+    "$560,000 loan, 100% LTV"
+   ],
+   "answer": 1,
+   "explanation": "Down = $560,000 x 25% = $140,000. Loan = $560,000 - $140,000 = $420,000, which is 75% of price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-057",
+   "category": "math",
+   "q": "A lender charges 1.5 discount points on a $320,000 loan. The points cost:",
+   "choices": [
+    "$4,800",
+    "$480",
+    "$213,333.33",
+    "$1,500"
+   ],
+   "answer": 0,
+   "explanation": "1 point = 1% of the loan, so 1.5 points = 1.5% x $320,000 = $4,800.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-058",
+   "category": "math",
+   "q": "A lender charges 2 discount points on a $450,000 loan. The points cost:",
+   "choices": [
+    "$900",
+    "$225,000",
+    "$2,000",
+    "$9,000"
+   ],
+   "answer": 3,
+   "explanation": "1 point = 1% of the loan, so 2 points = 2% x $450,000 = $9,000.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-059",
+   "category": "math",
+   "q": "A loan balance is $300,000 at 6% annual interest. The monthly payment is $1,799. The principal part of the first payment is about:",
+   "choices": [
+    "$1,500",
+    "$1,799",
+    "$299",
+    "$18,000"
+   ],
+   "answer": 2,
+   "explanation": "Monthly interest = $300,000 x 6% / 12 = $1,500. Principal = $1,799 - $1,500 = $299.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-060",
+   "category": "math",
+   "q": "Monthly principal and interest are $1,450, taxes $360, insurance $120, and PMI $85. The total housing payment is:",
+   "choices": [
+    "$1,930",
+    "$2,015",
+    "$1,810",
+    "$1,450"
+   ],
+   "answer": 1,
+   "explanation": "Add all parts: $1,450 + $360 + $120 + $85 = $2,015. Leaving out PMI or taxes understates the housing payment.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-061",
+   "category": "math",
+   "q": "A borrower's housing payment is $2,100 and gross monthly income is $7,000. The housing expense ratio is:",
+   "choices": [
+    "30%",
+    "33%",
+    "25%",
+    "70%"
+   ],
+   "answer": 0,
+   "explanation": "Housing ratio = $2,100 / $7,000 = 0.30 = 30%. Use gross income, not net.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-062",
+   "category": "math",
+   "q": "Monthly debts total $2,600 including housing, and gross income is $8,000. The back-end DTI ratio is:",
+   "choices": [
+    "30%",
+    "40%",
+    "26%",
+    "32.5%"
+   ],
+   "answer": 3,
+   "explanation": "DTI = $2,600 / $8,000 = 0.325 = 32.5%. The back-end ratio includes housing plus other recurring debts.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-063",
+   "category": "math",
+   "q": "A property has net operating income of $54,000 and investors require a 6% cap rate. Its indicated value is:",
+   "choices": [
+    "$3,240",
+    "$324,000",
+    "$900,000",
+    "$90,000"
+   ],
+   "answer": 2,
+   "explanation": "Value = NOI / cap rate = $54,000 / 0.06 = $900,000. Multiplying NOI by the rate is the common trap.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-064",
+   "category": "math",
+   "q": "A property has net operating income of $84,000 and investors require a 7% cap rate. Its indicated value is:",
+   "choices": [
+    "$5,880",
+    "$1,200,000",
+    "$588,000",
+    "$120,000"
+   ],
+   "answer": 1,
+   "explanation": "Value = NOI / cap rate = $84,000 / 0.07 = $1,200,000. Multiplying NOI by the rate is the common trap.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-065",
+   "category": "math",
+   "q": "A property valued at $900,000 has NOI of $63,000. The cap rate is:",
+   "choices": [
+    "7%",
+    "14.3%",
+    "6.3%",
+    "0.07%"
+   ],
+   "answer": 0,
+   "explanation": "Cap rate = NOI / value = $63,000 / $900,000 = 0.07 = 7%. Inverting the division gives about 14.3, which is a multiplier, not a rate.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-066",
+   "category": "math",
+   "q": "A property is worth $750,000 at an 8% cap rate. Expected NOI is:",
+   "choices": [
+    "$93,750",
+    "$6,000",
+    "$750,000",
+    "$60,000"
+   ],
+   "answer": 3,
+   "explanation": "NOI = value x cap rate = $750,000 x 8% = $60,000.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-067",
+   "category": "math",
+   "q": "Comparable rentals sell at a GRM of 14. A property rents for $42,000 per year. Its indicated value is:",
+   "choices": [
+    "$3,000",
+    "$420,000",
+    "$588,000",
+    "$58,800"
+   ],
+   "answer": 2,
+   "explanation": "Value = GRM x annual rent = 14 x $42,000 = $588,000.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-068",
+   "category": "math",
+   "q": "A home has market value $400,000, is assessed at 80% of value, and the tax rate is 20 mills. Annual tax is:",
+   "choices": [
+    "$8,000",
+    "$6,400",
+    "$640",
+    "$320,000"
+   ],
+   "answer": 1,
+   "explanation": "Assessed value = $400,000 x 80% = $320,000. 20 mills = 0.020, so tax = $320,000 x 0.020 = $6,400.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-069",
+   "category": "math",
+   "q": "Annual tax is $5,400 on an assessed value of $270,000. The tax rate in mills is:",
+   "choices": [
+    "20 mills",
+    "2 mills",
+    "50 mills",
+    "0.02 mills"
+   ],
+   "answer": 0,
+   "explanation": "Rate = $5,400 / $270,000 = 0.02. One mill is 0.001, so 0.02 = 20 mills.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-070",
+   "category": "math",
+   "q": "Annual property tax is $4,380. Using a 365-day year, the daily tax is:",
+   "choices": [
+    "$120",
+    "$365",
+    "$4,380",
+    "$12"
+   ],
+   "answer": 3,
+   "explanation": "Daily tax = $4,380 / 365 = $12 per day. Prorations multiply the daily amount by each party's days.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-071",
+   "category": "math",
+   "q": "Rent of $2,700 for a 30-day month was paid in advance. Closing is on day 20, and the buyer owns from day 21. The rent credit to the buyer is about:",
+   "choices": [
+    "$1,800",
+    "$2,700",
+    "$900",
+    "$90"
+   ],
+   "answer": 2,
+   "explanation": "Daily rent = $2,700 / 30 = $90. Buyer owns 10 days, so credit = 10 x $90 = $900. The seller keeps 20 days, or $1,800.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-072",
+   "category": "math",
+   "q": "Homeowner's insurance of $1,460 per year was prepaid. Using 365 days, 73 days remain after closing. The unused premium credit is about:",
+   "choices": [
+    "$1,460",
+    "$292",
+    "$73",
+    "$1,168"
+   ],
+   "answer": 1,
+   "explanation": "Daily premium = $1,460 / 365 = $4. Unused = 73 x $4 = $292.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-073",
+   "category": "math",
+   "q": "A home bought for $300,000 sells for $345,000. The percent increase is:",
+   "choices": [
+    "15%",
+    "45%",
+    "13%",
+    "115%"
+   ],
+   "answer": 0,
+   "explanation": "Increase = $45,000. Percent = $45,000 / $300,000 = 15%. Divide by the original price, not the new price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-074",
+   "category": "math",
+   "q": "An investor buys for $200,000, spends $30,000 on repairs, and sells for $276,000. Profit before other costs is:",
+   "choices": [
+    "$76,000",
+    "$4,600",
+    "$276,000",
+    "$46,000"
+   ],
+   "answer": 3,
+   "explanation": "Total cost = $200,000 + $30,000 = $230,000. Profit = $276,000 - $230,000 = $46,000. Ignoring repairs overstates profit.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-075",
+   "category": "math",
+   "q": "A seller bought for $250,000 and sells for $225,000. The percent loss is:",
+   "choices": [
+    "25%",
+    "11.1%",
+    "10%",
+    "90%"
+   ],
+   "answer": 2,
+   "explanation": "Loss = $25,000. Percent loss = $25,000 / $250,000 = 10%, based on the purchase price.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-076",
+   "category": "math",
+   "q": "A rental building (not land) costs $275,000 and is depreciated straight-line over 27.5 years. Annual depreciation is:",
+   "choices": [
+    "$27,500",
+    "$10,000",
+    "$1,000",
+    "$7,562"
+   ],
+   "answer": 1,
+   "explanation": "Annual depreciation = $275,000 / 27.5 = $10,000. Land is not depreciated; residential rental buildings use 27.5 years.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-077",
+   "category": "math",
+   "q": "Transfer tax is $1.50 per $500 of price. On a $350,000 sale, the tax is:",
+   "choices": [
+    "$1,050",
+    "$525",
+    "$1,500",
+    "$10,500"
+   ],
+   "answer": 0,
+   "explanation": "Units = $350,000 / $500 = 700. Tax = 700 x $1.50 = $1,050.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-078",
+   "category": "math",
+   "q": "Recording tax is $0.50 per $100 of price. On a $280,000 sale, the tax is:",
+   "choices": [
+    "$140",
+    "$2,800",
+    "$500",
+    "$1,400"
+   ],
+   "answer": 3,
+   "explanation": "Units = $280,000 / $100 = 2,800. Tax = 2,800 x $0.50 = $1,400.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-079",
+   "category": "math",
+   "q": "A buyer purchases for $400,000 with 10% down and $8,000 closing costs, with no credits. Cash needed at closing is about:",
+   "choices": [
+    "$40,000",
+    "$8,000",
+    "$48,000",
+    "$408,000"
+   ],
+   "answer": 2,
+   "explanation": "Down payment = $40,000. Add closing costs $8,000 = $48,000 cash to close, before prepaid items and credits.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-080",
+   "category": "math",
+   "q": "Earnest money of $5,000 was already paid. Cash to close before that credit is $48,000. The buyer still must bring:",
+   "choices": [
+    "$53,000",
+    "$43,000",
+    "$48,000",
+    "$5,000"
+   ],
+   "answer": 1,
+   "explanation": "Earnest money is credited at closing: $48,000 - $5,000 = $43,000 still due.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-081",
+   "category": "math",
+   "q": "A lot is 150 feet by 290.4 feet. Its area in acres is:",
+   "choices": [
+    "1 acre",
+    "0.5 acre",
+    "2 acres",
+    "43,560 acres"
+   ],
+   "answer": 0,
+   "explanation": "Area = 150 x 290.4 = 43,560 sq ft, which is exactly 1 acre. 43,560 is square feet per acre, not acres.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-082",
+   "category": "math",
+   "q": "A parcel is 330 feet by 660 feet. How many acres is it?",
+   "choices": [
+    "2.5 acres",
+    "10 acres",
+    "217,800 acres",
+    "5 acres"
+   ],
+   "answer": 3,
+   "explanation": "Area = 330 x 660 = 217,800 sq ft. Divide by 43,560 = 5 acres.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-083",
+   "category": "math",
+   "q": "A 2,400 sq ft home sells for $600,000. Price per square foot is:",
+   "choices": [
+    "$25",
+    "$2,400",
+    "$250",
+    "$1,440,000"
+   ],
+   "answer": 2,
+   "explanation": "Price per sq ft = $600,000 / 2,400 = $250.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-084",
+   "category": "math",
+   "q": "An ARM balance is $360,000 and the new rate is 7.5%. Monthly interest at the new rate is about:",
+   "choices": [
+    "$27,000",
+    "$2,250",
+    "$225",
+    "$360,000"
+   ],
+   "answer": 1,
+   "explanation": "Annual interest = $360,000 x 7.5% = $27,000. Monthly = $27,000 / 12 = $2,250.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-085",
+   "category": "math",
+   "q": "A home sells for $475,000. Commission is 6% and seller closing costs are $6,500. Seller net before loan payoff is:",
+   "choices": [
+    "$440,000",
+    "$446,500",
+    "$28,500",
+    "$475,000"
+   ],
+   "answer": 0,
+   "explanation": "Commission = $475,000 x 6% = $28,500. Net = $475,000 - $28,500 - $6,500 = $440,000.",
+   "source": "Worked example; formula shown in explanation"
+  },
+  {
+   "id": "ma-086",
+   "category": "math",
+   "q": "Rent is $1,850 per month. Annual rent is:",
+   "choices": [
+    "$18,500",
+    "$2,220",
+    "$1,850",
+    "$22,200"
+   ],
+   "answer": 3,
+   "explanation": "Annual rent = $1,850 x 12 = $22,200.",
+   "source": "Worked example; formula shown in explanation"
   }
  ]
 }

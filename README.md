@@ -5,16 +5,19 @@ exams, studied room by room like a house tour (see docs/identity.md).
 Neutral branding, not affiliated with or endorsed by any state licensing
 authority, state commission, or exam vendor. All questions are original
 practice questions, not official exam questions; state law varies.
-UI in English and Arabic.
+English only (owner exception 2026-12-17, docs/identity.md):
+the license exam itself is in English.
 
 ## Content
 
-- 294 original questions in 7 sections (41-44 each): Ownership & Rights,
+- 588 original questions in 7 sections (83-86 each): Ownership & Rights,
   Contracts & Agency, Fair Housing & Law, Valuation & Finance, Real Estate
   Math, RESPA & Settlement, Title & Land Description. 4 choices, worked explanation and a citable public source on every
-  question; Arabic explanations for the first 124; newer items show English until translated.
+  question; every new explanation also says why each wrong choice
+  is wrong. Tap an answer in practice and the result, correct
+  answer and explanation appear at once.
 
-- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 27 of 294 questions (9.2%), under the 40% test cap.
+- Added in the 84->124 pass: facts from CFPB Mortgages key terms, EPA lead-paint disclosure rule, DOJ Fair Housing Act and Black's Law Dictionary 2nd Ed. (thelawdictionary.org), each cited per item. Answer-length check: the correct answer is the unique longest option in 178 of 588 questions (30.3%), under the 40% test cap.
 
 - The RESPA & Settlement section cites 12 CFR 1024.14 (ecfr.gov, fetched
   2026-12-01): no referral fees, no split charges except for actual
@@ -47,15 +50,15 @@ count and the per-file counts either way.
 
 Practice with instant feedback, timed exam mode, custom full test, missed-
 questions review, readiness stats, daily streak, offline search. Fastlane
-metadata en-US + iOS text, AdMob and RevenueCat placeholders
+metadata en-US only + iOS text, AdMob and RevenueCat placeholders
 (pro_weekly / pro_monthly / pro_yearly / pro_lifetime).
 
 Disclaimer in-app: state law varies; not legal or financial advice.
-Bank is 294 questions; further growth is queued (rivals carry 600+).
+Bank is 588 questions (doubled from 294 on 2026-12-17); rivals carry 600-1,500+, so growth stays queued.
 
-## Monetization and status (2026-12-17, v1.1.0+2)
+## Monetization and status (2026-12-17, v1.3.0+5)
 
-- Free: 35% of every section, capped at 100 (106 of 294 open), lock and
+- Free: 35% of every section, capped at 100 (211 of 588 open), lock and
   free counts shown, fail-closed, paywall once after onboarding,
   closing it shows the discount offer, closing that goes home.
   Rewarded video opens +10 questions in a section.
