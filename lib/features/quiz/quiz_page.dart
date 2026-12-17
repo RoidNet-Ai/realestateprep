@@ -331,14 +331,14 @@ class _ChoiceTile extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 10),
       child: Material(
         color: fill ?? Theme.of(context).colorScheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: const BorderRadius.only(topLeft: Radius.circular(20), topRight: Radius.circular(8), bottomLeft: Radius.circular(8), bottomRight: Radius.circular(20)),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(topLeft: Radius.circular(20), topRight: Radius.circular(8), bottomLeft: Radius.circular(8), bottomRight: Radius.circular(20)),
           onTap: onTap,
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: const BorderRadius.only(topLeft: Radius.circular(20), topRight: Radius.circular(8), bottomLeft: Radius.circular(8), bottomRight: Radius.circular(20)),
               border: Border.all(
                 color: border ?? Theme.of(context).colorScheme.outlineVariant,
                 width: border != null ? 1.6 : 1,
@@ -346,6 +346,23 @@ class _ChoiceTile extends StatelessWidget {
             ),
             child: Row(
               children: [
+                // Letter key-tag, like a numbered key on a ring.
+                Container(
+                  width: 34,
+                  height: 34,
+                  alignment: Alignment.center,
+                  decoration: BoxDecoration(
+                    color: picked ? AppColors.gold : AppColors.emeraldSoft,
+                    shape: BoxShape.circle,
+                    border: Border.all(color: AppColors.gold, width: 1.4),
+                  ),
+                  child: Text(
+                    String.fromCharCode(65 + index),
+                    style: const TextStyle(
+                        fontWeight: FontWeight.bold, color: AppColors.ink),
+                  ),
+                ),
+                const SizedBox(width: 12),
                 Expanded(child: Text(text, textDirection: TextDirection.ltr)),
                 if (icon != null) ...[
                   const SizedBox(width: 8),

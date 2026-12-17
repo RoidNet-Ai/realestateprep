@@ -7,6 +7,8 @@ import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/house_art.dart';
 
 /// Four short steps: welcome and language, license class, test date, daily
 /// goal with a plan preview. The paywall follows right after the disclaimer.
@@ -48,9 +50,32 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       body: SafeArea(
         child: Column(
           children: [
+            // Key-handover progress: one gold key fills per step.
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
-              child: LinearProgressIndicator(value: (_step + 1) / _steps),
+              padding: const EdgeInsets.fromLTRB(20, 14, 20, 0),
+              child: Row(
+                children: [
+                  for (var i = 0; i < _steps; i++) ...[
+                    Icon(
+                      i <= _step ? Icons.vpn_key : Icons.vpn_key_outlined,
+                      size: 26,
+                      color: i <= _step
+                          ? AppColors.gold
+                          : Theme.of(context).disabledColor,
+                    ),
+                    if (i < _steps - 1)
+                      Expanded(
+                        child: Container(
+                          height: 3,
+                          margin: const EdgeInsets.symmetric(horizontal: 6),
+                          color: i < _step
+                              ? AppColors.gold
+                              : Theme.of(context).dividerColor,
+                        ),
+                      ),
+                  ],
+                ],
+              ),
             ),
             Expanded(
               child: ListView(
@@ -96,7 +121,16 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         const SizedBox(height: 8),
-        Icon(Icons.local_shipping, size: 56, color: theme.colorScheme.primary),
+        // The house you are about to tour, drawn for this app.
+        ClipRRect(
+          borderRadius: const BorderRadius.only(
+            topLeft: Radius.circular(26),
+            topRight: Radius.circular(8),
+            bottomLeft: Radius.circular(8),
+            bottomRight: Radius.circular(26),
+          ),
+          child: const FacadeArt(variant: 0, height: 150),
+        ),
         const SizedBox(height: 16),
         Text(context.tr('welcomeTitle'), style: theme.textTheme.headlineSmall),
         const SizedBox(height: 8),
@@ -106,8 +140,7 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 4),
             child: Row(children: [
-              Icon(Icons.check_circle,
-                  size: 20, color: theme.colorScheme.primary),
+              Icon(Icons.vpn_key, size: 20, color: AppColors.gold),
               const SizedBox(width: 10),
               Expanded(child: Text(context.tr(k))),
             ]),

@@ -7,6 +7,8 @@ import '../../core/billing/billing.dart';
 import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
+import '../../core/theme/app_theme.dart';
+import '../../core/widgets/house_art.dart';
 
 /// Where the paywall was opened from. Only used to pick the headline.
 enum PaywallSource { onboarding, result, limit, settings }
@@ -141,6 +143,28 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             children: [
+              // Key-handover hero: blueprint plan + the golden key.
+              Container(
+                height: 150,
+                decoration: BoxDecoration(
+                  color: AppColors.emeraldDeep,
+                  borderRadius: const BorderRadius.only(
+                    topLeft: Radius.circular(26),
+                    topRight: Radius.circular(8),
+                    bottomLeft: Radius.circular(8),
+                    bottomRight: Radius.circular(26),
+                  ),
+                  border: Border.all(color: AppColors.gold, width: 1.6),
+                ),
+                clipBehavior: Clip.antiAlias,
+                child: Stack(
+                  children: [
+                    const Positioned.fill(child: BlueprintArt(height: 150)),
+                    Center(child: GoldenKeyArt(size: 104)),
+                  ],
+                ),
+              ),
+              const SizedBox(height: 14),
               if (widget.args.welcome)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
@@ -160,8 +184,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   padding: const EdgeInsets.symmetric(vertical: 4),
                   child: Row(
                     children: [
-                      Icon(Icons.check_circle,
-                          color: theme.colorScheme.primary, size: 20),
+                      Icon(Icons.vpn_key, color: AppColors.gold, size: 20),
                       const SizedBox(width: 10),
                       Expanded(child: Text(context.tr(k))),
                     ],
@@ -300,12 +323,12 @@ class _PlanCard extends StatelessWidget {
       child: Material(
         color: selected ? cs.primaryContainer : cs.surfaceContainerHighest,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(topLeft: Radius.circular(22), topRight: Radius.circular(8), bottomLeft: Radius.circular(8), bottomRight: Radius.circular(22)),
           side: BorderSide(
-              color: selected ? cs.primary : Colors.transparent, width: 2),
+              color: selected ? AppColors.gold : Colors.transparent, width: 2.2),
         ),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: const BorderRadius.only(topLeft: Radius.circular(22), topRight: Radius.circular(8), bottomLeft: Radius.circular(8), bottomRight: Radius.circular(22)),
           onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.all(14),

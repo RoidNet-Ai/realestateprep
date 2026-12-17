@@ -92,7 +92,7 @@ def main():
     sh("adb", "shell", "input", "tap", "80", "140")
     time.sleep(2)
     shot("05_home")
-    tap_text("Practice", timeout=10)
+    tap_text("Rooms", timeout=10)
     time.sleep(3)
     shot("06_practice")
     tap_text("Ownership", timeout=10)
@@ -101,6 +101,14 @@ def main():
     tap_text("All questions", "Practice all", "Start", timeout=8)
     time.sleep(2)
     shot("08_quiz")
+    # Tap an answer choice (second tile area) and check it: proves the
+    # question screen really accepts taps, not just renders.
+    sh("adb", "shell", "input", "tap", "540", "980")
+    time.sleep(1)
+    shot("08b_answer_tapped")
+    tap_text("Check answer", timeout=8)
+    time.sleep(2)
+    shot("08c_explanation")
     sh("adb", "shell", "input", "keyevent", "4")  # back
     time.sleep(1)
     tap_text("End session", timeout=8)
