@@ -1,0 +1,25 @@
+name: AdMob state (read-only)
+on:
+  workflow_dispatch:
+jobs:
+  state:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Secrets presence (booleans only)
+        env:
+          A: ${{ secrets.ADMOB_CLIENT_ID }}
+          B: ${{ secrets.KEYSTORE_BASE64 }}
+          C: ${{ secrets.RC_ANDROID_KEY }}
+          D: ${{ secrets.TELEGRAM_SESSION }}
+          E: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          F: ${{ secrets.ASC_KEY_P8 }}
+          G: ${{ secrets.REVENUECAT_DEV_KEY }}
+        run: |
+          for v in A B C D E F G; do if [ -n "${!v}" ]; then echo "$v present"; else echo "$v MISSING"; fi; done
+      - name: Read AdMob state
+        env:
+          ADMOB_CLIENT_ID: ${{ secrets.ADMOB_CLIENT_ID }}
+          ADMOB_CLIENT_SECRET: ${{ secrets.ADMOB_CLIENT_SECRET }}
+          ADMOB_REFRESH_TOKEN: ${{ secrets.ADMOB_REFRESH_TOKEN }}
+        run: python3 .github/admob_state.py com.roidnet.realestateprep
