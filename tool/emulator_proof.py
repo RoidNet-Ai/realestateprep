@@ -66,7 +66,7 @@ def main():
     print("INSTALLED", apk)
     # Icon inside APK: list launcher icons in the package.
     out = sh("unzip", "-l", apk)
-    icons = [l for l in out.splitlines() if "launcher" in l or "mipmap" in l]
+    icons = [l for l in out.splitlines() if ".png" in l or ".webp" in l][:20]
     print("APK_ICONS", len(icons))
     for l in icons:
         print(" ", l.strip())
@@ -77,7 +77,7 @@ def main():
     shot("01_onboarding")
     # Onboarding: Continue x3 then Start/Get started
     for i in range(4):
-        if not tap_text("Continue", "Get started", "Start", timeout=8):
+        if not tap_text("Continue", "Build my plan", "Get started", timeout=8):
             break
         shot(f"02_onboarding_{i}")
     tap_text("I understand", "Accept", "Agree", "OK", timeout=10)
