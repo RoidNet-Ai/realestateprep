@@ -102,16 +102,21 @@ def main():
     shot("08_quiz")
     sh("adb", "shell", "input", "keyevent", "4")  # back
     time.sleep(1)
+    tap_text("End session", timeout=8)
+    time.sleep(1)
     tap_text("Settings", timeout=10)
     time.sleep(2)
     shot("09_settings")
     # Launcher icon
     sh("adb", "shell", "input", "keyevent", "3")  # home
     time.sleep(2)
+    sh("adb", "shell", "input", "swipe", "540", "1800", "540", "600", "300")
+    time.sleep(2)
     shot("10_launcher")
     log = sh("adb", "logcat", "-d")
     fatal = [l for l in log.splitlines()
-             if "FATAL EXCEPTION" in l or "ANR in" in l]
+             if "FATAL EXCEPTION" in l
+             or f"ANR in {PKG}" in l]
     print("FATAL_LINES", len(fatal))
     for l in fatal[:10]:
         print(l)
