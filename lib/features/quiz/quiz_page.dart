@@ -10,6 +10,7 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/billing/billing.dart';
+import '../../core/monetization/gate_provider.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../../core/tts/read_aloud.dart';
 import '../paywall/paywall_page.dart';
@@ -85,6 +86,10 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   bool _limitHit() {
     if (!ref.read(billingProvider).gating) return false;
     if (config.proOnly) return true;
+    // Backstop: a restored/deep-linked run holding locked bank questions
+    // never starts for a free user.
+    final gate = ref.read(freeTierGateProvider);
+    if (config.questions.any(gate.isKnownLocked)) return true;
     return config.mode == QuizMode.exam &&
         ref.read(progressProvider).examsToday >= AppConfig.freeMocksPerDay;
   }

@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
 
 import '../../core/billing/billing.dart';
+import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
 
@@ -34,9 +35,17 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     BillingConfig.lifetime,
   ];
 
+  static const _discountOrder = [
+    BillingConfig.discountYearly,
+    BillingConfig.discountLifetime,
+  ];
+
+  List<String> get _visibleOrder =>
+      widget.args.welcome ? _discountOrder : _order;
+
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
-    for (final k in _order) {
+    for (final k in BillingConfig.allIds) {
       if (id.contains(k)) return k;
     }
     return null;
@@ -57,26 +66,26 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     if ((w == 'soon' || w == 'month') && pk.containsKey(BillingConfig.monthly)) {
       return BillingConfig.monthly;
     }
+    if (widget.args.welcome &&
+        pk.containsKey(BillingConfig.discountYearly)) {
+      return BillingConfig.discountYearly;
+    }
     if (pk.containsKey(BillingConfig.yearly)) return BillingConfig.yearly;
     return pk.keys.isEmpty ? '' : pk.keys.first;
   }
 
   Future<void> _close() async {
-    final billing = ref.read(billingProvider);
-    final progress = ref.read(progressProvider);
     final notifier = ref.read(progressProvider.notifier);
-    // One-time welcome offer when the first paywall is closed.
-    if (!widget.args.welcome &&
-        !progress.welcomeShown &&
-        billing.welcome != null &&
-        billing.welcome!.availablePackages.isNotEmpty) {
+    // Closing the first paywall immediately shows the discount offer
+    // with the real discount products. Closing that goes home.
+    if (!widget.args.welcome) {
       await notifier.markPaywall(welcome: true);
       if (!mounted) return;
       context.pushReplacement('/paywall',
           extra: PaywallArgs(source: widget.args.source, welcome: true));
       return;
     }
-    if (mounted) context.pop();
+    if (mounted) context.go('/home');
   }
 
   String _perWeek(BuildContext context, Package p) {
@@ -94,7 +103,8 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   @override
   Widget build(BuildContext context) {
     final billing = ref.watch(billingProvider);
-    final offering = widget.args.welcome ? billing.welcome : billing.current;
+    final offering =
+        widget.args.welcome ? (billing.welcome ?? billing.current) : billing.current;
     final pk = _packages(offering);
     final theme = Theme.of(context);
     if (billing.pro) {
@@ -106,11 +116,13 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
       _selected = _defaultKind(pk);
     }
     final sel = pk[_selected];
-    final headline = switch (widget.args.source) {
+    final headline = widget.args.welcome
+        ? context.tr('discountTitle')
+        : switch (widget.args.source) {
       PaywallSource.limit => context.tr('paywallLimitTitle'),
       PaywallSource.result => context.tr('paywallResultTitle'),
-      _ => context.tr('paywallTitle'),
-    };
+            _ => context.tr('paywallTitle'),
+          };
 
     return PopScope(
       canPop: false,
@@ -136,7 +148,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 ),
               Text(headline, style: theme.textTheme.headlineSmall),
               const SizedBox(height: 6),
-              Text(context.tr('paywallSub'), style: theme.textTheme.bodyMedium),
+              Text(context.tr(widget.args.welcome ? 'discountSub' : 'paywallSub'), style: theme.textTheme.bodyMedium),
               const SizedBox(height: 16),
               for (final k in [
                 'paywallB1',
@@ -156,7 +168,32 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   ),
                 ),
               const SizedBox(height: 16),
-              if (pk.isEmpty)
+              if (pk.isEmpty) ...[
+                // Store prices could not load (or billing is not set up
+                // yet): still show the real intended prices, clearly
+                // marked unavailable for purchase right now.
+                for (final (k, price) in widget.args.welcome
+                    ? [
+                        (BillingConfig.discountYearly,
+                            '\$${AppConfig.priceYearlyDiscount}'),
+                        (BillingConfig.discountLifetime,
+                            '\$${AppConfig.priceLifetimeDiscount}'),
+                      ]
+                    : [
+                        (BillingConfig.weekly, '\$${AppConfig.priceWeekly}'),
+                        (BillingConfig.monthly,
+                            '\$${AppConfig.priceMonthly}'),
+                        (BillingConfig.yearly, '\$${AppConfig.priceYearly}'),
+                        (BillingConfig.lifetime,
+                            '\$${AppConfig.priceLifetime}'),
+                      ])
+                  _PlanCard(
+                    selected: false,
+                    onTap: () {},
+                    title: context.tr('plan_$k'),
+                    price: price,
+                    note: context.tr('plansUnavailable'),
+                  ),
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 24),
                   child: Center(
@@ -176,9 +213,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                             ],
                           ),
                   ),
-                )
-              else
-                for (final k in _order)
+                ),
+              ] else
+                for (final k in _visibleOrder)
                   if (pk.containsKey(k))
                     _PlanCard(
                       selected: _selected == k,

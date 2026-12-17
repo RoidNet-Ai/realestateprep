@@ -3,6 +3,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import 'core/ads/banner_ad_bar.dart';
+import 'core/ads/fullscreen_ads.dart';
 import 'core/l10n/strings.dart';
 import 'core/state/app_state.dart';
 import 'core/theme/app_theme.dart';
@@ -87,7 +89,14 @@ class RealEstatePrepApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
-    ref.watch(billingProvider); // starts billing; ads and limits follow it
+    final billing = ref.watch(billingProvider); // starts billing
+    FullScreenAds.premium = billing.pro;
+    final pastFirstRun = progress.onboarded && progress.disclaimerAccepted;
+    FullScreenAds.canShowAppOpen = () {
+      final loc = _router.routeInformationProvider.value.uri.path;
+      const tabs = {'/home', '/practice', '/exam', '/review', '/settings'};
+      return pastFirstRun && tabs.contains(loc);
+    };
     final mode = switch (progress.themeCode) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
@@ -170,7 +179,13 @@ class _ShellState extends State<_Shell> {
       },
       child: Scaffold(
         body: shell,
-        bottomNavigationBar: NavigationBar(
+        // Banner ABOVE the slim bottom bar; collapses when unfilled/Pro.
+        bottomNavigationBar: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const BannerAdBar(),
+            NavigationBar(
+              height: 60,
           selectedIndex: shell.currentIndex,
           onDestinationSelected: (i) =>
               shell.goBranch(i, initialLocation: i == shell.currentIndex),
@@ -195,6 +210,8 @@ class _ShellState extends State<_Shell> {
                 icon: const Icon(Icons.settings_outlined),
                 selectedIcon: const Icon(Icons.settings),
                 label: context.tr('tabSettings')),
+              ],
+            ),
           ],
         ),
       ),

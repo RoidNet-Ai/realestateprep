@@ -5,7 +5,8 @@ import 'package:material_ui/material_ui.dart';
 /// [AppColors.wrong] or [AppColors.warning], which return a shade that
 /// meets WCAG AA (>= 4.5:1) against the current theme's surfaces.
 class AppColors {
-  static const Color seed = Color(0xFF00695C); // academic teal
+  static const Color seed = Color(0xFF0B4F5C); // deep teal, matches the icon
+  static const Color gold = Color(0xFFF2B84B); // icon gold accent
 
   // Light-theme shades: AA on surface (#F7F9FE) and cards.
   static const Color _correctLight = Color(0xFF1B7340); // 5.6:1 / 5.0:1
@@ -51,6 +52,23 @@ class AppTheme {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
       ),
       appBarTheme: const AppBarTheme(centerTitle: false),
+      // Large, bold, easy-to-read type: one clear step per screen.
+      textTheme: TextTheme(
+        headlineSmall: TextStyle(
+            fontSize: 26,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
+        titleLarge: TextStyle(
+            fontSize: 24,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
+        titleMedium: TextStyle(
+            fontSize: 19,
+            fontWeight: FontWeight.bold,
+            color: scheme.onSurface),
+        bodyLarge: TextStyle(fontSize: 18, color: scheme.onSurface),
+        bodyMedium: TextStyle(fontSize: 16, color: scheme.onSurface),
+      ),
       chipTheme: ChipThemeData(
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
       ),

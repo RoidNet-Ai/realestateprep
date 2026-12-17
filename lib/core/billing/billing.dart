@@ -7,8 +7,8 @@ import '../state/app_state.dart';
 
 /// RevenueCat public SDK keys are passed at build time, for example
 /// `--dart-define=RC_ANDROID_KEY=goog_xxx --dart-define=RC_IOS_KEY=appl_xxx`.
-/// Without a key for the current platform billing stays off: nothing is
-/// gated and no paywall is shown, so a build without keys never locks users.
+/// Without a key for the current platform no purchase can complete, but
+/// gating stays fail-closed: free content open, paid content locked.
 class BillingConfig {
   BillingConfig._();
 
@@ -32,6 +32,18 @@ class BillingConfig {
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
+  static const String discountYearly = 'pro_yearly_discount';
+  static const String discountLifetime = 'pro_lifetime_discount';
+
+  /// Discount ids first: pro_yearly_discount contains pro_yearly.
+  static const List<String> allIds = [
+    discountYearly,
+    discountLifetime,
+    weekly,
+    monthly,
+    yearly,
+    lifetime,
+  ];
 }
 
 class BillingState {
@@ -52,7 +64,10 @@ class BillingState {
   final String? error;
 
   /// True when free-tier limits and paywalls apply.
-  bool get gating => configured && !pro;
+  /// Fail-closed: paid content stays locked whenever Pro is not proven,
+  /// even with no RevenueCat key or a failed configure. Free content
+  /// stays open; a cached Pro entitlement unlocks everything.
+  bool get gating => !pro;
 
   BillingState copyWith({
     bool? configured,
