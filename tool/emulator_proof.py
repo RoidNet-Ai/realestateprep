@@ -111,13 +111,16 @@ def main():
     shot("08_quiz")
     # One tap on an answer must show correct/wrong + explanation at
     # once in practice (no Check button anymore).
-    sh("adb", "shell", "input", "tap", "540", "980")
+    sh("adb", "shell", "input", "tap", "540", "680")
     time.sleep(2)
     shot("08b_answer_tapped")
     xml = dump()
     shown = any(w in xml for w in ("Correct", "Incorrect"))
     print("INSTANT_ANSWER_SHOWN", shown)
     print("EXPLANATION_SHOWN", "Explanation" in xml or "Correct answer" in xml)
+    if not shown:
+        print("FAIL instant answer did not appear after one tap")
+        sys.exit(1)
     shot("08c_explanation")
     sh("adb", "shell", "input", "keyevent", "4")  # back
     time.sleep(1)
