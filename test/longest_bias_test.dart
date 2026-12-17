@@ -88,6 +88,11 @@ void main() {
               'over the ${_pct(_perFileCeiling)} per-file ceiling');
     }
     final rate = longest / total;
+    // Printed on every run, pass or fail, so check_bank.sh shows the measured
+    // numbers without recomputing them anywhere else.
+    print('longest-bias: $longest of $total correct options are the longest '
+        'option (${_pct(rate)}), band ${_pct(_floor)}-${_pct(_ceiling)}; '
+        'per file: $perFile');
     expect(
         rate,
         allOf(greaterThanOrEqualTo(_floor), lessThanOrEqualTo(_ceiling)),

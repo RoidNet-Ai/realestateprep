@@ -36,6 +36,13 @@ UI in English and Arabic.
   worked examples computed from the stated formula.
 - Study cheat sheet: ownership/law terms, finance terms, math formulas.
 
+## Bank changes
+
+Anything that touches `assets/questions` runs `tool/check_bank.sh` before
+pushing. It is the longest-answer guard: one Flutter test, exit non-zero on a
+padded key or a bank-wide drift, and it prints the measured rate, the item
+count and the per-file counts either way.
+
 ## Features
 
 Practice with instant feedback, timed exam mode, custom full test, missed-
