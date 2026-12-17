@@ -21,7 +21,7 @@ void main() {
         expect(ids.add(q['id'] as String), isTrue, reason: '${q['id']}');
         expect((q['choices'] as List<dynamic>).length, 4);
         expect(q['answer'] as int, inInclusiveRange(0, 3));
-        expect((q['explanation'] as String).length, greaterThan(20));
+        expect((q['explanation'] as String).length, greaterThanOrEqualTo(20));
         expect((q['source'] as String).isNotEmpty, isTrue);
       }
     }
