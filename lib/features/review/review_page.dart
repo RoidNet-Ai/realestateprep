@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/data/question_repository.dart';
+import '../../core/monetization/gate_provider.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
@@ -15,7 +16,7 @@ class ReviewPage extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
-    final all = ref.watch(allQuestionsProvider).value ?? const <Question>[];
+    final all = ref.watch(freeTierGateProvider).unlockedOnly(ref.watch(allQuestionsProvider).value ?? const <Question>[]);
     final missed =
         all.where((q) => progress.missed.contains(q.id)).toList();
     final bookmarked =

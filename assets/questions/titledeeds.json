@@ -1,243 +1,579 @@
 {
-  "category": "titledeeds",
-  "questions": [
-    {
-      "id": "td-001",
-      "category": "titledeeds",
-      "q": "In the rectangular survey system, a township is, for the most part:",
-      "choices": [
-        "1 square mile, the same as one section",
-        "36 square miles, or 6 miles square",
-        "640 square miles",
-        "10 miles square"
-      ],
-      "answer": 1,
-      "explanation": "The BLM legal-descriptions page states townships are for the most part 36 square miles, or 6 miles square.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-002",
-      "category": "titledeeds",
-      "q": "Each township in the rectangular survey system is broken down into how many sections?",
-      "choices": [
-        "12",
-        "24",
-        "36",
-        "100"
-      ],
-      "answer": 2,
-      "explanation": "The BLM page states each township is broken down into 36 sections.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-003",
-      "category": "titledeeds",
-      "q": "A standard section in the rectangular survey system contains:",
-      "choices": [
-        "160 acres",
-        "320 acres",
-        "640 acres",
-        "1,000 acres"
-      ],
-      "answer": 2,
-      "explanation": "The BLM page states each section is usually 640 acres, and describes a section as one square mile of land.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-004",
-      "category": "titledeeds",
-      "q": "Sections within a township are numbered beginning:",
-      "choices": [
-        "With 1 in the northeast corner, ending with 36 in the southeast",
-        "With number 1 in the southwest corner, moving straight north",
-        "Alphabetically from the center outward",
-        "Randomly as each parcel sells"
-      ],
-      "answer": 0,
-      "explanation": "The BLM page explains sections are numbered consecutively starting with 1 in the northeast corner, counting right to left then left to right, ending with 36 in the southeast corner.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-005",
-      "category": "titledeeds",
-      "q": "In a legal land description such as 'the SE1/4 of Section 14, Township 14 South, Range 34 East, Willamette Meridian,' the parcel described is:",
-      "choices": [
-        "640 acres, a full section",
-        "160 acres total",
-        "40 acres",
-        "36 acres"
-      ],
-      "answer": 1,
-      "explanation": "The BLM page gives this exact example: the SE1/4 of Section 14 in Township 14 South, Range 34 East, Willamette Meridian, is a 160-acre parcel (a quarter of a 640-acre section).",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-006",
-      "category": "titledeeds",
-      "q": "When writing the section portion of a legal description, the BLM says to always start with:",
-      "choices": [
-        "The largest piece of land first, working inward",
-        "The state name first",
-        "The smallest piece of land first",
-        "The year of the survey"
-      ],
-      "answer": 2,
-      "explanation": "The BLM page instructs that when writing the description of the section, you always start with the smallest piece of land first and graduate to the largest piece.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-007",
-      "category": "titledeeds",
-      "q": "If a 640-acre section is divided into 16 equal pieces (quarter-quarters), each piece is:",
-      "choices": [
-        "10 acres",
-        "40 acres",
-        "80 acres",
-        "160 acres"
-      ],
-      "answer": 1,
-      "explanation": "The BLM page notes that when a section is broken into 16 pieces, each piece is 40 acres, since each section is 640 acres.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-008",
-      "category": "titledeeds",
-      "q": "In Oregon and Washington, rectangular survey descriptions are referenced to the:",
-      "choices": [
-        "The Principal Meridian of the State of Texas",
-        "The Willamette Meridian and Base Line",
-        "Greenwich Meridian",
-        "Pacific Coast Baseline"
-      ],
-      "answer": 1,
-      "explanation": "The BLM page states that in Oregon and Washington the rectangular survey system is referenced to the north-south Willamette Meridian and the east-west Willamette Base Line, crossing at the Willamette Stone.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-009",
-      "category": "titledeeds",
-      "q": "A chain of title is:",
-      "choices": [
-        "A fence marking the legal boundary between two adjoining properties",
-        "The series of conveyances down to the present holder",
-        "A list of unpaid property taxes",
-        "A surveyor's measuring tool"
-      ],
-      "answer": 1,
-      "explanation": "Bouvier's Law Dictionary defines chain of title as the series of conveyances or other forms of alienation affecting a parcel of land, arranged consecutively from the government or original source of title down to the present holder, each instrument a 'link.'",
-      "source": "Bouvier's Law Dictionary (1856, public domain), 'Chain of Title' - thelawdictionary.org/chain-of-title/"
-    },
-    {
-      "id": "td-010",
-      "category": "titledeeds",
-      "q": "A marketable title is one that is:",
-      "choices": [
-        "Registered with the county tax assessor's office",
-        "Insured for at least $1,000",
-        "Defect-free, claim-free, and lien-free",
-        "Held for more than 12 years"
-      ],
-      "answer": 2,
-      "explanation": "The law dictionary describes marketable title as defect-free, claim-free, and lien-free, so the owner can freely sell it; it is also known as good title.",
-      "source": "The Law Dictionary (public domain), 'Marketable Title' - thelawdictionary.org/marketable-title/"
-    },
-    {
-      "id": "td-011",
-      "category": "titledeeds",
-      "q": "Adverse possession allows a party to claim ownership of property based on:",
-      "choices": [
-        "A forged deed filed quickly",
-        "Long, unchallenged possession of the property",
-        "Paying a neighbor's utility bills one single time",
-        "A verbal promise from the seller"
-      ],
-      "answer": 1,
-      "explanation": "The law dictionary describes adverse possession as claiming ownership of property a party has been in for a long period (its entry says more than 12 years), unchallenged by the actual owner; state statutes set the required period.",
-      "source": "The Law Dictionary (public domain), 'Adverse Possession' - thelawdictionary.org/adverse-possession/"
-    },
-    {
-      "id": "td-012",
-      "category": "titledeeds",
-      "q": "A standard section under the rectangular survey system equals:",
-      "choices": [
-        "One square mile",
-        "Ten square miles",
-        "One hundred square feet",
-        "One township"
-      ],
-      "answer": 0,
-      "explanation": "The BLM page describes a section as one square mile of land containing 640 acres.",
-      "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
-    },
-    {
-      "id": "td-013",
-      "category": "titledeeds",
-      "q": "Owner's title insurance protects the homeowner if:",
-      "choices": [
-        "the home loses market value after the purchase date",
-        "the lender fails to pay property taxes",
-        "someone sues and claims an interest in the home from before the owner bought it",
-        "the buyer misses a mortgage payment"
-      ],
-      "answer": 2,
-      "explanation": "CFPB: owner's title insurance protects the homeowner if someone sues and says they have a claim against the home from before the homeowner purchased it.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "td-014",
-      "category": "titledeeds",
-      "q": "Lender's title insurance protects:",
-      "choices": [
-        "only the homeowner against every problem with the title",
-        "the real estate agent against commission loss",
-        "the seller against buyer default",
-        "only the lender against problems with the title"
-      ],
-      "answer": 3,
-      "explanation": "CFPB: lender's title insurance only protects the lender against title problems; to protect themselves, buyers may purchase owner's title insurance.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "td-015",
-      "category": "titledeeds",
-      "q": "A survey of a property is:",
-      "choices": [
-        "a drawing showing the lot, the house, other structures, and improvements",
-        "a written opinion of the home's market value",
-        "a record of the owner's mortgage payments",
-        "a list of all liens against the buyer"
-      ],
-      "answer": 0,
-      "explanation": "CFPB: a survey is a drawing of your property showing the location of the lot, the house, and any other structures and improvements on the property.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "td-016",
-      "category": "titledeeds",
-      "q": "Title service fees are costs associated with:",
-      "choices": [
-        "recording the lender's name on the mortgage rate sheet",
-        "issuing a title insurance policy for the lender",
-        "paying the seller's real estate agent",
-        "setting up the homeowner's escrow account"
-      ],
-      "answer": 1,
-      "explanation": "CFPB: title service fees are part of closing costs and are costs associated with issuing a title insurance policy for the lender.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    },
-    {
-      "id": "td-017",
-      "category": "titledeeds",
-      "q": "The security interest in a mortgage is what lets the lender:",
-      "choices": [
-        "raise the interest rate at any time",
-        "cancel the borrower's insurance",
-        "foreclose if the borrower does not repay the money borrowed",
-        "transfer title to the real estate agent"
-      ],
-      "answer": 2,
-      "explanation": "CFPB: the security interest is what lets the lender foreclose if you do not pay back the money you borrowed.",
-      "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
-    }
-  ]
+ "category": "titledeeds",
+ "questions": [
+  {
+   "id": "td-001",
+   "category": "titledeeds",
+   "q": "In the rectangular survey system, a township is, for the most part:",
+   "choices": [
+    "1 square mile, the same as one section",
+    "36 square miles, or 6 miles square",
+    "640 square miles",
+    "10 miles square"
+   ],
+   "answer": 1,
+   "explanation": "The BLM legal-descriptions page states townships are for the most part 36 square miles, or 6 miles square.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-002",
+   "category": "titledeeds",
+   "q": "Each township in the rectangular survey system is broken down into how many sections?",
+   "choices": [
+    "12",
+    "24",
+    "36",
+    "100"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page states each township is broken down into 36 sections.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-003",
+   "category": "titledeeds",
+   "q": "A standard section in the rectangular survey system contains:",
+   "choices": [
+    "160 acres",
+    "320 acres",
+    "640 acres",
+    "1,000 acres"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page states each section is usually 640 acres, and describes a section as one square mile of land.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-004",
+   "category": "titledeeds",
+   "q": "Sections within a township are numbered beginning:",
+   "choices": [
+    "With 1 in the northeast corner, ending with 36 in the southeast",
+    "With number 1 in the southwest corner, moving straight north",
+    "Alphabetically from the center outward",
+    "Randomly as each parcel sells"
+   ],
+   "answer": 0,
+   "explanation": "The BLM page explains sections are numbered consecutively starting with 1 in the northeast corner, counting right to left then left to right, ending with 36 in the southeast corner.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-005",
+   "category": "titledeeds",
+   "q": "In a legal land description such as 'the SE1/4 of Section 14, Township 14 South, Range 34 East, Willamette Meridian,' the parcel described is:",
+   "choices": [
+    "640 acres, a full section",
+    "160 acres total",
+    "40 acres",
+    "36 acres"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page gives this exact example: the SE1/4 of Section 14 in Township 14 South, Range 34 East, Willamette Meridian, is a 160-acre parcel (a quarter of a 640-acre section).",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-006",
+   "category": "titledeeds",
+   "q": "When writing the section portion of a legal description, the BLM says to always start with:",
+   "choices": [
+    "The largest piece of land first, working inward",
+    "The state name first",
+    "The smallest piece of land first",
+    "The year of the survey"
+   ],
+   "answer": 2,
+   "explanation": "The BLM page instructs that when writing the description of the section, you always start with the smallest piece of land first and graduate to the largest piece.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-007",
+   "category": "titledeeds",
+   "q": "If a 640-acre section is divided into 16 equal pieces (quarter-quarters), each piece is:",
+   "choices": [
+    "10 acres",
+    "40 acres",
+    "80 acres",
+    "160 acres"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page notes that when a section is broken into 16 pieces, each piece is 40 acres, since each section is 640 acres.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-008",
+   "category": "titledeeds",
+   "q": "In Oregon and Washington, rectangular survey descriptions are referenced to the:",
+   "choices": [
+    "The Principal Meridian of the State of Texas",
+    "The Willamette Meridian and Base Line",
+    "Greenwich Meridian",
+    "Pacific Coast Baseline"
+   ],
+   "answer": 1,
+   "explanation": "The BLM page states that in Oregon and Washington the rectangular survey system is referenced to the north-south Willamette Meridian and the east-west Willamette Base Line, crossing at the Willamette Stone.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-009",
+   "category": "titledeeds",
+   "q": "A chain of title is:",
+   "choices": [
+    "A fence marking the legal boundary between two adjoining properties",
+    "The series of conveyances down to the present holder",
+    "A list of unpaid property taxes",
+    "A surveyor's measuring tool"
+   ],
+   "answer": 1,
+   "explanation": "Bouvier's Law Dictionary defines chain of title as the series of conveyances or other forms of alienation affecting a parcel of land, arranged consecutively from the government or original source of title down to the present holder, each instrument a 'link.'",
+   "source": "Bouvier's Law Dictionary (1856, public domain), 'Chain of Title' - thelawdictionary.org/chain-of-title/"
+  },
+  {
+   "id": "td-010",
+   "category": "titledeeds",
+   "q": "A marketable title is one that is:",
+   "choices": [
+    "Registered with the county tax assessor's office",
+    "Insured for at least $1,000",
+    "Defect-free, claim-free, and lien-free",
+    "Held for more than 12 years"
+   ],
+   "answer": 2,
+   "explanation": "The law dictionary describes marketable title as defect-free, claim-free, and lien-free, so the owner can freely sell it; it is also known as good title.",
+   "source": "The Law Dictionary (public domain), 'Marketable Title' - thelawdictionary.org/marketable-title/"
+  },
+  {
+   "id": "td-011",
+   "category": "titledeeds",
+   "q": "Adverse possession allows a party to claim ownership of property based on:",
+   "choices": [
+    "A forged deed filed quickly",
+    "Long, unchallenged possession of the property",
+    "Paying a neighbor's utility bills one single time",
+    "A verbal promise from the seller"
+   ],
+   "answer": 1,
+   "explanation": "The law dictionary describes adverse possession as claiming ownership of property a party has been in for a long period (its entry says more than 12 years), unchallenged by the actual owner; state statutes set the required period.",
+   "source": "The Law Dictionary (public domain), 'Adverse Possession' - thelawdictionary.org/adverse-possession/"
+  },
+  {
+   "id": "td-012",
+   "category": "titledeeds",
+   "q": "A standard section under the rectangular survey system equals:",
+   "choices": [
+    "One square mile",
+    "Ten square miles",
+    "One hundred square feet",
+    "One township"
+   ],
+   "answer": 0,
+   "explanation": "The BLM page describes a section as one square mile of land containing 640 acres.",
+   "source": "BLM Oregon/Washington land records legal descriptions page, or.blm.gov/or/landrecords/legaldescrip.php (fetched 2026-12-01)"
+  },
+  {
+   "id": "td-013",
+   "category": "titledeeds",
+   "q": "Owner's title insurance protects the homeowner if:",
+   "choices": [
+    "the home loses market value after the purchase date",
+    "the lender fails to pay property taxes",
+    "someone sues and claims an interest in the home from before the owner bought it",
+    "the buyer misses a mortgage payment"
+   ],
+   "answer": 2,
+   "explanation": "CFPB: owner's title insurance protects the homeowner if someone sues and says they have a claim against the home from before the homeowner purchased it.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "td-014",
+   "category": "titledeeds",
+   "q": "Lender's title insurance protects:",
+   "choices": [
+    "only the homeowner against every problem with the title",
+    "the real estate agent against commission loss",
+    "the seller against buyer default",
+    "only the lender against problems with the title"
+   ],
+   "answer": 3,
+   "explanation": "CFPB: lender's title insurance only protects the lender against title problems; to protect themselves, buyers may purchase owner's title insurance.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "td-015",
+   "category": "titledeeds",
+   "q": "A survey of a property is:",
+   "choices": [
+    "a drawing showing the lot, the house, other structures, and improvements",
+    "a written opinion of the home's market value",
+    "a record of the owner's mortgage payments",
+    "a list of all liens against the buyer"
+   ],
+   "answer": 0,
+   "explanation": "CFPB: a survey is a drawing of your property showing the location of the lot, the house, and any other structures and improvements on the property.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "td-016",
+   "category": "titledeeds",
+   "q": "Title service fees are costs associated with:",
+   "choices": [
+    "recording the lender's name on the mortgage rate sheet",
+    "issuing a title insurance policy for the lender",
+    "paying the seller's real estate agent",
+    "setting up the homeowner's escrow account"
+   ],
+   "answer": 1,
+   "explanation": "CFPB: title service fees are part of closing costs and are costs associated with issuing a title insurance policy for the lender.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "td-017",
+   "category": "titledeeds",
+   "q": "The security interest in a mortgage is what lets the lender:",
+   "choices": [
+    "raise the interest rate at any time",
+    "cancel the borrower's insurance",
+    "foreclose if the borrower does not repay the money borrowed",
+    "transfer title to the real estate agent"
+   ],
+   "answer": 2,
+   "explanation": "CFPB: the security interest is what lets the lender foreclose if you do not pay back the money you borrowed.",
+   "source": "CFPB: Mortgages key terms - consumerfinance.gov/consumer-tools/mortgages/key-terms/ (fetched 2026-12-02)"
+  },
+  {
+   "id": "td-018",
+   "category": "titledeeds",
+   "q": "A legal description must:",
+   "choices": [
+    "Identify the parcel so it cannot be confused with another",
+    "Name the owner",
+    "State the price",
+    "Give the street address only"
+   ],
+   "answer": 0,
+   "explanation": "Legal descriptions uniquely locate land; addresses alone are not enough.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-019",
+   "category": "titledeeds",
+   "q": "Metes and bounds descriptions use:",
+   "choices": [
+    "GPS coordinates only",
+    "Lot and block numbers only",
+    "Township grids only",
+    "Distances, directions, and a point of beginning"
+   ],
+   "answer": 3,
+   "explanation": "Metes and bounds trace the boundary from a point of beginning and back.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-020",
+   "category": "titledeeds",
+   "q": "A lot and block description refers to:",
+   "choices": [
+    "A deed restriction",
+    "A tax bill",
+    "A surveyor's notebook",
+    "A recorded subdivision plat map"
+   ],
+   "answer": 3,
+   "explanation": "Recorded plats make lot/block descriptions short and clear.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-021",
+   "category": "titledeeds",
+   "q": "One section contains:",
+   "choices": [
+    "360 acres",
+    "640 acres",
+    "160 acres",
+    "1,000 acres"
+   ],
+   "answer": 1,
+   "explanation": "A section is 1 square mile = 640 acres.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-022",
+   "category": "titledeeds",
+   "q": "A township contains:",
+   "choices": [
+    "36 sections",
+    "64 sections",
+    "16 sections",
+    "100 sections"
+   ],
+   "answer": 0,
+   "explanation": "Townships are 6 by 6 miles, with 36 sections.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-023",
+   "category": "titledeeds",
+   "q": "Section 16 in a township was traditionally reserved for:",
+   "choices": [
+    "Roads",
+    "Parks",
+    "Churches",
+    "Schools"
+   ],
+   "answer": 3,
+   "explanation": "Section 16 was set aside for public schools in many surveys.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-024",
+   "category": "titledeeds",
+   "q": "A quarter section is:",
+   "choices": [
+    "320 acres",
+    "80 acres",
+    "40 acres",
+    "160 acres"
+   ],
+   "answer": 3,
+   "explanation": "640 / 4 = 160 acres.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-025",
+   "category": "titledeeds",
+   "q": "The NE 1/4 of the SW 1/4 of a section is:",
+   "choices": [
+    "160 acres",
+    "20 acres",
+    "40 acres",
+    "80 acres"
+   ],
+   "answer": 2,
+   "explanation": "640 x 1/4 x 1/4 = 40 acres.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-026",
+   "category": "titledeeds",
+   "q": "A monument in a survey is:",
+   "choices": [
+    "A road sign only",
+    "A statue",
+    "A fixed marker like an iron pin or stone used as a reference",
+    "A building"
+   ],
+   "answer": 2,
+   "explanation": "Monuments anchor metes and bounds descriptions.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-027",
+   "category": "titledeeds",
+   "q": "A benchmark is:",
+   "choices": [
+    "A tax rate",
+    "A survey marker showing elevation",
+    "A price standard",
+    "A lot corner only"
+   ],
+   "answer": 1,
+   "explanation": "Benchmarks reference height above sea level.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-028",
+   "category": "titledeeds",
+   "q": "Chain of title is:",
+   "choices": [
+    "The history of ownership transfers for a parcel",
+    "A fence line",
+    "A list of liens only",
+    "A mortgage chain"
+   ],
+   "answer": 0,
+   "explanation": "Title searchers trace the chain to find defects.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-029",
+   "category": "titledeeds",
+   "q": "A cloud on title is:",
+   "choices": [
+    "A tax increase",
+    "A zoning change",
+    "Bad weather at closing",
+    "A claim or defect that makes title doubtful"
+   ],
+   "answer": 3,
+   "explanation": "Clouds must be cleared, sometimes by a quiet title suit.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-030",
+   "category": "titledeeds",
+   "q": "Marketable title means:",
+   "choices": [
+    "A guaranteed price",
+    "Title free from reasonable doubt and major defects",
+    "Title insurance is banned",
+    "Title with no taxes ever"
+   ],
+   "answer": 1,
+   "explanation": "Sellers usually must deliver marketable title.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-031",
+   "category": "titledeeds",
+   "q": "An abstract of title is:",
+   "choices": [
+    "A short deed",
+    "An appraisal",
+    "A summary of recorded documents affecting title",
+    "A survey map"
+   ],
+   "answer": 2,
+   "explanation": "Attorneys review abstracts and give a title opinion in some states.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-032",
+   "category": "titledeeds",
+   "q": "Constructive notice comes from:",
+   "choices": [
+    "Telling a neighbor",
+    "Sending an email",
+    "Recording documents in public records",
+    "Posting a sign"
+   ],
+   "answer": 2,
+   "explanation": "The public is deemed to know recorded documents.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-033",
+   "category": "titledeeds",
+   "q": "Actual notice means:",
+   "choices": [
+    "It is in a newspaper",
+    "It is assumed",
+    "It is recorded",
+    "A person truly knows a fact, like seeing someone occupy the land"
+   ],
+   "answer": 3,
+   "explanation": "Occupancy can give actual or inquiry notice of rights.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-034",
+   "category": "titledeeds",
+   "q": "Delivery and acceptance of a deed are required for:",
+   "choices": [
+    "Tax payment",
+    "Recording",
+    "Title to pass to the grantee",
+    "Appraisal"
+   ],
+   "answer": 2,
+   "explanation": "A deed must be delivered by the grantor and accepted by the grantee.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-035",
+   "category": "titledeeds",
+   "q": "The grantor is:",
+   "choices": [
+    "The lender",
+    "The person transferring title",
+    "The receiver",
+    "The witness"
+   ],
+   "answer": 1,
+   "explanation": "Grantor gives; grantee receives.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-036",
+   "category": "titledeeds",
+   "q": "Habendum clause begins with:",
+   "choices": [
+    "The price",
+    "The signatures",
+    "The legal description",
+    "'To have and to hold' and defines the estate granted"
+   ],
+   "answer": 3,
+   "explanation": "The habendum clause states the interest conveyed.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-037",
+   "category": "titledeeds",
+   "q": "Deed restrictions (CC&Rs) are:",
+   "choices": [
+    "Tax rules",
+    "Zoning laws",
+    "Lease terms only",
+    "Private limits on land use that run with the land"
+   ],
+   "answer": 3,
+   "explanation": "Covenants bind future owners and are enforced by HOAs or owners.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-038",
+   "category": "titledeeds",
+   "q": "A reverter clause can cause title to:",
+   "choices": [
+    "Go to the state always",
+    "Double in size",
+    "Become a lease",
+    "Return to the grantor if a condition is broken"
+   ],
+   "answer": 3,
+   "explanation": "Fee simple determinable ends automatically when the condition fails.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-039",
+   "category": "titledeeds",
+   "q": "Adjoining landowners' boundary disputes are often settled by:",
+   "choices": [
+    "A survey and, if needed, a quiet title action",
+    "The broker",
+    "The lender",
+    "A coin toss"
+   ],
+   "answer": 0,
+   "explanation": "Surveys locate lines; courts quiet title when needed.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-040",
+   "category": "titledeeds",
+   "q": "Air rights can be:",
+   "choices": [
+    "Sold or leased separately from the land, within legal limits",
+    "Owned by airlines",
+    "Taxed as personal property",
+    "Never transferred"
+   ],
+   "answer": 0,
+   "explanation": "Development rights and air space can be conveyed separately.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  },
+  {
+   "id": "td-041",
+   "category": "titledeeds",
+   "q": "Subsurface rights include:",
+   "choices": [
+    "Minerals, oil, and gas below the surface",
+    "Airspace",
+    "Water in a river only",
+    "Only the topsoil"
+   ],
+   "answer": 0,
+   "explanation": "Mineral rights can be severed from surface ownership.",
+   "source": "Original study question; rectangular survey system (BLM) and standard title practice"
+  }
+ ]
 }

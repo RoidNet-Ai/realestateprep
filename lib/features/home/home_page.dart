@@ -4,7 +4,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/ads/banner_ad_bar.dart';
+import '../../core/ads/native_ad_tile.dart';
+import '../../core/ads/rewarded_ad.dart';
+import '../../core/billing/billing.dart';
+import '../../core/monetization/free_tier.dart';
+import '../../core/monetization/gate_provider.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
@@ -48,7 +52,6 @@ class HomePage extends ConsumerWidget {
           ),
         ],
       ),
-      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -125,7 +128,7 @@ class HomePage extends ConsumerWidget {
                   icon: Icons.wb_sunny_outlined,
                   label: context.tr('homeQuickDaily'),
                   onTap: () {
-                    final all = allAsync.value ?? const <Question>[];
+                    final all = ref.read(freeTierGateProvider).unlockedOnly(allAsync.value ?? const <Question>[]);
                     if (all.isEmpty) return;
                     // Same question all day: index from the calendar date.
                     final now = DateTime.now();
@@ -145,6 +148,9 @@ class HomePage extends ConsumerWidget {
               ),
             ],
           ),
+          const SizedBox(height: 12),
+          if (cats.isNotEmpty) _RewardedCard(categoryId: cats.first.id),
+          const NativeAdTile(),
           const SizedBox(height: 20),
           Text(context.tr('homeCategories'),
               style: Theme.of(context).textTheme.titleMedium),
@@ -198,6 +204,12 @@ class _CategoryTile extends ConsumerWidget {
     final progress = ref.watch(progressProvider);
     final answered =
         questions.where((q) => progress.attempts.containsKey(q.id)).length;
+    final gate = FreeTierGate.forDomain(
+      domainQuestions: questions,
+      pro: ref.watch(billingProvider).pro,
+      rewardedUnlocks: progress.rewardedUnlocks,
+    );
+    final locked = gate.lockedCount(category.id);
     final empty = questions.isEmpty;
     final allSample = questions.isNotEmpty && questions.every((q) => q.sample);
 
@@ -221,7 +233,13 @@ class _CategoryTile extends ConsumerWidget {
         ),
         subtitle: Text(empty
             ? context.tr('comingSoon')
-            : context.tr('questionsCount', {'n': '${questions.length}'}) +
+            : context.tr('freeOfTotal', {
+                  'free': '${gate.unlockedCount(category.id)}',
+                  'total': '${questions.length}',
+                }) +
+                (locked > 0
+                    ? '  ·  ${context.tr('lockedCount', {'locked': '$locked'})}'
+                    : '') +
                 (answered > 0
                     ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
                     : '')),
@@ -239,7 +257,7 @@ class _CategoryTile extends ConsumerWidget {
                   '/quiz',
                   extra: QuizConfig(
                     title: context.cat(category.id, category.title),
-                    questions: List.of(questions)..shuffle(),
+                    questions: gate.unlockedOnly(questions)..shuffle(),
                     mode: QuizMode.practice,
                     categoryId: category.id,
                   ),
@@ -325,6 +343,59 @@ class _AccuracyBadge extends StatelessWidget {
             style: TextStyle(fontWeight: FontWeight.bold, color: color)),
         const Icon(Icons.chevron_right),
       ],
+    );
+  }
+}
+
+/// Rewarded entry on Home, visible before the free quota is used up:
+/// watch a short video, 10 more questions open in the first section.
+class _RewardedCard extends ConsumerStatefulWidget {
+  const _RewardedCard({required this.categoryId});
+  final String categoryId;
+
+  @override
+  ConsumerState<_RewardedCard> createState() => _RewardedCardState();
+}
+
+class _RewardedCardState extends ConsumerState<_RewardedCard> {
+  bool _watching = false;
+
+  @override
+  Widget build(BuildContext context) {
+    if (ref.watch(billingProvider).pro) return const SizedBox.shrink();
+    final gate = ref.watch(freeTierGateProvider);
+    if (gate.lockedCount(widget.categoryId) <= 0) {
+      return const SizedBox.shrink();
+    }
+    return Card(
+      child: ListTile(
+        leading: Icon(Icons.ondemand_video_outlined,
+            color: Theme.of(context).colorScheme.primary),
+        title: Text(context.tr('rewardedCardTitle')),
+        subtitle: Text(context.tr('rewardedCardBody')),
+        trailing: _watching
+            ? const SizedBox(
+                width: 20, height: 20, child: CircularProgressIndicator())
+            : const Icon(Icons.chevron_right),
+        onTap: _watching
+            ? null
+            : () async {
+                setState(() => _watching = true);
+                final earned = await ref.read(rewardedAdRunnerProvider)();
+                if (!mounted) return;
+                if (earned) {
+                  await ref.read(progressProvider.notifier).addRewardedUnlock(
+                      widget.categoryId, AppConfig.rewardedUnlockCount);
+                }
+                if (!mounted) return;
+                setState(() => _watching = false);
+                ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                    content: Text(earned
+                        ? context.tr('adRewardEarned',
+                            {'n': '${AppConfig.rewardedUnlockCount}'})
+                        : context.tr('adUnavailable'))));
+              },
+      ),
     );
   }
 }

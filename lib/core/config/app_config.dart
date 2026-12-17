@@ -10,11 +10,27 @@ class AppConfig {
   static const String storeTitle = 'Real Estate Exam Prep';
   static const String developerName = 'RoidNet';
 
-  // Monetization: AdMob banner on Home and Practice.
+  // Monetization: all 5 AdMob formats; Pro removes every ad.
   /// Free tier: full mock exams per day. Applies only when billing is
   /// configured (RevenueCat keys passed at build time).
   static const int freeMocksPerDay = 1;
-  static const bool adsEnabled = true; // banner only; IDs in core/ads/ad_config.dart
+
+  /// Free tier: 35% of every section, capped at 100 open questions per
+  /// section. A rewarded ad opens 10 more questions in one section.
+  static const double freeFractionPerDomain = 0.35;
+  static const int freeCapPerDomain = 100;
+  static const int rewardedUnlockCount = 10;
+
+  /// Store prices (USD base). Competitor study: docs/competitor-study.md.
+  /// Pocket Prep charges up to 14.99/month and CompuCram 59-99 for 180
+  /// days; our lifetime is below both for the same exam cycle.
+  static const String priceWeekly = '3.99';
+  static const String priceMonthly = '8.99';
+  static const String priceYearly = '34.99';
+  static const String priceYearlyDiscount = '24.99';
+  static const String priceLifetime = '49.99';
+  static const String priceLifetimeDiscount = '39.99';
+  static const bool adsEnabled = true; // IDs in core/ads/ad_config.dart
   static const bool iapEnabled = true;
 
   // Links (all external links carry UTM tracking).
@@ -26,8 +42,8 @@ class AppConfig {
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
 
   // Exam rules
-  static const double passScore = 0.7; // NREMT uses adaptive testing; we train to 70%+
-  static const int examTimePerQuestionSec = 60; // EMT exam items allow about a minute per question
+  static const double passScore = 0.7; // Most state exams pass at 70-75%; we train to 70%+
+  static const int examTimePerQuestionSec = 90; // National portion pace is about 1.5 minutes per question
 
   // Daily goal options (questions/day)
   static const List<int> dailyGoalOptions = [10, 20, 30];
@@ -49,7 +65,6 @@ class AppConfig {
   static const String roidnetUrl = 'https://roidnet.com/';
   static const String supportEmail = 'info@roidnet.com';
   static const String whatsappNumber = '+963933025098';
-  static const String contactPhone = '+963 933 025 098';
   static String getWhatsappUrl(String languageCode) {
     final isArabic = languageCode == 'ar';
     final waName = appName;

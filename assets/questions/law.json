@@ -1,257 +1,593 @@
 {
-  "category": "law",
-  "questions": [
-    {
-      "id": "lw-001",
-      "category": "law",
-      "q": "How many protected classes does the federal Fair Housing Act list?",
-      "choices": [
-        "Five",
-        "Seven",
-        "Ten",
-        "Three"
-      ],
-      "answer": 1,
-      "explanation": "Seven: race, color, national origin, religion, sex, familial status, and disability. State and local laws may add more, but seven is the federal floor.",
-      "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
-    },
-    {
-      "id": "lw-002",
-      "category": "law",
-      "q": "The Fair Housing Act applies to which activities?",
-      "choices": [
-        "Renting, buying, getting a mortgage, and other housing-related activities",
-        "Only the renting of apartments in large city buildings and nothing else",
-        "Only newly built construction housing units",
-        "Only public housing"
-      ],
-      "answer": 0,
-      "explanation": "The Act covers discrimination when renting or buying a home, getting a mortgage, seeking housing assistance, or other housing-related activities, not just apartment rentals.",
-      "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
-    },
-    {
-      "id": "lw-003",
-      "category": "law",
-      "q": "Guiding home seekers toward or away from certain neighborhoods because of their race is called:",
-      "choices": [
-        "Steering",
-        "Proration",
-        "Escrow",
-        "Appraising"
-      ],
-      "answer": 0,
-      "explanation": "Steering is channeling homeseekers to or from certain areas based on race or another protected class. The Justice Department has brought many cases against it, and it violates the Fair Housing Act even when the buyer never realizes it happened.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-004",
-      "category": "law",
-      "q": "Under 'familial status', the Fair Housing Act protects:",
-      "choices": [
-        "Only single parents",
-        "Households with three or more people",
-        "Only married couples",
-        "Families with children under 18"
-      ],
-      "answer": 3,
-      "explanation": "Familial status protects families with children under 18. With narrow exceptions, a housing provider may not refuse to rent or sell to them.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-005",
-      "category": "law",
-      "q": "Which of these would VIOLATE the Fair Housing Act's familial status protections?",
-      "choices": [
-        "Locating all families with children in one portion of a complex",
-        "Selling a home to a parent with two children",
-        "Charging standard rent to a family",
-        "Offering a family a lease"
-      ],
-      "answer": 0,
-      "explanation": "The Act prevents special requirements or conditions on tenants with children, such as confining them to one section of a complex, unreasonable occupancy limits, or denying them amenities other tenants get.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-006",
-      "category": "law",
-      "q": "A 'reasonable accommodation' for a person with a disability means:",
-      "choices": [
-        "Completely waiving all rent payments for every tenant in the building",
-        "Adjusting a rule or policy when needed for equal housing opportunity",
-        "Guaranteeing ground-floor units to everyone",
-        "Charging a higher deposit for service animals"
-      ],
-      "answer": 1,
-      "explanation": "Housing providers must make reasonable accommodations in rules, policies, and practices when needed to give a person with a disability equal opportunity to use and enjoy housing. What is reasonable is decided case by case.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-007",
-      "category": "law",
-      "q": "Housing that legally may refuse families with children is:",
-      "choices": [
-        "Qualified housing for older persons, such as 55+ communities",
-        "Any luxury building that simply prefers adult residents in its ads",
-        "Any older building that has no elevator at all",
-        "Converted lofts"
-      ],
-      "answer": 0,
-      "explanation": "Facilities designated as Housing for Older Persons (for example 55+) that meet the Housing for Older Persons Act standards may operate as senior housing. Nearly all other housing must accept families with children.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-008",
-      "category": "law",
-      "q": "The federal Lead-Based Paint Disclosure Rule applies to most housing built:",
-      "choices": [
-        "Before 1978",
-        "Only in cities",
-        "Before 1990",
-        "After 2000"
-      ],
-      "answer": 0,
-      "explanation": "Lead-based paint for homes was banned in the US in 1978, so the disclosure rule covers most pre-1978 private, public, and federally assisted housing.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
-    },
-    {
-      "id": "lw-009",
-      "category": "law",
-      "q": "Under the Lead-Based Paint Disclosure Rule, known lead paint information must be given:",
-      "choices": [
-        "Before the buyer or renter signs the contract or lease",
-        "Only when the buyer or renter specifically asks for it in writing",
-        "Only for cash sales",
-        "Within thirty days after the lease has been signed"
-      ],
-      "answer": 0,
-      "explanation": "Sellers, landlords, agents, and property managers must provide known lead-based paint and hazard information before a prospective buyer or renter signs the contract or lease.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
-    },
-    {
-      "id": "lw-010",
-      "category": "law",
-      "q": "Eminent domain is the power of:",
-      "choices": [
-        "Tenants to withhold their rent until repairs are made",
-        "Lenders to foreclose",
-        "Private HOAs to fine property owners",
-        "Government to take private property for public use"
-      ],
-      "answer": 3,
-      "explanation": "Eminent domain is the right of the government to take private property for public use, such as roads or schools, with compensation to the owner.",
-      "source": "thelawdictionary.org, 'Eminent Domain' (Bouvier's, public domain) — thelawdictionary.org/eminent-domain/"
-    },
-    {
-      "id": "lw-011",
-      "category": "law",
-      "q": "Zoning is best described as:",
-      "choices": [
-        "A federal tax on land",
-        "A private contract between neighbors",
-        "A legislative process dividing land into zones for different uses",
-        "A special type of home insurance policy required by the state"
-      ],
-      "answer": 2,
-      "explanation": "Zoning divides land into zones designated for different uses, such as residential, industrial, or open space, controlling what may be built where.",
-      "source": "thelawdictionary.org, 'Zoning' — thelawdictionary.org/zoning/"
-    },
-    {
-      "id": "lw-012",
-      "category": "law",
-      "q": "Telling a buyer a home is unavailable when it actually is, because of the buyer's protected class, is:",
-      "choices": [
-        "A routine local zoning matter handled by the city council",
-        "A legal sales tactic",
-        "Allowed whenever the seller privately agrees to it",
-        "Prohibited discrimination under the Fair Housing Act"
-      ],
-      "answer": 3,
-      "explanation": "Giving false information about availability is a disguised form of discrimination the Justice Department prosecutes. The victim may never know the home was actually available.",
-      "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
-    },
-    {
-      "id": "lw-013",
-      "category": "law",
-      "q": "Which housing is NOT covered by the federal Lead-Based Paint Disclosure Rule?",
-      "choices": [
-        "Most private housing built before 1978",
-        "Public housing built before 1978",
-        "Federally owned housing built before 1978",
-        "Housing built after 1977"
-      ],
-      "answer": 3,
-      "explanation": "EPA: the rule applies to most pre-1978 housing and does not apply to housing built after 1977, among other exceptions.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
-    },
-    {
-      "id": "lw-014",
-      "category": "law",
-      "q": "The Lead-Based Paint Disclosure Rule does NOT apply to:",
-      "choices": [
-        "leases of 100 days or less, such as short-term rentals with no renewal or extension",
-        "a lease of one year for a pre-1978 apartment",
-        "a pre-1978 home sold by a private seller",
-        "a pre-1978 rental managed by a property manager"
-      ],
-      "answer": 0,
-      "explanation": "EPA lists leases for 100 days or less, where no lease renewal or extension can occur, as exempt, along with foreclosure sales and housing built after 1977.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
-    },
-    {
-      "id": "lw-015",
-      "category": "law",
-      "q": "Before signing a contract to buy pre-1978 housing, buyers must be given an opportunity of how long to conduct a lead paint inspection or risk assessment?",
-      "choices": [
-        "24 hours",
-        "10 days",
-        "30 days",
-        "90 days"
-      ],
-      "answer": 1,
-      "explanation": "EPA: sellers must give buyers a 10-day period for a paint inspection or risk assessment; the parties may agree in writing to lengthen or shorten it, and the buyer may waive it.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
-    },
-    {
-      "id": "lw-016",
-      "category": "law",
-      "q": "How long must sellers, landlords and agents keep a signed copy of the lead-based paint disclosures?",
-      "choices": [
-        "Six months",
-        "One year",
-        "Three years",
-        "Ten years"
-      ],
-      "answer": 2,
-      "explanation": "EPA: keep a signed copy of the disclosures for three years after the sale is completed or the lease begins.",
-      "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
-    },
-    {
-      "id": "lw-017",
-      "category": "law",
-      "q": "Under the Fair Housing Act, newly constructed multifamily dwellings must meet accessibility requirements if they have:",
-      "choices": [
-        "two or more units built before 1968",
-        "any number of units built before 1978",
-        "ten or more units built after 2010",
-        "four or more units and were first occupied after March 13, 1991"
-      ],
-      "answer": 3,
-      "explanation": "DOJ: the Act requires newly constructed multifamily dwellings of four or more units intended for first occupancy after March 13, 1991 to have certain accessibility features.",
-      "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
-    },
-    {
-      "id": "lw-018",
-      "category": "law",
-      "q": "Someone who believes they were a victim of an illegal housing practice may:",
-      "choices": [
-        "file a complaint with HUD or file their own lawsuit in federal or state court",
-        "only wait for the Department of Justice to start a case",
-        "only contact the local real estate board",
-        "only file a claim with the seller's insurer"
-      ],
-      "answer": 0,
-      "explanation": "DOJ: individuals may file a complaint with the Department of Housing and Urban Development or file their own lawsuit in federal or state court.",
-      "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
-    }
-  ]
+ "category": "law",
+ "questions": [
+  {
+   "id": "lw-001",
+   "category": "law",
+   "q": "How many protected classes does the federal Fair Housing Act list?",
+   "choices": [
+    "Five",
+    "Seven",
+    "Ten",
+    "Three"
+   ],
+   "answer": 1,
+   "explanation": "Seven: race, color, national origin, religion, sex, familial status, and disability. State and local laws may add more, but seven is the federal floor.",
+   "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
+  },
+  {
+   "id": "lw-002",
+   "category": "law",
+   "q": "The Fair Housing Act applies to which activities?",
+   "choices": [
+    "Renting, buying, getting a mortgage, and other housing-related activities",
+    "Only the renting of apartments in large city buildings and nothing else",
+    "Only newly built construction housing units",
+    "Only public housing"
+   ],
+   "answer": 0,
+   "explanation": "The Act covers discrimination when renting or buying a home, getting a mortgage, seeking housing assistance, or other housing-related activities, not just apartment rentals.",
+   "source": "HUD: Fair Housing Act overview — hud.gov/helping-americans/fair-housing-act-overview"
+  },
+  {
+   "id": "lw-003",
+   "category": "law",
+   "q": "Guiding home seekers toward or away from certain neighborhoods because of their race is called:",
+   "choices": [
+    "Steering",
+    "Proration",
+    "Escrow",
+    "Appraising"
+   ],
+   "answer": 0,
+   "explanation": "Steering is channeling homeseekers to or from certain areas based on race or another protected class. The Justice Department has brought many cases against it, and it violates the Fair Housing Act even when the buyer never realizes it happened.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-004",
+   "category": "law",
+   "q": "Under 'familial status', the Fair Housing Act protects:",
+   "choices": [
+    "Only single parents",
+    "Households with three or more people",
+    "Only married couples",
+    "Families with children under 18"
+   ],
+   "answer": 3,
+   "explanation": "Familial status protects families with children under 18. With narrow exceptions, a housing provider may not refuse to rent or sell to them.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-005",
+   "category": "law",
+   "q": "Which of these would VIOLATE the Fair Housing Act's familial status protections?",
+   "choices": [
+    "Locating all families with children in one portion of a complex",
+    "Selling a home to a parent with two children",
+    "Charging standard rent to a family",
+    "Offering a family a lease"
+   ],
+   "answer": 0,
+   "explanation": "The Act prevents special requirements or conditions on tenants with children, such as confining them to one section of a complex, unreasonable occupancy limits, or denying them amenities other tenants get.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-006",
+   "category": "law",
+   "q": "A 'reasonable accommodation' for a person with a disability means:",
+   "choices": [
+    "Completely waiving all rent payments for every tenant in the building",
+    "Adjusting a rule or policy when needed for equal housing opportunity",
+    "Guaranteeing ground-floor units to everyone",
+    "Charging a higher deposit for service animals"
+   ],
+   "answer": 1,
+   "explanation": "Housing providers must make reasonable accommodations in rules, policies, and practices when needed to give a person with a disability equal opportunity to use and enjoy housing. What is reasonable is decided case by case.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-007",
+   "category": "law",
+   "q": "Housing that legally may refuse families with children is:",
+   "choices": [
+    "Qualified housing for older persons, such as 55+ communities",
+    "Any luxury building that simply prefers adult residents in its ads",
+    "Any older building that has no elevator at all",
+    "Converted lofts"
+   ],
+   "answer": 0,
+   "explanation": "Facilities designated as Housing for Older Persons (for example 55+) that meet the Housing for Older Persons Act standards may operate as senior housing. Nearly all other housing must accept families with children.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-008",
+   "category": "law",
+   "q": "The federal Lead-Based Paint Disclosure Rule applies to most housing built:",
+   "choices": [
+    "Before 1978",
+    "Only in cities",
+    "Before 1990",
+    "After 2000"
+   ],
+   "answer": 0,
+   "explanation": "Lead-based paint for homes was banned in the US in 1978, so the disclosure rule covers most pre-1978 private, public, and federally assisted housing.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+  },
+  {
+   "id": "lw-009",
+   "category": "law",
+   "q": "Under the Lead-Based Paint Disclosure Rule, known lead paint information must be given:",
+   "choices": [
+    "Before the buyer or renter signs the contract or lease",
+    "Only when the buyer or renter specifically asks for it in writing",
+    "Only for cash sales",
+    "Within thirty days after the lease has been signed"
+   ],
+   "answer": 0,
+   "explanation": "Sellers, landlords, agents, and property managers must provide known lead-based paint and hazard information before a prospective buyer or renter signs the contract or lease.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards — epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards"
+  },
+  {
+   "id": "lw-010",
+   "category": "law",
+   "q": "Eminent domain is the power of:",
+   "choices": [
+    "Tenants to withhold their rent until repairs are made",
+    "Lenders to foreclose",
+    "Private HOAs to fine property owners",
+    "Government to take private property for public use"
+   ],
+   "answer": 3,
+   "explanation": "Eminent domain is the right of the government to take private property for public use, such as roads or schools, with compensation to the owner.",
+   "source": "thelawdictionary.org, 'Eminent Domain' (Bouvier's, public domain) — thelawdictionary.org/eminent-domain/"
+  },
+  {
+   "id": "lw-011",
+   "category": "law",
+   "q": "Zoning is best described as:",
+   "choices": [
+    "A federal tax on land",
+    "A private contract between neighbors",
+    "A legislative process dividing land into zones for different uses",
+    "A special type of home insurance policy required by the state"
+   ],
+   "answer": 2,
+   "explanation": "Zoning divides land into zones designated for different uses, such as residential, industrial, or open space, controlling what may be built where.",
+   "source": "thelawdictionary.org, 'Zoning' — thelawdictionary.org/zoning/"
+  },
+  {
+   "id": "lw-012",
+   "category": "law",
+   "q": "Telling a buyer a home is unavailable when it actually is, because of the buyer's protected class, is:",
+   "choices": [
+    "A routine local zoning matter handled by the city council",
+    "A legal sales tactic",
+    "Allowed whenever the seller privately agrees to it",
+    "Prohibited discrimination under the Fair Housing Act"
+   ],
+   "answer": 3,
+   "explanation": "Giving false information about availability is a disguised form of discrimination the Justice Department prosecutes. The victim may never know the home was actually available.",
+   "source": "DOJ: The Fair Housing Act — justice.gov/crt/fair-housing-act-1"
+  },
+  {
+   "id": "lw-013",
+   "category": "law",
+   "q": "Which housing is NOT covered by the federal Lead-Based Paint Disclosure Rule?",
+   "choices": [
+    "Most private housing built before 1978",
+    "Public housing built before 1978",
+    "Federally owned housing built before 1978",
+    "Housing built after 1977"
+   ],
+   "answer": 3,
+   "explanation": "EPA: the rule applies to most pre-1978 housing and does not apply to housing built after 1977, among other exceptions.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-014",
+   "category": "law",
+   "q": "The Lead-Based Paint Disclosure Rule does NOT apply to:",
+   "choices": [
+    "leases of 100 days or less, such as short-term rentals with no renewal or extension",
+    "a lease of one year for a pre-1978 apartment",
+    "a pre-1978 home sold by a private seller",
+    "a pre-1978 rental managed by a property manager"
+   ],
+   "answer": 0,
+   "explanation": "EPA lists leases for 100 days or less, where no lease renewal or extension can occur, as exempt, along with foreclosure sales and housing built after 1977.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-015",
+   "category": "law",
+   "q": "Before signing a contract to buy pre-1978 housing, buyers must be given an opportunity of how long to conduct a lead paint inspection or risk assessment?",
+   "choices": [
+    "24 hours",
+    "10 days",
+    "30 days",
+    "90 days"
+   ],
+   "answer": 1,
+   "explanation": "EPA: sellers must give buyers a 10-day period for a paint inspection or risk assessment; the parties may agree in writing to lengthen or shorten it, and the buyer may waive it.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-016",
+   "category": "law",
+   "q": "How long must sellers, landlords and agents keep a signed copy of the lead-based paint disclosures?",
+   "choices": [
+    "Six months",
+    "One year",
+    "Three years",
+    "Ten years"
+   ],
+   "answer": 2,
+   "explanation": "EPA: keep a signed copy of the disclosures for three years after the sale is completed or the lease begins.",
+   "source": "EPA: Real Estate Disclosures about Potential Lead Hazards - epa.gov/lead/real-estate-disclosures-about-potential-lead-hazards (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-017",
+   "category": "law",
+   "q": "Under the Fair Housing Act, newly constructed multifamily dwellings must meet accessibility requirements if they have:",
+   "choices": [
+    "two or more units built before 1968",
+    "any number of units built before 1978",
+    "ten or more units built after 2010",
+    "four or more units and were first occupied after March 13, 1991"
+   ],
+   "answer": 3,
+   "explanation": "DOJ: the Act requires newly constructed multifamily dwellings of four or more units intended for first occupancy after March 13, 1991 to have certain accessibility features.",
+   "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-018",
+   "category": "law",
+   "q": "Someone who believes they were a victim of an illegal housing practice may:",
+   "choices": [
+    "file a complaint with HUD or file their own lawsuit in federal or state court",
+    "only wait for the Department of Justice to start a case",
+    "only contact the local real estate board",
+    "only file a claim with the seller's insurer"
+   ],
+   "answer": 0,
+   "explanation": "DOJ: individuals may file a complaint with the Department of Housing and Urban Development or file their own lawsuit in federal or state court.",
+   "source": "DOJ: The Fair Housing Act - justice.gov/crt/fair-housing-act-1 (fetched 2026-12-02)"
+  },
+  {
+   "id": "lw-019",
+   "category": "law",
+   "q": "Steering buyers toward or away from an area based on race is:",
+   "choices": [
+    "Illegal under the Fair Housing Act",
+    "Legal if buyers ask",
+    "Legal for rentals only",
+    "Legal with broker approval"
+   ],
+   "answer": 0,
+   "explanation": "Steering is a fair housing violation even if the client requests it.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-020",
+   "category": "law",
+   "q": "Blockbusting is:",
+   "choices": [
+    "Scaring owners to sell by claiming a protected group is moving in",
+    "Showing only some homes",
+    "Refusing loans in an area",
+    "Charging different rents"
+   ],
+   "answer": 0,
+   "explanation": "Blockbusting (panic peddling) is illegal under the Fair Housing Act.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-021",
+   "category": "law",
+   "q": "Redlining is:",
+   "choices": [
+    "Refusing to show a home",
+    "A survey method",
+    "Drawing lot lines in red",
+    "Denying loans or insurance based on the area's demographics"
+   ],
+   "answer": 3,
+   "explanation": "Redlining denies credit by neighborhood rather than borrower qualifications.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-022",
+   "category": "law",
+   "q": "The Fair Housing Act exemption for owner-occupied buildings covers:",
+   "choices": [
+    "Any apartment complex",
+    "All single-family sales by brokers",
+    "Commercial buildings",
+    "Buildings with four or fewer units where the owner lives in one"
+   ],
+   "answer": 3,
+   "explanation": "The Mrs. Murphy exemption covers owner-occupied buildings of up to four units; race discrimination is still barred by the Civil Rights Act of 1866.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-023",
+   "category": "law",
+   "q": "Which law bans all racial discrimination in property transactions, with no exceptions?",
+   "choices": [
+    "RESPA",
+    "Civil Rights Act of 1866",
+    "ECOA",
+    "Fair Housing Act"
+   ],
+   "answer": 1,
+   "explanation": "The 1866 Act prohibits racial discrimination in buying, selling, and leasing property without exceptions.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-024",
+   "category": "law",
+   "q": "A housing ad that says 'no children' generally violates:",
+   "choices": [
+    "Truth in Lending",
+    "No law",
+    "RESPA",
+    "Fair housing rules on familial status"
+   ],
+   "answer": 3,
+   "explanation": "Familial status is protected; ads cannot exclude families with children except in qualifying senior housing.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-025",
+   "category": "law",
+   "q": "Service animals in housing:",
+   "choices": [
+    "Can be charged pet rent",
+    "Need a pet deposit",
+    "Are banned in condos",
+    "Must be allowed as a reasonable accommodation, even with a no-pets rule"
+   ],
+   "answer": 3,
+   "explanation": "Assistance animals are not pets; housing providers must accommodate them without pet fees.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-026",
+   "category": "law",
+   "q": "A reasonable modification, like adding a ramp, is usually paid by:",
+   "choices": [
+    "The city",
+    "The broker",
+    "Always the landlord",
+    "The tenant in private housing, with landlord permission"
+   ],
+   "answer": 3,
+   "explanation": "Tenants pay for modifications in private housing; landlords may require restoration of interiors.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-027",
+   "category": "law",
+   "q": "ECOA (Equal Credit Opportunity Act) bans credit discrimination based on:",
+   "choices": [
+    "Credit score only",
+    "Income only",
+    "Property location only",
+    "Race, sex, marital status, age, and other listed factors"
+   ],
+   "answer": 3,
+   "explanation": "ECOA protects applicants from discrimination in credit decisions.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-028",
+   "category": "law",
+   "q": "Zoning ordinances mainly control:",
+   "choices": [
+    "Land use, density, height, and setbacks",
+    "Mortgage rates",
+    "Commission rates",
+    "Sale prices"
+   ],
+   "answer": 0,
+   "explanation": "Zoning separates uses and sets building limits under police power.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-029",
+   "category": "law",
+   "q": "A variance allows:",
+   "choices": [
+    "Relief from a zoning rule due to unique hardship",
+    "Any use the owner wants",
+    "A deed change",
+    "A tax cut"
+   ],
+   "answer": 0,
+   "explanation": "Variances need hardship from unique property conditions, not just owner preference.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-030",
+   "category": "law",
+   "q": "A nonconforming use is:",
+   "choices": [
+    "An illegal use",
+    "A new use needing a permit",
+    "A use that existed before zoning and may continue under conditions",
+    "A variance"
+   ],
+   "answer": 2,
+   "explanation": "Grandfathered uses can continue but expansion or rebuilding may be limited.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-031",
+   "category": "law",
+   "q": "A building permit is required to ensure:",
+   "choices": [
+    "Work meets building codes and safety standards",
+    "Title is clear",
+    "The owner pays commission",
+    "The loan is approved"
+   ],
+   "answer": 0,
+   "explanation": "Permits and inspections enforce building codes.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-032",
+   "category": "law",
+   "q": "Lead-based paint disclosure applies to housing built before:",
+   "choices": [
+    "1960",
+    "1978",
+    "1990",
+    "2000"
+   ],
+   "answer": 1,
+   "explanation": "Federal law requires lead disclosure and a pamphlet for pre-1978 housing.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-033",
+   "category": "law",
+   "q": "Radon is:",
+   "choices": [
+    "A paint chemical",
+    "Asbestos in pipes",
+    "A colorless, odorless gas from soil that can cause lung cancer",
+    "A type of mold"
+   ],
+   "answer": 2,
+   "explanation": "Radon seeps from soil; testing is the only way to know levels.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-034",
+   "category": "law",
+   "q": "Seller disclosure laws generally require disclosing:",
+   "choices": [
+    "The buyer's financing",
+    "Known material defects",
+    "Every rumor",
+    "Future road plans the seller does not know"
+   ],
+   "answer": 1,
+   "explanation": "Sellers disclose known material facts; agents must also disclose what they know.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-035",
+   "category": "law",
+   "q": "A stigmatized property is one buyers may avoid because of:",
+   "choices": [
+    "A lien",
+    "A cracked foundation",
+    "Zoning",
+    "Events like a death or crime, not a physical defect"
+   ],
+   "answer": 3,
+   "explanation": "Stigma rules vary by state; physical defects must always be disclosed.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-036",
+   "category": "law",
+   "q": "The Americans with Disabilities Act (ADA) mainly covers:",
+   "choices": [
+    "All rentals",
+    "Public accommodations and commercial facilities",
+    "Private clubs only",
+    "Single-family homes"
+   ],
+   "answer": 1,
+   "explanation": "ADA accessibility applies to public and commercial spaces, not private homes.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-037",
+   "category": "law",
+   "q": "An environmental impact statement is required when:",
+   "choices": [
+    "Any home sale occurs",
+    "A federal action may significantly affect the environment",
+    "A broker lists land",
+    "A lease is signed"
+   ],
+   "answer": 1,
+   "explanation": "NEPA requires impact studies for major federal actions.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-038",
+   "category": "law",
+   "q": "CERCLA (Superfund) deals with:",
+   "choices": [
+    "Cleanup of hazardous waste sites and liability of owners",
+    "Flood insurance",
+    "Zoning appeals",
+    "Lead paint only"
+   ],
+   "answer": 0,
+   "explanation": "CERCLA can make current and past owners liable for cleanup costs.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-039",
+   "category": "law",
+   "q": "Flood insurance is required by lenders when a home is in:",
+   "choices": [
+    "A condo",
+    "A special flood hazard area with a federally related loan",
+    "An HOA",
+    "Any coastal state"
+   ],
+   "answer": 1,
+   "explanation": "Homes in mapped flood zones with federal loans must carry flood insurance.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-040",
+   "category": "law",
+   "q": "A 1031 exchange allows:",
+   "choices": [
+    "Avoiding all taxes forever on a home",
+    "Deferring capital gains tax when swapping like-kind investment property",
+    "Skipping closing costs",
+    "Exchanging a home for a car tax-free"
+   ],
+   "answer": 1,
+   "explanation": "Like-kind exchanges defer tax; strict identification and closing deadlines apply.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-041",
+   "category": "law",
+   "q": "Capital gains exclusion for a main home (single filer) is up to:",
+   "choices": [
+    "$1,000,000 for everyone",
+    "Unlimited",
+    "$250,000 if ownership and use tests are met",
+    "$50,000"
+   ],
+   "answer": 2,
+   "explanation": "Single filers may exclude $250,000, married filing jointly $500,000, if 2-of-5-year tests pass.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  },
+  {
+   "id": "lw-042",
+   "category": "law",
+   "q": "Property taxes are usually based on:",
+   "choices": [
+    "Mortgage balance",
+    "Rent collected",
+    "Assessed value times the tax rate (millage)",
+    "Sale price only"
+   ],
+   "answer": 2,
+   "explanation": "Tax = assessed value x millage rate, minus exemptions.",
+   "source": "Original study question; Fair Housing Act / HUD guidance and standard land-use law"
+  }
+ ]
 }

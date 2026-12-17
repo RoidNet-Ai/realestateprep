@@ -2,7 +2,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../../core/ads/banner_ad_bar.dart';
+import '../../core/ads/native_ad_tile.dart';
+import '../../core/billing/billing.dart';
+import '../../core/monetization/free_tier.dart';
+import '../../core/monetization/gate_provider.dart';
+import '../paywall/locked_sheet.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -19,11 +23,11 @@ class PracticePage extends ConsumerWidget {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('practiceTitle'))),
-      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           const _SmartModes(),
+          const NativeAdTile(),
           const SizedBox(height: 8),
           for (final c in cats) _PracticeTile(category: c),
         ],
@@ -75,10 +79,17 @@ class _PracticeTile extends ConsumerWidget {
         ),
       );
     }
-    final unseen = questions
+    final gate = FreeTierGate.forDomain(
+      domainQuestions: questions,
+      pro: ref.watch(billingProvider).pro,
+      rewardedUnlocks: progress.rewardedUnlocks,
+    );
+    final open = gate.unlockedOnly(questions);
+    final locked = gate.lockedCount(category.id);
+    final unseen = open
         .where((q) => !progress.attempts.containsKey(q.id))
         .toList();
-    final missed = questions
+    final missed = open
         .where((q) => progress.missed.contains(q.id))
         .toList();
     final answered = questions.length - unseen.length;
@@ -88,10 +99,18 @@ class _PracticeTile extends ConsumerWidget {
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
           context.tr('practiceTileSub', {
-            'n': '${questions.length}',
-            'a': '$answered',
-            'm': '${missed.length}',
-          }),
+                'n': '${questions.length}',
+                'a': '$answered',
+                'm': '${missed.length}',
+              }) +
+              '  ·  ' +
+              context.tr('freeOfTotal', {
+                'free': '${gate.unlockedCount(category.id)}',
+                'total': '${questions.length}',
+              }) +
+              (locked > 0
+                  ? '  ·  ${context.tr('lockedCount', {'locked': '$locked'})}'
+                  : ''),
         ),
         childrenPadding: const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
@@ -112,7 +131,7 @@ class _PracticeTile extends ConsumerWidget {
             runSpacing: 8,
             children: [
               FilledButton.tonal(
-                onPressed: () => _start(context, ref, questions, ''),
+                onPressed: () => _start(context, ref, open, ''),
                 child: Text(context.tr('practiceAll')),
               ),
               OutlinedButton(
@@ -141,6 +160,13 @@ class _PracticeTile extends ConsumerWidget {
                   '${context.tr('practiceMissed')} (${missed.length})',
                 ),
               ),
+              if (locked > 0)
+                OutlinedButton.icon(
+                  onPressed: () =>
+                      showLockedSheet(context, domainId: category.id),
+                  icon: const Icon(Icons.lock_outline, size: 18),
+                  label: Text(context.tr('watchAdUnlock')),
+                ),
             ],
           ),
         ],
@@ -187,7 +213,9 @@ class _SmartModes extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final all = ref.watch(allQuestionsProvider).value ?? const <Question>[];
+    final bank = ref.watch(allQuestionsProvider).value ?? const <Question>[];
+    final gate = ref.watch(freeTierGateProvider);
+    final all = gate.unlockedOnly(bank);
     final progress = ref.watch(progressProvider);
 
     List<Question> hard() {

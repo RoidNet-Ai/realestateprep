@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/ads/fullscreen_ads.dart';
 import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/l10n/explanation_text.dart';
@@ -9,9 +10,29 @@ import '../../core/theme/app_theme.dart';
 import '../paywall/paywall_page.dart';
 import 'session.dart';
 
-class ResultsPage extends ConsumerWidget {
+class ResultsPage extends ConsumerStatefulWidget {
   const ResultsPage({super.key, required this.outcome});
   final QuizOutcome outcome;
+
+  @override
+  ConsumerState<ResultsPage> createState() => _ResultsPageState();
+}
+
+class _ResultsPageState extends ConsumerState<ResultsPage> {
+  QuizOutcome get outcome => widget.outcome;
+
+  @override
+  void initState() {
+    super.initState();
+    // Interstitial at a natural break: after a finished run, never
+    // during questions. FullScreenAds enforces cooldown and Pro.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      Future.delayed(const Duration(seconds: 2), () {
+        if (mounted) FullScreenAds.maybeShowInterstitial();
+      });
+    });
+  }
+
 
   String _fmt(int sec) => '${sec ~/ 60}m ${sec % 60}s';
 
