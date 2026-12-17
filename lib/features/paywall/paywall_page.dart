@@ -215,7 +215,13 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                     onTap: () {},
                     title: context.tr('plan_$k'),
                     price: price,
-                    note: k.contains('lifetime') ? context.tr('planLifetimeNote') : context.tr('planRenewsMonthly'),
+                    note: k.contains('lifetime')
+                          ? context.tr('planLifetimeNote')
+                          : k.contains('yearly')
+                              ? context.tr('planRenewsYearly')
+                              : k.contains('weekly')
+                                  ? context.tr('planRenewsWeekly')
+                                  : context.tr('planRenewsMonthly'),
                   ),
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 24),

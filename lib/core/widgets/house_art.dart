@@ -163,7 +163,7 @@ class _FacadePainter extends CustomPainter {
     }
     // Arched front door, side alternates; gold knob.
     final doorCx = variant.isEven ? w * 0.30 : w * 0.70;
-    final doorW = w * 0.13;
+    final doorW = math.min(w * 0.13, h * 0.62);
     final doorTop = h * 0.52;
     final door = Path()
       ..moveTo(doorCx - doorW / 2, base)
