@@ -74,6 +74,7 @@ def main():
     sh("adb", "shell", "monkey", "-p", PKG, "-c",
        "android.intent.category.LAUNCHER", "1")
     time.sleep(6)
+    tap_text("Wait", timeout=3)
     shot("01_onboarding")
     # Onboarding: Continue x3 then Start/Get started
     for i in range(4):
