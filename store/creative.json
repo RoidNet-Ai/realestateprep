@@ -1,5 +1,6 @@
 {
   "realestateprep": {
+    "tablet_overrides": {"03_explanation": ["12_results", "Review your exam results"]},
     "shots": [
       "01_home",
       "06_practice",

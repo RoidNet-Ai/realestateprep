@@ -157,7 +157,7 @@ def main():
     icon_path=ROOT/'assets/icon/icon.png'
     icon=Image.open(icon_path)
     for lang,meta in source.items():
-        if lang=='shots':
+        if lang in ('shots', 'tablet_overrides'):
             continue
         title,count,disclaimer,heads=meta
         assert len(heads)==len(source['shots'])==10
@@ -171,8 +171,12 @@ def main():
                 if i>cap:
                     continue
                 loc=(PLAY if store=='play' else APPLE)[lang]
-                app_image=phone if layout in ('phone','apple') else capture(opts.raw,layout,lang,shot)
-                write(portrait(opts.app,cfg,DIMS[layout],app_image,lang,headline,sub,i),opts.out/store/loc/folder/f'{i:02d}.jpg')
+                if layout in ('phone','apple'):
+                    app_image, output_headline = phone, headline
+                else:
+                    tablet_shot, output_headline = source.get('tablet_overrides', {}).get(shot, (shot, headline))
+                    app_image = capture(opts.raw,layout,lang,tablet_shot)
+                write(portrait(opts.app,cfg,DIMS[layout],app_image,lang,output_headline,sub,i),opts.out/store/loc/folder/f'{i:02d}.jpg')
         home=capture(opts.raw,'phone',lang,source['shots'][0]); focus=capture(opts.raw,'phone',lang,source['shots'][3]);
         write(banner(opts.app,cfg,(1024,500),home,icon,lang,meta,'feature'),opts.out/'play'/PLAY[lang]/'feature-1024x500.jpg')
         write(banner(opts.app,cfg,(3840,1646),home,icon,lang,meta,'header'),opts.out/'apple'/APPLE[lang]/'header-3840x1646.jpg')

@@ -68,8 +68,8 @@
   "play/en-US/tablet7/04.jpg": {
     "width": 1200,
     "height": 1920,
-    "bytes": 352181,
-    "sha256": "89eefcff97a77b637cebeb54dbe58ad3ff7cc9fad35fa9e19e44a8ec9bedca0e"
+    "bytes": 417247,
+    "sha256": "302d7d3a8ae365f1873bef40dc17f7036a06d975f71f50f1a900892f639d787c"
   },
   "play/en-US/tablet7/05.jpg": {
     "width": 1200,
@@ -116,8 +116,8 @@
   "play/en-US/tablet10/04.jpg": {
     "width": 1600,
     "height": 2560,
-    "bytes": 460779,
-    "sha256": "96b28b8fe92b5079018fbb69cbc8f710a73e19bd6741cf8ec41aadac81a90860"
+    "bytes": 689429,
+    "sha256": "c874f3b6331db73a7d9222c97e715b58f32b7da2306e35b6aec6cc34126c80df"
   },
   "play/en-US/tablet10/05.jpg": {
     "width": 1600,
@@ -224,8 +224,8 @@
   "apple/en-US/ipad-13/04.jpg": {
     "width": 2064,
     "height": 2752,
-    "bytes": 499549,
-    "sha256": "c501fb46254509bc8f3f9435cb4c76eb8cfec26b2c7d3831f9cc2d5ef2b4f6d5"
+    "bytes": 806018,
+    "sha256": "95bf0dbd532a07d95c174a3b219d95fff1703e86bd1639e6fcea11d92daa2bf1"
   },
   "apple/en-US/ipad-13/05.jpg": {
     "width": 2064,

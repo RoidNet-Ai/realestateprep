@@ -14,6 +14,7 @@ import 'package:realestateprep/core/l10n/strings.dart';
 import 'package:realestateprep/features/exam/exam_page.dart';
 import 'package:realestateprep/features/home/home_page.dart';
 import 'package:realestateprep/features/quiz/quiz_page.dart';
+import 'package:realestateprep/features/quiz/results_page.dart';
 import 'package:realestateprep/features/quiz/session.dart';
 import 'package:realestateprep/features/stats/stats_page.dart';
 import 'package:realestateprep/features/practice/practice_page.dart';
@@ -37,6 +38,12 @@ Future<void> _loadFonts() async {
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
     ..addFont(b('test/fonts/Roboto-Bold.ttf'));
   await roboto.load();
+  if (_layout != 'phone') {
+    final symbols =
+        Platform.environment['STORE_SYMBOL_FONT'] ??
+        '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf';
+    await (FontLoader('StoreCaptureSymbols')..addFont(b(symbols))).load();
+  }
   await (FontLoader(
     'Ahem',
   )..addFont(b('test/fonts/Roboto-Regular.ttf'))).load();
@@ -78,6 +85,14 @@ Future<void> _pumpScreen(
   tester.view.physicalSize = Size(_width * 2, _height * 2);
   tester.view.devicePixelRatio = 2.0;
   await tester.pumpWidget(const SizedBox.shrink());
+  final appTheme = AppTheme.build(_bright);
+  final theme = child is ResultsPage
+      ? appTheme.copyWith(
+          textTheme: appTheme.textTheme.apply(
+            fontFamilyFallback: ['StoreCaptureSymbols'],
+          ),
+        )
+      : appTheme;
   await tester.pumpWidget(
     RepaintBoundary(
       key: _captureKey,
@@ -88,7 +103,7 @@ Future<void> _pumpScreen(
         ],
         child: MaterialApp(
           debugShowCheckedModeBanner: false,
-          theme: AppTheme.build(_bright),
+          theme: theme,
           locale: Locale(_lang),
           supportedLocales: const [Locale('en')],
           localizationsDelegates: GlobalMaterialLocalizations.delegates,
@@ -201,6 +216,37 @@ void main() {
     )) {
       _lang = lang;
       _bright = Brightness.light;
+      if (_layout != 'phone') {
+        final bank = (await tester.runAsync(repo.allQuestions))!;
+        expect(bank.length, greaterThanOrEqualTo(50));
+        final exam = List.generate(50, (i) => bank[i * bank.length ~/ 50]);
+        final outcome = QuizOutcome(
+          config: QuizConfig(
+            title: Strings.debugTable[lang]!['examAllMixed']!,
+            questions: exam,
+            mode: QuizMode.exam,
+            categoryId: 'mixed',
+          ),
+          answers: {
+            for (var i = 0; i < exam.length; i++)
+              i: i % 5 == 0
+                  ? (exam[i].answerIndex + 1) % exam[i].choices.length
+                  : exam[i].answerIndex,
+          },
+          secondsUsed: 1500,
+        );
+        expect(outcome.correctCount, 40);
+        await _pumpScreen(tester, ResultsPage(outcome: outcome), prefs);
+        expect(find.text('You passed'), findsOneWidget);
+        final list = tester.state<ScrollableState>(
+          find.byType(Scrollable).first,
+        );
+        expect(list.position.maxScrollExtent, greaterThan(0));
+        await shot('12_results');
+        await tester.pumpWidget(const SizedBox.shrink());
+        await tester.pump(const Duration(seconds: 3));
+      }
+      if (Platform.environment['STORE_ONLY_RESULTS'] == '1') continue;
       if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1') {
         await _pumpScreen(tester, const HomePage(), prefs);
         await shot('01_home');

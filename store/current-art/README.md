@@ -2,7 +2,7 @@
 
 App version: 1.3.0+5. Locales: English only.
 
-The app and current listings are English-only. The instant-answer frame shows a real one-tap answer and its explanation. Progress, exam history and daily goals are isolated demonstration data. Developer name, website and About/Settings rows are not shown. No upload to either store is implied. The Apple auxiliary files are separate from the iPhone and iPad screenshot slots.
+The app and current listings are English-only. The phone instant-answer frame shows a real one-tap answer and its explanation. Tablet frame 04 shows the real exam results page with a sample run graded from the current bank, including answer review. Progress, exam history and daily goals are isolated demonstration data. Developer name, website and About/Settings rows are not shown. No upload to either store is implied. The Apple auxiliary files are separate from the iPhone and iPad screenshot slots.
 
 | Platform | Files per locale | Pixel sizes |
 |---|---:|---|
@@ -18,7 +18,7 @@ The production Flutter widgets were rendered locally from this version. Phones, 
 
 ## Reproduce locally
 
-Use Flutter 3.50.3 and Pillow with libraqm and Noto fonts (the compositor takes `STORE_FONTS` for a custom font directory). The render used a disposable Flutter SDK. For `STORE_SHOTS=1` its Linux `flutter_tester` launcher drops the `--use-test-fonts` argument so missing platform fonts don't produce Ahem squares; this does not affect the app or regular tests. The widget harness loads the app's capture fonts locally. After `flutter pub get` and the repo's localization generation if needed:
+Use Flutter 3.50.3 and Pillow with libraqm and Noto fonts (the compositor takes `STORE_FONTS` for a custom font directory). The render used a disposable Flutter SDK. For `STORE_SHOTS=1` its Linux `flutter_tester` launcher drops the `--use-test-fonts` argument so missing platform fonts don't produce Ahem squares; this does not affect the app or regular tests. The widget harness loads the app's capture fonts locally. Tablet results use the Linux DejaVu Sans fallback for answer markers (override the font file with `STORE_SYMBOL_FONT`). After `flutter pub get` and the repo's localization generation if needed:
 
 ```sh
 for target in phone ipad play7 play10; do
