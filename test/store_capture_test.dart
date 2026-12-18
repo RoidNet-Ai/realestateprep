@@ -201,8 +201,10 @@ void main() {
     )) {
       _lang = lang;
       _bright = Brightness.light;
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('01_home');
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1') {
+        await _pumpScreen(tester, const HomePage(), prefs);
+        await shot('01_home');
+      }
 
       final qs = general.take(5).toList();
       final quiz = QuizConfig(
@@ -212,11 +214,14 @@ void main() {
         categoryId: 'ownership',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      await shot('02_quiz');
-      await answered(qs, 'ownership', false);
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
+        await shot('02_quiz');
+      await answered(qs, 'ownership', true);
+      expect(find.text('Correct'), findsWidgets);
       await tester.drag(find.byType(ListView), const Offset(0, -420));
       await tester.pumpAndSettle();
       await shot('03_explanation');
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] == '1') continue;
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
       await _pumpScreen(tester, const StatsPage(), prefs);

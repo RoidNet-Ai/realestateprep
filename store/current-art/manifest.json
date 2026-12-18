@@ -20,8 +20,8 @@
   "play/en-US/phone/04.jpg": {
     "width": 1080,
     "height": 1920,
-    "bytes": 343527,
-    "sha256": "57ee34f2d2c8920ac03fc0af2a9c108bf8641e43a4ba8c5d0541c404e5b1b953"
+    "bytes": 336193,
+    "sha256": "0c0e3b85993ace44ff0f1e7493845e744674800bb053407950f76a6e42015653"
   },
   "play/en-US/phone/05.jpg": {
     "width": 1080,
@@ -68,8 +68,8 @@
   "play/en-US/tablet7/04.jpg": {
     "width": 1200,
     "height": 1920,
-    "bytes": 363336,
-    "sha256": "b91b678e1ca5ee99f0681ec2f8cd4e4afc606af8681eb889ba05187ea3d14355"
+    "bytes": 352181,
+    "sha256": "89eefcff97a77b637cebeb54dbe58ad3ff7cc9fad35fa9e19e44a8ec9bedca0e"
   },
   "play/en-US/tablet7/05.jpg": {
     "width": 1200,
@@ -116,8 +116,8 @@
   "play/en-US/tablet10/04.jpg": {
     "width": 1600,
     "height": 2560,
-    "bytes": 461666,
-    "sha256": "2fec475bfa3f31f6acc461eb13ea19d0df56882372f5078c6cd253eb5eb1e36f"
+    "bytes": 460779,
+    "sha256": "96b28b8fe92b5079018fbb69cbc8f710a73e19bd6741cf8ec41aadac81a90860"
   },
   "play/en-US/tablet10/05.jpg": {
     "width": 1600,
@@ -164,8 +164,8 @@
   "apple/en-US/iphone-6.9/04.jpg": {
     "width": 1320,
     "height": 2868,
-    "bytes": 529983,
-    "sha256": "ca6af42db7ba38da55b1a4a1004597d1beb40ac086c593209faadad4f4b470f7"
+    "bytes": 521798,
+    "sha256": "a2a262bf07d407680f3bfd1858b58472fb13452abc3d7570690ab9c10d922164"
   },
   "apple/en-US/iphone-6.9/05.jpg": {
     "width": 1320,
@@ -224,8 +224,8 @@
   "apple/en-US/ipad-13/04.jpg": {
     "width": 2064,
     "height": 2752,
-    "bytes": 511447,
-    "sha256": "ac4fd879f1908459f383ff976f84325d6d256e3314a7603e58a73bb7a9152aea"
+    "bytes": 499549,
+    "sha256": "c501fb46254509bc8f3f9435cb4c76eb8cfec26b2c7d3831f9cc2d5ef2b4f6d5"
   },
   "apple/en-US/ipad-13/05.jpg": {
     "width": 2064,
@@ -278,7 +278,7 @@
   "apple/en-US/search-3840x2560.jpg": {
     "width": 3840,
     "height": 2560,
-    "bytes": 917693,
-    "sha256": "fdf2c36a27c303026ff91902f5381383db4be066c942a9caee72c828bf136f0c"
+    "bytes": 903170,
+    "sha256": "c7c552f66604844861328dfaf4ed39b7b8a342a6212ad3eb6fba3b7bb85754a0"
   }
 }
