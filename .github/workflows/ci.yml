@@ -21,3 +21,10 @@ jobs:
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
       - run: flutter test test/free_tier_test.dart test/owner_rules_guard_test.dart test/bank_test.dart test/strings_test.dart test/copy_consistency_test.dart test/longest_bias_test.dart test/category_titles_test.dart test/template_leftover_test.dart test/no_adfree_claims_test.dart
+
+  # The glyph-coverage guard: every character the app can draw has to exist in
+  # one of the fonts it ships. A missing glyph draws an empty box, invisible in
+  # review and obvious to a user. The guard lives once, in
+  # RoidNet-Ai/roidnet-workflows, so a fix there lands for every app.
+  glyphs:
+    uses: RoidNet-Ai/roidnet-workflows/.github/workflows/glyph-coverage.yml@main
