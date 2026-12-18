@@ -194,5 +194,5 @@ void main() {
       await answered(dq, 'daily', true);
       await shot('11_daily');
     }
-  });
+  }, skip: !autoUpdateGoldenFiles);
 }

@@ -1,0 +1,33 @@
+{
+  "realestateprep": {
+    "shots": [
+      "01_home",
+      "06_practice",
+      "02_quiz",
+      "03_explanation",
+      "04_exam",
+      "05_stats",
+      "09_search",
+      "11_daily",
+      "07_dark_quiz",
+      "08_dark_home"
+    ],
+    "en": [
+      "House Tour: Real Estate Exam",
+      "588 original practice questions",
+      "Independent prep. Not affiliated. | State law varies.",
+      [
+        "Tour the exam topics",
+        "Pick a practice room",
+        "Practice exam questions",
+        "See answers instantly",
+        "Take a mock exam",
+        "Track your accuracy",
+        "Find a topic",
+        "Practice property basics",
+        "Review agency law",
+        "Study in dark mode"
+      ]
+    ]
+  }
+}
