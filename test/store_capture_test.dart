@@ -214,8 +214,9 @@ void main() {
         categoryId: 'ownership',
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1')
+      if (Platform.environment['STORE_ONLY_EXPLANATION'] != '1') {
         await shot('02_quiz');
+      }
       await answered(qs, 'ownership', true);
       expect(find.text('Correct'), findsWidgets);
       await tester.drag(find.byType(ListView), const Offset(0, -420));
