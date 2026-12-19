@@ -38,11 +38,14 @@ carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
   golden key, arched door, emerald blueprint grid. Visually checked.
 - Feature graphic fastlane/metadata/android/en-US/images/
   featureGraphic.png 1024x500: same identity, "Get the keys to your
-  license", "294 questions - 7 rooms - 35% free" (STALE: bank is now 588, regenerate). Visually checked.
+  license", "294 questions - 7 rooms - 35% free". STALE as of 2026-12-19: the
+  bank is 588 and the free share is not stated on store assets at all (2.3.7).
+  Regenerate before submission.
 - Screenshots store/screenshots/en/01.png to 06.png, 1080x1920, real
   release screens in emerald/gold frames with house-tour headlines
   ("Get the keys to your license", "Your house tour to exam day",
-  "7 rooms, one for each section", "35% of every room is free").
+  "7 rooms, one for each section", "Every room has questions / 588 questions
+  across 7 rooms").
   Visually checked; all 6 files have distinct hashes.
 
 ## Known asset gaps (not fixed here, metadata/docs only)
@@ -51,8 +54,9 @@ carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
   asset in repo. Play needs 8, Apple 10 per size plus header and
   search assets before submission. English only: no AR set needed.
 - Feature graphic exists for en-US only and still says 294
-  questions; regenerate with 588 and the new top bar / instant
-  answer screens (Omar, musa #14).
+  questions; it must say 588, and must not state the free share at all
+  (Guideline 2.3.7). Regenerate with the new top bar / instant answer
+  screens (Omar, musa #14).
 - store/screenshots/README.md still calls the set a draft (test ad
   banner concern, AdMob app not created yet). Regenerate the full set
   after real AdMob ids land, before any store submission.
