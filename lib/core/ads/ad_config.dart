@@ -45,7 +45,7 @@ class AdConfig {
 
   /// True on iOS when tracking permission was not granted: request
   /// non-personalized ads only.
-  static bool nonPersonalized = false;
+  static bool nonPersonalized = true;
 
   static bool get isIos => defaultTargetPlatform == TargetPlatform.iOS;
 
