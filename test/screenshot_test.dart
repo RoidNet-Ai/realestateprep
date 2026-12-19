@@ -205,6 +205,19 @@ void main() {
       await tester.pumpAndSettle();
     }
 
+    // The frame promises the source behind the answer, so scroll until the
+    // source line is inside the frame, not below the fold.
+    Future<void> showSource() async {
+      final source = find.textContaining('Source');
+      if (source.evaluate().isEmpty) return;
+      await tester.scrollUntilVisible(
+        source.first,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.pumpAndSettle();
+    }
+
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
@@ -237,7 +250,7 @@ void main() {
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'ownership', false);
-      await backToTop();
+      await showSource();
       await shot('02_quiz');
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
