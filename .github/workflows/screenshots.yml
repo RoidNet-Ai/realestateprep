@@ -1,6 +1,8 @@
 name: Store screenshots (identity)
 on:
   workflow_dispatch:
+  push:
+    branches: [ci/screenshots-ipad]
 permissions:
   contents: read
 jobs:
