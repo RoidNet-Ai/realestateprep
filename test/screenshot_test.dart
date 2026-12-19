@@ -57,6 +57,13 @@ final String _surfaceDir = _ipad ? '/ipad' : '';
 // resolve to Roboto, so give the whole tree one real family here: the text
 // theme covers inherited styles, the app bar title carries its own style, and
 // _expectRealFont below fails the run if anything still falls back.
+ButtonStyle? _familyButton(ButtonStyle? style) => style?.copyWith(
+      textStyle: WidgetStateProperty.resolveWith((states) {
+        final resolved = style.textStyle?.resolve(states) ?? const TextStyle();
+        return resolved.copyWith(fontFamily: 'Roboto');
+      }),
+    );
+
 ThemeData _storeTheme(Brightness brightness) {
   final base = AppTheme.build(brightness);
   return base.copyWith(
@@ -66,6 +73,14 @@ ThemeData _storeTheme(Brightness brightness) {
       titleTextStyle:
           base.appBarTheme.titleTextStyle?.copyWith(fontFamily: 'Roboto'),
     ),
+    filledButtonTheme: FilledButtonThemeData(
+        style: _familyButton(base.filledButtonTheme.style)),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+        style: _familyButton(base.elevatedButtonTheme.style)),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+        style: _familyButton(base.outlinedButtonTheme.style)),
+    textButtonTheme:
+        TextButtonThemeData(style: _familyButton(base.textButtonTheme.style)),
   );
 }
 
