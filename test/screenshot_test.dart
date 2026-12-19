@@ -51,6 +51,37 @@ Brightness _bright = Brightness.light;
 final bool _ipad = Platform.environment['SHOT_SIZE'] == 'ipad';
 final String _surfaceDir = _ipad ? '/ipad' : '';
 
+
+// The test binding's default font paints every glyph as a solid block, and a
+// style that names no font family resolves to it. On device those styles
+// resolve to Roboto, so give the whole tree one real family here: the text
+// theme covers inherited styles, the app bar title carries its own style, and
+// _expectRealFont below fails the run if anything still falls back.
+ThemeData _storeTheme(Brightness brightness) {
+  final base = AppTheme.build(brightness);
+  return base.copyWith(
+    textTheme: base.textTheme.apply(fontFamily: 'Roboto'),
+    primaryTextTheme: base.primaryTextTheme.apply(fontFamily: 'Roboto'),
+    appBarTheme: base.appBarTheme.copyWith(
+      titleTextStyle:
+          base.appBarTheme.titleTextStyle?.copyWith(fontFamily: 'Roboto'),
+    ),
+  );
+}
+
+void _expectRealFont(WidgetTester tester) {
+  for (final element in find.byType(Text).evaluate()) {
+    final widget = element.widget as Text;
+    final style = DefaultTextStyle.of(element).style.merge(widget.style);
+    expect(
+      style.fontFamily,
+      'Roboto',
+      reason: 'text "${widget.data ?? widget.textSpan?.toPlainText()}" '
+          'falls back to the test font, which draws solid blocks',
+    );
+  }
+}
+
 Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
@@ -67,17 +98,7 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        // The app bar title style sets no font family, so in a test binding it
-        // resolves to the placeholder test font and paints each word as a solid
-        // block. On device it resolves to Roboto, so pin Roboto here.
-        theme: AppTheme.build(_bright).copyWith(
-          appBarTheme: AppTheme.build(_bright).appBarTheme.copyWith(
-            titleTextStyle:
-                AppTheme.build(_bright).appBarTheme.titleTextStyle?.copyWith(
-              fontFamily: 'Roboto',
-            ),
-          ),
-        ),
+        theme: _storeTheme(_bright),
         locale: Locale(_lang),
         supportedLocales: const [Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
@@ -142,10 +163,13 @@ void main() {
     final general = (await tester.runAsync(() => repo.questionsFor('ownership')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('law')))!;
 
-    Future<void> shot(String name) => expectLater(
-          find.byType(MaterialApp),
-          matchesGoldenFile('screenshots/$_lang$_surfaceDir/$name.png'),
-        );
+    Future<void> shot(String name) async {
+      _expectRealFont(tester);
+      await expectLater(
+        find.byType(MaterialApp),
+        matchesGoldenFile('screenshots/$_lang$_surfaceDir/$name.png'),
+      );
+    }
 
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
