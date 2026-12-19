@@ -220,10 +220,15 @@ void main() {
     for (final lang in ['en']) {
       _lang = lang;
       _bright = Brightness.light;
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('01_home');
 
-      final qs = general.take(5).toList();
+      // A short stem and a short explanation, so the frame can hold the
+      // question, the explanation and its source line at once. The frame
+      // claims "every answer explained, with the source behind it", so the
+      // source line has to be inside it.
+      final shortQs = general
+          .where((q) => q.explanation.length <= 110 && q.question.length <= 95)
+          .toList();
+      final qs = (shortQs.length >= 5 ? shortQs : general).take(5).toList();
       final quiz = QuizConfig(
         title: Strings.debugTable[lang]!['cat_ownership']!,
         questions: qs,
@@ -255,8 +260,6 @@ void main() {
       await answered(hq, 'law', true);
       await backToTop();
       await shot('07_dark_quiz');
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('08_dark_home');
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const SearchPage(), prefs);
@@ -281,6 +284,15 @@ void main() {
       await answered(dq, 'daily', true);
       await backToTop();
       await shot('11_daily');
+
+      // Both home frames come from the same finished state, so the two
+      // totals and the pass estimate on them cannot disagree.
+      _bright = Brightness.light;
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('01_home');
+      _bright = Brightness.dark;
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('08_dark_home');
     }
   });
 }
