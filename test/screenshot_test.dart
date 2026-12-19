@@ -45,15 +45,22 @@ Future<void> _loadFonts() async {
 String _lang = 'en';
 Brightness _bright = Brightness.light;
 
+// Which surface to render. SHOT_SIZE=ipad draws the 12.9-inch iPad set;
+// anything else draws the 6.7-inch phone set. Both are physical pixel sizes
+// the App Store accepts.
+final bool _ipad = Platform.environment['SHOT_SIZE'] == 'ipad';
+final String _surfaceDir = _ipad ? '/ipad' : '';
+
 Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
   SharedPreferences prefs,
 ) async {
-  // Phone logical size (390x844 dp) at 3x so store-frame text reads
-  // like a real phone, not a tablet.
-  tester.view.physicalSize = const Size(1170, 2532);
-  tester.view.devicePixelRatio = 3.0;
+  // Phone: 390x844 dp at 3x (1170x2532). iPad: 1024x1366 dp at 2x
+  // (2048x2732). Both render store-frame text at a real device density.
+  tester.view.physicalSize =
+      _ipad ? const Size(2048, 2732) : const Size(1170, 2532);
+  tester.view.devicePixelRatio = _ipad ? 2.0 : 3.0;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     ProviderScope(
@@ -68,8 +75,15 @@ Future<void> _pumpScreen(
       ),
     ),
   );
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 900)));
-  await tester.pumpAndSettle();
+  // The bank is parsed off the main isolate and the home counts come from
+  // FutureProviders, so a single wait is not enough: pump a few async cycles
+  // until those futures have completed, otherwise the frames show
+  // "0 of 0 questions".
+  for (var i = 0; i < 12; i++) {
+    await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 300)));
+    await tester.pumpAndSettle();
+  }
   await tester.pump(const Duration(milliseconds: 100));
 }
 
@@ -84,6 +98,9 @@ void main() {
     final demoAttempts = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1, 'bio-004': 1, 'gram-004': 1, 'math-004': 1, 'read-004': 1, 'voc-004': 1, 'ap-005': 1, 'bio-005': 1};
     final demoCorrect = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1};
     SharedPreferences.setMockInitialValues({
+      // Store frames show the app unlocked: a locked screen puts the free-tier
+      // line on the store art, which the store image rules forbid.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
@@ -117,7 +134,7 @@ void main() {
 
     Future<void> shot(String name) => expectLater(
           find.byType(MaterialApp),
-          matchesGoldenFile('screenshots/$_lang/$name.png'),
+          matchesGoldenFile('screenshots/$_lang$_surfaceDir/$name.png'),
         );
 
     Future<void> answered(List<Question> qs, String cat, bool right) async {
