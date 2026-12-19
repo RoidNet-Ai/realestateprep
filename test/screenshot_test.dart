@@ -67,7 +67,17 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(_bright),
+        // The app bar title style sets no font family, so in a test binding it
+        // resolves to the placeholder test font and paints each word as a solid
+        // block. On device it resolves to Roboto, so pin Roboto here.
+        theme: AppTheme.build(_bright).copyWith(
+          appBarTheme: AppTheme.build(_bright).appBarTheme.copyWith(
+            titleTextStyle:
+                AppTheme.build(_bright).appBarTheme.titleTextStyle?.copyWith(
+              fontFamily: 'Roboto',
+            ),
+          ),
+        ),
         locale: Locale(_lang),
         supportedLocales: const [Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
