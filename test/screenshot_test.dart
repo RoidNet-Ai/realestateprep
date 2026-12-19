@@ -254,8 +254,7 @@ void main() {
       await shot('02_quiz');
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
-      await _pumpScreen(tester, const StatsPage(), prefs);
-      await shot('05_stats');
+
       await _pumpScreen(tester, const PracticePage(), prefs);
       await shot('06_practice');
 
@@ -298,9 +297,11 @@ void main() {
       await backToTop();
       await shot('11_daily');
 
-      // Both home frames come from the same finished state, so the two
-      // totals and the pass estimate on them cannot disagree.
+      // Stats and both home frames come from the same finished state, so no
+      // two frames can show a different total for the same app.
       _bright = Brightness.light;
+      await _pumpScreen(tester, const StatsPage(), prefs);
+      await shot('05_stats');
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('01_home');
       _bright = Brightness.dark;
