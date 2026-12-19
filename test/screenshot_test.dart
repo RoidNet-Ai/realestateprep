@@ -141,8 +141,19 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1, 'bio-004': 1, 'gram-004': 1, 'math-004': 1, 'read-004': 1, 'voc-004': 1, 'ap-005': 1, 'bio-005': 1};
-    final demoCorrect = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1};
+    // Real question ids: every category prefix, six answered each, four of
+    // them right. Per-category accuracy on the stats screen comes from these,
+    // so invented prefixes leave the table at zero.
+    const prefixes = ['ca', 'lw', 'ma', 'ow', 'rs', 'td', 'vf'];
+    final demoAttempts = <String, int>{};
+    final demoCorrect = <String, int>{};
+    for (final p in prefixes) {
+      for (var i = 1; i <= 6; i++) {
+        final id = '$p-${i.toString().padLeft(3, '0')}';
+        demoAttempts[id] = 1;
+        if (i <= 4) demoCorrect[id] = 1;
+      }
+    }
     SharedPreferences.setMockInitialValues({
       // Store frames show the app unlocked: a locked screen puts the free-tier
       // line on the store art, which the store image rules forbid.
@@ -186,6 +197,14 @@ void main() {
       );
     }
 
+    // Answering scrolls the page so the explanation is visible, which pushes
+    // the stem off the top of the screen. Bring it back before the shot so the
+    // frame shows the whole question.
+    Future<void> backToTop() async {
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 900));
+      await tester.pumpAndSettle();
+    }
+
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
@@ -213,6 +232,7 @@ void main() {
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'ownership', false);
+      await backToTop();
       await shot('02_quiz');
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
@@ -233,6 +253,7 @@ void main() {
                   categoryId: 'law')),
           prefs);
       await answered(hq, 'law', true);
+      await backToTop();
       await shot('07_dark_quiz');
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('08_dark_home');
@@ -258,6 +279,7 @@ void main() {
                   categoryId: 'daily')),
           prefs);
       await answered(dq, 'daily', true);
+      await backToTop();
       await shot('11_daily');
     }
   });
