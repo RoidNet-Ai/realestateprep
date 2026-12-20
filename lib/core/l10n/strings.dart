@@ -283,6 +283,8 @@ class Strings {
       'plan_pro_lifetime': 'Lifetime',
       'plan_pro_yearly_discount': 'Yearly (special price)',
       'plan_pro_lifetime_discount': 'Lifetime (special price)',
+      'plan_pro_yearly_offer': 'Yearly (special price)',
+      'plan_pro_lifetime_offer': 'Lifetime (special price)',
       'planLifetimeNote': 'One payment, yours for good',
       'planRenewsWeekly': 'Renews every week until cancelled',
       'planRenewsMonthly': 'Renews every month until cancelled',
