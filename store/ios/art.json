@@ -1,0 +1,37 @@
+{
+  "name": {
+    "en": "House Tour: Real Estate Exam"
+  },
+  "tagline": {
+    "en": "Real estate exam practice, one category at a time"
+  },
+  "claims": {
+    "en": [
+      "588 questions",
+      "Seven categories",
+      "Mock exams"
+    ]
+  },
+  "langs": [
+    "en"
+  ],
+  "bg": [
+    "#0A5C44",
+    "#063B2E"
+  ],
+  "arc": "#C9A227",
+  "accent": "#E3B341",
+  "tagline_colour": "#DCEAE3",
+  "icon": "assets/icon/icon.png",
+  "fonts": {
+    "bold": {
+      "en": "test/fonts/Roboto-Bold.ttf"
+    },
+    "regular": {
+      "en": "test/fonts/Roboto-Regular.ttf"
+    }
+  },
+  "shot": {
+    "en": "store/screenshots/en/02.png"
+  }
+}
