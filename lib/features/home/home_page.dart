@@ -165,8 +165,12 @@ class _DealProgress extends StatelessWidget {
               borderRadius: BorderRadius.circular(5),
             ),
             const SizedBox(height: 8),
-            Text(context.tr('homeOfBank',
-                {'done': '${progress.answeredCount}', 'total': '$total'})),
+            Text(progress.answeredCount == 0
+                ? context.tr('homeOfBankNone')
+                : context.tr('homeOfBank', {
+                    'done': '${progress.answeredCount}',
+                    'total': '$total',
+                  })),
             const SizedBox(height: 6),
             _PassChance(progress: progress, total: total),
             const SizedBox(height: 8),
@@ -177,7 +181,8 @@ class _DealProgress extends StatelessWidget {
                   'done': '${progress.todayCount}',
                   'goal': '${progress.dailyGoal}'
                 })),
-                Text(context.tr('homeStreak', {'n': '${progress.streak}'})),
+                if (progress.streak > 0)
+                  Text(context.tr('homeStreak', {'n': '${progress.streak}'})),
               ],
             ),
           ],

@@ -82,6 +82,7 @@ class Strings {
       'homeGreeting': 'Welcome to your house tour',
       'homeReadiness': 'How close is closing day?',
       'homeOfBank': '{done} of {total} questions answered',
+      'homeOfBankNone': 'No questions answered yet',
       'homeContinue': 'Continue',
       'homeDailyGoal': 'Daily goal',
       'homeDailyProgress': '{done} / {goal} today',

@@ -368,7 +368,15 @@ String tileSubtitleFor({
   required int locked,
 }) {
   final parts = <String>[
-    tr('practiceTileSub', {'n': '$total', 'a': '$answered', 'm': '$missed'}),
+    // Before the first answer the tile has no done count and no missed count
+    // to state, and "0/84 done  ·  0 missed" is a count of nothing twice.
+    answered == 0
+        ? tr('questionsCount', {'n': '$total'})
+        : tr('practiceTileSub', {
+            'n': '$total',
+            'a': '$answered',
+            'm': '$missed',
+          }),
   ];
   if (!pro) {
     // "84 free of 84" is not a sentence: when nothing is locked the tile says
