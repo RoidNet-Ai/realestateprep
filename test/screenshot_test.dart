@@ -45,22 +45,75 @@ Future<void> _loadFonts() async {
 String _lang = 'en';
 Brightness _bright = Brightness.light;
 
+// Which surface to render. SHOT_SIZE=ipad draws the 12.9-inch iPad set;
+// anything else draws the 6.7-inch phone set. Both are physical pixel sizes
+// the App Store accepts.
+final bool _ipad = Platform.environment['SHOT_SIZE'] == 'ipad';
+final String _surfaceDir = _ipad ? '/ipad' : '';
+
+
+// The test binding's default font paints every glyph as a solid block, and a
+// style that names no font family resolves to it. On device those styles
+// resolve to Roboto, so give the whole tree one real family here: the text
+// theme covers inherited styles, the app bar title carries its own style, and
+// _expectRealFont below fails the run if anything still falls back.
+ButtonStyle? _familyButton(ButtonStyle? style) => style?.copyWith(
+      textStyle: WidgetStateProperty.resolveWith((states) {
+        final resolved = style.textStyle?.resolve(states) ?? const TextStyle();
+        return resolved.copyWith(fontFamily: 'Roboto');
+      }),
+    );
+
+ThemeData _storeTheme(Brightness brightness) {
+  final base = AppTheme.build(brightness);
+  return base.copyWith(
+    textTheme: base.textTheme.apply(fontFamily: 'Roboto'),
+    primaryTextTheme: base.primaryTextTheme.apply(fontFamily: 'Roboto'),
+    appBarTheme: base.appBarTheme.copyWith(
+      titleTextStyle:
+          base.appBarTheme.titleTextStyle?.copyWith(fontFamily: 'Roboto'),
+    ),
+    filledButtonTheme: FilledButtonThemeData(
+        style: _familyButton(base.filledButtonTheme.style)),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+        style: _familyButton(base.elevatedButtonTheme.style)),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+        style: _familyButton(base.outlinedButtonTheme.style)),
+    textButtonTheme:
+        TextButtonThemeData(style: _familyButton(base.textButtonTheme.style)),
+  );
+}
+
+void _expectRealFont(WidgetTester tester) {
+  for (final element in find.byType(Text).evaluate()) {
+    final widget = element.widget as Text;
+    final style = DefaultTextStyle.of(element).style.merge(widget.style);
+    expect(
+      style.fontFamily,
+      'Roboto',
+      reason: 'text "${widget.data ?? widget.textSpan?.toPlainText()}" '
+          'falls back to the test font, which draws solid blocks',
+    );
+  }
+}
+
 Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
   SharedPreferences prefs,
 ) async {
-  // Phone logical size (390x844 dp) at 3x so store-frame text reads
-  // like a real phone, not a tablet.
-  tester.view.physicalSize = const Size(1170, 2532);
-  tester.view.devicePixelRatio = 3.0;
+  // Phone: 390x844 dp at 3x (1170x2532). iPad: 1024x1366 dp at 2x
+  // (2048x2732). Both render store-frame text at a real device density.
+  tester.view.physicalSize =
+      _ipad ? const Size(2048, 2732) : const Size(1170, 2532);
+  tester.view.devicePixelRatio = _ipad ? 2.0 : 3.0;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     ProviderScope(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(_bright),
+        theme: _storeTheme(_bright),
         locale: Locale(_lang),
         supportedLocales: const [Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
@@ -68,8 +121,15 @@ Future<void> _pumpScreen(
       ),
     ),
   );
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 900)));
-  await tester.pumpAndSettle();
+  // The bank is parsed off the main isolate and the home counts come from
+  // FutureProviders, so a single wait is not enough: pump a few async cycles
+  // until those futures have completed, otherwise the frames show
+  // "0 of 0 questions".
+  for (var i = 0; i < 12; i++) {
+    await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 300)));
+    await tester.pumpAndSettle();
+  }
   await tester.pump(const Duration(milliseconds: 100));
 }
 
@@ -81,9 +141,23 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    final demoAttempts = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1, 'bio-004': 1, 'gram-004': 1, 'math-004': 1, 'read-004': 1, 'voc-004': 1, 'ap-005': 1, 'bio-005': 1};
-    final demoCorrect = <String, int>{'ap-001': 1, 'bio-001': 1, 'gram-001': 1, 'math-001': 1, 'read-001': 1, 'voc-001': 1, 'ap-002': 1, 'bio-002': 1, 'gram-002': 1, 'math-002': 1, 'read-002': 1, 'voc-002': 1, 'ap-003': 1, 'bio-003': 1, 'gram-003': 1, 'math-003': 1, 'read-003': 1, 'voc-003': 1, 'ap-004': 1};
+    // Real question ids: every category prefix, six answered each, four of
+    // them right. Per-category accuracy on the stats screen comes from these,
+    // so invented prefixes leave the table at zero.
+    const prefixes = ['ca', 'lw', 'ma', 'ow', 'rs', 'td', 'vf'];
+    final demoAttempts = <String, int>{};
+    final demoCorrect = <String, int>{};
+    for (final p in prefixes) {
+      for (var i = 1; i <= 6; i++) {
+        final id = '$p-${i.toString().padLeft(3, '0')}';
+        demoAttempts[id] = 1;
+        if (i <= 4) demoCorrect[id] = 1;
+      }
+    }
     SharedPreferences.setMockInitialValues({
+      // Store frames show the app unlocked: a locked screen puts the free-tier
+      // line on the store art, which the store image rules forbid.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
@@ -115,10 +189,34 @@ void main() {
     final general = (await tester.runAsync(() => repo.questionsFor('ownership')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('law')))!;
 
-    Future<void> shot(String name) => expectLater(
-          find.byType(MaterialApp),
-          matchesGoldenFile('screenshots/$_lang/$name.png'),
-        );
+    Future<void> shot(String name) async {
+      _expectRealFont(tester);
+      await expectLater(
+        find.byType(MaterialApp),
+        matchesGoldenFile('screenshots/$_lang$_surfaceDir/$name.png'),
+      );
+    }
+
+    // Answering scrolls the page so the explanation is visible, which pushes
+    // the stem off the top of the screen. Bring it back before the shot so the
+    // frame shows the whole question.
+    Future<void> backToTop() async {
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 900));
+      await tester.pumpAndSettle();
+    }
+
+    // The frame promises the source behind the answer, so scroll until the
+    // source line is inside the frame, not below the fold.
+    Future<void> showSource() async {
+      final source = find.textContaining('Source');
+      if (source.evaluate().isEmpty) return;
+      await tester.scrollUntilVisible(
+        source.first,
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.pumpAndSettle();
+    }
 
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
@@ -135,10 +233,15 @@ void main() {
     for (final lang in ['en']) {
       _lang = lang;
       _bright = Brightness.light;
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('01_home');
 
-      final qs = general.take(5).toList();
+      // A short stem and a short explanation, so the frame can hold the
+      // question, the explanation and its source line at once. The frame
+      // claims "every answer explained, with the source behind it", so the
+      // source line has to be inside it.
+      final shortQs = general
+          .where((q) => q.explanation.length <= 110 && q.question.length <= 95)
+          .toList();
+      final qs = (shortQs.length >= 5 ? shortQs : general).take(5).toList();
       final quiz = QuizConfig(
         title: Strings.debugTable[lang]!['cat_ownership']!,
         questions: qs,
@@ -147,11 +250,11 @@ void main() {
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'ownership', false);
+      await showSource();
       await shot('02_quiz');
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
-      await _pumpScreen(tester, const StatsPage(), prefs);
-      await shot('05_stats');
+
       await _pumpScreen(tester, const PracticePage(), prefs);
       await shot('06_practice');
 
@@ -167,9 +270,8 @@ void main() {
                   categoryId: 'law')),
           prefs);
       await answered(hq, 'law', true);
+      await backToTop();
       await shot('07_dark_quiz');
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('08_dark_home');
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const SearchPage(), prefs);
@@ -192,7 +294,19 @@ void main() {
                   categoryId: 'daily')),
           prefs);
       await answered(dq, 'daily', true);
+      await backToTop();
       await shot('11_daily');
+
+      // Stats and both home frames come from the same finished state, so no
+      // two frames can show a different total for the same app.
+      _bright = Brightness.light;
+      await _pumpScreen(tester, const StatsPage(), prefs);
+      await shot('05_stats');
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('01_home');
+      _bright = Brightness.dark;
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('08_dark_home');
     }
   });
 }
