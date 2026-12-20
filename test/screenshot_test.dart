@@ -141,19 +141,33 @@ void main() {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
     final today = DateTime.now().toIso8601String().substring(0, 10);
-    // Real question ids: every category prefix, six answered each, four of
-    // them right. Per-category accuracy on the stats screen comes from these,
-    // so invented prefixes leave the table at zero.
+    // Real question ids: every category prefix, seven answered each, six of
+    // them right, and one more answered wrong. Per-category accuracy on the
+    // stats screen comes from these, so invented prefixes leave the table at
+    // zero.
+    //
+    // 50 answered and 42 right is not a round number by choice: the exam result
+    // below says 42 of 50, and the app writes an attempt for every question an
+    // exam asked before it writes the result. A result with no attempts behind
+    // it is a state no user can be in, and a result whose numbers disagree with
+    // the attempts is a stats table that cannot add up.
     const prefixes = ['ca', 'lw', 'ma', 'ow', 'rs', 'td', 'vf'];
     final demoAttempts = <String, int>{};
     final demoCorrect = <String, int>{};
+    final demoMissed = <String, int>{};
     for (final p in prefixes) {
-      for (var i = 1; i <= 6; i++) {
+      for (var i = 1; i <= 7; i++) {
         final id = '$p-${i.toString().padLeft(3, '0')}';
         demoAttempts[id] = 1;
-        if (i <= 4) demoCorrect[id] = 1;
+        if (i <= 6) {
+          demoCorrect[id] = 1;
+        } else {
+          demoMissed[id] = 0;
+        }
       }
     }
+    demoAttempts['td-008'] = 1; // the fiftieth answer, also wrong
+    demoMissed['td-008'] = 0;
     SharedPreferences.setMockInitialValues({
       // Store frames show the app unlocked: a locked screen puts the free-tier
       // line on the store art, which the store image rules forbid.
@@ -161,7 +175,7 @@ void main() {
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
-        'missedStreak': {'gram-005': 0, 'math-005': 0},
+        'missedStreak': demoMissed,
         'bookmarks': <String>[],
         'exams': <dynamic>[
           {
