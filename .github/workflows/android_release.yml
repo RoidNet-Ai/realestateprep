@@ -1,13 +1,18 @@
-name: Android release APK + Telegram
+name: Android release (APK/AAB)
 on:
   workflow_dispatch:
     inputs:
-      send_telegram:
-        description: Send APK to Telegram Apks group and delete old ones
-        type: boolean
-        default: true
-permissions:
-  contents: write
+      version_name: {required: true, default: '1.0.0'}
+      version_code: {required: true, default: '1'}
+      build_type:
+        required: true
+        default: 'aab'
+        type: choice
+        options: [apk, aab, both]
+concurrency:
+  group: android-release-${{ github.ref }}
+  cancel-in-progress: false
+permissions: {contents: write}
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -15,57 +20,47 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
+        with: {distribution: temurin, java-version: '17'}
       - uses: subosito/flutter-action@v2
-        with:
-          channel: stable
-          cache: true
-      - name: Prepare signing from CI secrets
+        with: {channel: stable, cache: true}
+      - name: Prepare release signing (required, no debug fallback)
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_STORE_PASSWORD: ${{ secrets.KEYSTORE_STORE_PASSWORD }}
           KEYSTORE_KEY_PASSWORD: ${{ secrets.KEYSTORE_KEY_PASSWORD }}
           KEYSTORE_KEY_ALIAS: ${{ secrets.KEYSTORE_KEY_ALIAS }}
         run: |
-          if [ -n "$KEYSTORE_BASE64" ]; then
-            echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-key.jks
-            KEY_PASS="$KEYSTORE_KEY_PASSWORD"
-            if [ -z "$KEY_PASS" ]; then KEY_PASS="$KEYSTORE_STORE_PASSWORD"; fi
-            {
-              echo "storePassword=$KEYSTORE_STORE_PASSWORD"
-              echo "keyPassword=$KEY_PASS"
-              echo "keyAlias=$KEYSTORE_KEY_ALIAS"
-              echo "storeFile=upload-key.jks"
-            } > android/key.properties
-            echo "SIGNING release keystore from secrets"
-          else
-            echo "SIGNING debug fallback (no keystore secret)"
-          fi
+          test -n "$KEYSTORE_BASE64" || { echo "KEYSTORE_BASE64 secret does not reach this repo"; exit 1; }
+          echo "$KEYSTORE_BASE64" | base64 --decode > android/app/upload-key.jks
+          KEY_PASS="$KEYSTORE_KEY_PASSWORD"
+          if [ -z "$KEY_PASS" ]; then KEY_PASS="$KEYSTORE_STORE_PASSWORD"; fi
+          {
+            echo "storePassword=$KEYSTORE_STORE_PASSWORD"
+            echo "keyPassword=$KEY_PASS"
+            echo "keyAlias=$KEYSTORE_KEY_ALIAS"
+            echo "storeFile=upload-key.jks"
+          } > android/key.properties
+          echo "release signing configured"
+      - name: Set version
+        run: sed -i "s/^version: .*/version: ${{ inputs.version_name }}+${{ inputs.version_code }}/" pubspec.yaml
       - run: flutter pub get
-      - name: Build release APK (arm64)
+      - name: Build
         env:
           RC_ANDROID_KEY: ${{ secrets.RC_ANDROID_KEY }}
-        run: flutter build apk --release --target-platform android-arm64 --dart-define=RC_ANDROID_KEY="$RC_ANDROID_KEY"
-      - name: Name and upload artifact
         run: |
-          VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}')
-          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          cp build/app/outputs/flutter-apk/app-release.apk "realestateprep-v${VERSION}.apk"
-          ls -la "realestateprep-v${VERSION}.apk"
-      - uses: actions/upload-artifact@v4
+          DEFINES="--dart-define=RC_ANDROID_KEY=$RC_ANDROID_KEY"
+          if [ "${{ inputs.build_type }}" = "apk" ] || [ "${{ inputs.build_type }}" = "both" ]; then
+            flutter build apk --release --target-platform android-arm64 $DEFINES
+          fi
+          if [ "${{ inputs.build_type }}" = "aab" ] || [ "${{ inputs.build_type }}" = "both" ]; then
+            flutter build appbundle --release $DEFINES
+          fi
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
         with:
-          name: realestateprep-apk
-          path: realestateprep-v*.apk
-          if-no-files-found: error
-      - name: Send to Telegram and delete old APKs of this app
-        if: ${{ inputs.send_telegram }}
-        env:
-          TELEGRAM_API_ID: ${{ secrets.TELEGRAM_API_ID }}
-          TELEGRAM_API_HASH: ${{ secrets.TELEGRAM_API_HASH }}
-          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: |
-          pip install --quiet telethon
-          python3 .github/scripts/send_apk_telegram.py "realestateprep-v${VERSION}.apk" "🚀 realestateprep v${VERSION} — 588 questions (211 free), English only, clear top bar, tap answer = instant result + explanation. House tour identity. For Muhammad test."
+          tag_name: "v${{ inputs.version_name }}-${{ inputs.version_code }}"
+          name: "Release v${{ inputs.version_name }} (Build ${{ inputs.version_code }})"
+          files: |
+            build/app/outputs/bundle/release/*.aab
+            build/app/outputs/flutter-apk/*.apk
+          fail_on_unmatched_files: false
