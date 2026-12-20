@@ -31,7 +31,6 @@
       "en": "test/fonts/Roboto-Regular.ttf"
     }
   },
-  "shot": {
-    "en": "store/screenshots/en/02.png"
-  }
+  "captures": {},
+  "capture_note": "English only by owner exception. store/screenshots/en holds composed frames and frame 02 still shows 294 questions from the pre-doubling build."
 }
