@@ -57,4 +57,30 @@ void main() {
     expect(proguard.contains('androidx.work'), isTrue);
     expect(proguard.contains('androidx.room'), isTrue);
   });
+
+  test('Apple discount ids are the clean offer ids, Play keeps discount', () {
+    final billing = File('lib/core/billing/billing.dart').readAsStringSync();
+    // iOS branch must use the offer ids; the burned Apple discount
+    // records must never be the iOS path again.
+    expect(billing.contains("'pro_yearly_offer'"), isTrue);
+    expect(billing.contains("'pro_lifetime_offer'"), isTrue);
+    expect(
+      billing.contains(
+          "_isIos ? 'pro_yearly_offer' : 'pro_yearly_discount'"),
+      isTrue,
+    );
+    expect(
+      billing.contains(
+          "_isIos ? 'pro_lifetime_offer' : 'pro_lifetime_discount'"),
+      isTrue,
+    );
+    expect(billing.contains('TargetPlatform.iOS'), isTrue);
+    // No other lib file may hardcode the burned ids.
+    for (final f in libFiles) {
+      if (f.path.endsWith('billing.dart')) continue;
+      final text = f.readAsStringSync();
+      expect(text.contains('pro_yearly_discount'), isFalse, reason: f.path);
+      expect(text.contains('pro_lifetime_discount'), isFalse, reason: f.path);
+    }
+  });
 }
