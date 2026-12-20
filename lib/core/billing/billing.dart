@@ -32,18 +32,29 @@ class BillingConfig {
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
-  static const String discountYearly = 'pro_yearly_discount';
-  static const String discountLifetime = 'pro_lifetime_discount';
 
-  /// Discount ids first: pro_yearly_discount contains pro_yearly.
-  static const List<String> allIds = [
-    discountYearly,
-    discountLifetime,
-    weekly,
-    monthly,
-    yearly,
-    lifetime,
-  ];
+  /// Discount ids differ by store. The Apple records for
+  /// pro_yearly_discount / pro_lifetime_discount are burned empty
+  /// V1-only records that can neither be completed nor recreated, so
+  /// iOS uses the clean pro_yearly_offer / pro_lifetime_offer ids.
+  /// Google Play keeps its working discount ids unchanged.
+  static bool get _isIos =>
+      !kIsWeb && defaultTargetPlatform == TargetPlatform.iOS;
+  static String get discountYearly =>
+      _isIos ? 'pro_yearly_offer' : 'pro_yearly_discount';
+  static String get discountLifetime =>
+      _isIos ? 'pro_lifetime_offer' : 'pro_lifetime_discount';
+
+  /// Discount ids first: pro_yearly_offer and pro_yearly_discount
+  /// both contain pro_yearly.
+  static List<String> get allIds => [
+        discountYearly,
+        discountLifetime,
+        weekly,
+        monthly,
+        yearly,
+        lifetime,
+      ];
 }
 
 class BillingState {
