@@ -119,21 +119,8 @@ class _PracticeTile extends ConsumerWidget {
           FacadeArt(variant: index, height: 72),
           ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
-        subtitle: Text(
-          context.tr('practiceTileSub', {
-                'n': '${questions.length}',
-                'a': '$answered',
-                'm': '${missed.length}',
-              }) +
-              '  ·  ' +
-              context.tr('freeOfTotal', {
-                'free': '${gate.unlockedCount(category.id)}',
-                'total': '${questions.length}',
-              }) +
-              (locked > 0
-                  ? '  ·  ${context.tr('lockedCount', {'locked': '$locked'})}'
-                  : ''),
-        ),
+        subtitle: Text(_tileSubtitle(context, gate, category.id,
+            total: questions.length, answered: answered, missed: missed.length)),
         childrenPadding: const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
           Row(
@@ -367,3 +354,38 @@ class _SmartModes extends ConsumerWidget {
     );
   }
 }
+
+/// The tile's second line. The free/locked pair describes the free tier, so it
+/// is printed only when there is one: for a Pro reader every door is open, and
+/// "84 free of 84" is a sentence about a tier they are not on.
+String tileSubtitleFor({
+  required String Function(String, [Map<String, String>]) tr,
+  required bool pro,
+  required int total,
+  required int answered,
+  required int missed,
+  required int unlocked,
+  required int locked,
+}) {
+  final parts = <String>[
+    tr('practiceTileSub', {'n': '$total', 'a': '$answered', 'm': '$missed'}),
+  ];
+  if (!pro) {
+    parts.add(tr('freeOfTotal', {'free': '$unlocked', 'total': '$total'}));
+    if (locked > 0) parts.add(tr('lockedCount', {'locked': '$locked'}));
+  }
+  return parts.join('  ·  ');
+}
+
+String _tileSubtitle(
+        BuildContext context, FreeTierGate gate, String categoryId,
+        {required int total, required int answered, required int missed}) =>
+    tileSubtitleFor(
+      tr: context.tr,
+      pro: gate.pro,
+      total: total,
+      answered: answered,
+      missed: missed,
+      unlocked: gate.unlockedCount(categoryId),
+      locked: gate.lockedCount(categoryId),
+    );

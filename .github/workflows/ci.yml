@@ -20,4 +20,4 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test test/free_tier_test.dart test/owner_rules_guard_test.dart test/bank_test.dart test/strings_test.dart test/copy_consistency_test.dart test/longest_bias_test.dart test/category_titles_test.dart test/template_leftover_test.dart test/no_adfree_claims_test.dart
+      - run: flutter test test/free_tier_test.dart test/owner_rules_guard_test.dart test/bank_test.dart test/strings_test.dart test/copy_consistency_test.dart test/longest_bias_test.dart test/category_titles_test.dart test/template_leftover_test.dart test/no_adfree_claims_test.dart test/practice_tile_subtitle_test.dart
