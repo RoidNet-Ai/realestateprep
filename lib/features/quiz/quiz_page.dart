@@ -448,11 +448,33 @@ class _ExplanationCard extends StatelessWidget {
             ExplanationText(question,
                 style: Theme.of(context).textTheme.bodyMedium),
             const SizedBox(height: 10),
-            Chip(
-              avatar: const Icon(Icons.menu_book_outlined, size: 16),
-              label: Text(
-                '${context.tr('sourceLabel')}: ${question.source}',
-                style: Theme.of(context).textTheme.labelSmall,
+            // The source is a citation, not a tag: it runs to a URL and a
+            // fetch date, and a Chip clips it to one line. It gets its own row
+            // and wraps.
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+              decoration: BoxDecoration(
+                color: Theme.of(context)
+                    .colorScheme
+                    .surfaceContainerHighest
+                    .withValues(alpha: 0.45),
+                borderRadius: BorderRadius.circular(10),
+              ),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.menu_book_outlined,
+                      size: 16,
+                      color: Theme.of(context).colorScheme.onSurfaceVariant),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      '${context.tr('sourceLabel')}: ${question.source}',
+                      style: Theme.of(context).textTheme.labelSmall,
+                    ),
+                  ),
+                ],
               ),
             ),
           ],

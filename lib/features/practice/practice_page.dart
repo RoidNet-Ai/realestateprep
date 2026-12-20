@@ -371,7 +371,12 @@ String tileSubtitleFor({
     tr('practiceTileSub', {'n': '$total', 'a': '$answered', 'm': '$missed'}),
   ];
   if (!pro) {
-    parts.add(tr('freeOfTotal', {'free': '$unlocked', 'total': '$total'}));
+    // "84 free of 84" is not a sentence: when nothing is locked the tile says
+    // so in words, and the counted form is kept for the partial case where the
+    // two numbers differ and both matter.
+    parts.add(unlocked >= total
+        ? tr('allFree', {'total': '$total'})
+        : tr('freeOfTotal', {'free': '$unlocked', 'total': '$total'}));
     if (locked > 0) parts.add(tr('lockedCount', {'locked': '$locked'}));
   }
   return parts.join('  ·  ');
