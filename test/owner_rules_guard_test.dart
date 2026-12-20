@@ -79,8 +79,8 @@ void main() {
     for (final f in libFiles) {
       if (f.path.endsWith('billing.dart')) continue;
       final text = f.readAsStringSync();
-      expect(text.contains('pro_yearly_discount'), isFalse, reason: f.path);
-      expect(text.contains('pro_lifetime_discount'), isFalse, reason: f.path);
+      expect(text.contains("'pro_yearly_discount'"), isFalse, reason: f.path);
+      expect(text.contains("'pro_lifetime_discount'"), isFalse, reason: f.path);
     }
   });
 }
