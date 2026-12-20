@@ -36,13 +36,22 @@ Future<void> _loadFonts() async {
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
     ..addFont(b('test/fonts/Roboto-Bold.ttf'));
   await roboto.load();
-  final icons = File(
-      '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
-  if (icons.existsSync()) {
-    final l = FontLoader('MaterialIcons')
-      ..addFont(Future.value(icons.readAsBytesSync().buffer.asByteData()));
-    await l.load();
+  // The icon glyphs live in the engine's own Material font, which a widget
+  // test does not load for you: without this every icon renders as an empty
+  // box and the frames misrepresent the screens. The path comes from the SDK
+  // that is running the test, and a missing font is fatal rather than skipped:
+  // a capture that quietly renders empty icons still passes, so skipping here
+  // would bake empty boxes into the goldens and call it a fix.
+  final root = Platform.environment['FLUTTER_ROOT'];
+  final icons = root == null
+      ? null
+      : File('$root/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
+  if (icons == null || !icons.existsSync()) {
+    throw StateError('MaterialIcons font not found under FLUTTER_ROOT: $root');
   }
+  final l = FontLoader('MaterialIcons')
+    ..addFont(Future.value(icons.readAsBytesSync().buffer.asByteData()));
+  await l.load();
 }
 
 String _lang = 'en';
