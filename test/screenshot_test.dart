@@ -42,6 +42,30 @@ Future<void> _loadFonts() async {
   }
 }
 
+/// The theme leaves fontFamily unset in a few const TextStyles (the app bar
+/// title among them). A device resolves those to the platform font; the test
+/// engine has no platform font and draws them as solid blocks. Pin them to the
+/// Roboto face the harness loads so a golden matches what a phone shows.
+ThemeData _theme(Brightness brightness) {
+  final t = AppTheme.build(brightness);
+  return t.copyWith(
+    appBarTheme: t.appBarTheme.copyWith(
+      titleTextStyle:
+          t.appBarTheme.titleTextStyle?.copyWith(fontFamily: 'Roboto'),
+    ),
+    navigationBarTheme: t.navigationBarTheme.copyWith(
+      labelTextStyle: WidgetStatePropertyAll(
+        TextStyle(
+          fontFamily: 'Roboto',
+          fontSize: 12,
+          fontWeight: FontWeight.bold,
+          color: t.colorScheme.onSurface,
+        ),
+      ),
+    ),
+  );
+}
+
 String _lang = 'en';
 Brightness _bright = Brightness.light;
 
@@ -60,7 +84,7 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(_bright),
+        theme: _theme(_bright),
         locale: Locale(_lang),
         supportedLocales: const [Locale('en')],
         localizationsDelegates: GlobalMaterialLocalizations.delegates,

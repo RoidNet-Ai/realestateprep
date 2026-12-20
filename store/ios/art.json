@@ -31,6 +31,11 @@
       "en": "test/fonts/Roboto-Regular.ttf"
     }
   },
-  "captures": {},
-  "capture_note": "English only by owner exception. No usable raw capture: store/screenshots/en holds composed frames (frame 02 still shows 294 questions from the pre-doubling build) and test/screenshots/en is a test fixture (124 questions, 18 per category), not the live bank of 588."
+  "captures": {
+    "en": {
+      "path": "store/ios/captures/en.png",
+      "raw": true
+    }
+  },
+  "capture_note": "English only by owner exception. The capture is the app's own quiz screen, rendered from the current build by test/screenshot_test.dart (1170x2532, no bezel, no headline); it shows a revealed answer and an explanation, with no free share or price anywhere in it."
 }
