@@ -1,0 +1,36 @@
+{
+  "name": {
+    "en": "House Tour: Real Estate Exam"
+  },
+  "tagline": {
+    "en": "Real estate exam practice, one category at a time"
+  },
+  "claims": {
+    "en": [
+      "588 questions",
+      "Seven categories",
+      "Mock exams"
+    ]
+  },
+  "langs": [
+    "en"
+  ],
+  "bg": [
+    "#0A5C44",
+    "#063B2E"
+  ],
+  "arc": "#C9A227",
+  "accent": "#E3B341",
+  "tagline_colour": "#DCEAE3",
+  "icon": "assets/icon/icon.png",
+  "fonts": {
+    "bold": {
+      "en": "test/fonts/Roboto-Bold.ttf"
+    },
+    "regular": {
+      "en": "test/fonts/Roboto-Regular.ttf"
+    }
+  },
+  "captures": {},
+  "capture_note": "English only by owner exception. store/screenshots/en holds composed frames and frame 02 still shows 294 questions from the pre-doubling build."
+}
