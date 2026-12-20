@@ -7,6 +7,11 @@ on:
       - 'lib/**'
       - 'test/screenshot_test.dart'
       - 'test/fonts/**'
+      # The committed frames are what the verify jobs compare, so a change to
+      # them is a change this workflow has to run on. Without this line a
+      # frames-only commit is invisible to the job that checks frames, and a
+      # re-baseline looks unverified until someone dispatches it by hand.
+      - 'test/screenshots/**'
       - '.github/workflows/screenshots.yml'
 permissions:
   contents: read
