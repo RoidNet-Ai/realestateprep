@@ -17,17 +17,20 @@ Goldens land in `test/screenshots/<lang>/` (phone, 1170x2532 at 3x) and
 `flutter test` sets `FLUTTER_ROOT` itself. A run outside `flutter test`, or
 with a moved SDK, leaves it unset.
 
-## Where it fails silently
+## Where it used to fail silently
 
-The icon load is wrapped in `if (icons.existsSync())`. When the path is wrong
-nothing is reported: the run stays green and every icon in the frames is a
-solid box. That is a skip pretending to be a load, and it is the one part of
-this file that can fail without saying so.
+Until 2026-12-20 the icon load was wrapped in `if (icons.existsSync())`. When
+the path was wrong nothing was reported: the run stayed green and every icon in
+the frames was a solid box. That is a skip pretending to be a load.
+
+The guard is gone, dropped in the commit that re-shot the five frames after the
+citation row changed. A missing font now throws
+`StateError('MaterialIcons font not found under FLUTTER_ROOT: ...')`, and the
+path comes from the `FLUTTER_ROOT` of the SDK running the test rather than one
+machine's `/tmp`. A frame set that cannot draw its icons should not be green,
+and now it cannot be.
 
 If frames ever look right in text and wrong in icons, check that path first.
-The fix, if someone owns this file, is to drop the guard and let a missing
-font fail the run - a frame set that cannot draw its icons should not be
-green.
 
 ## What it does check
 
