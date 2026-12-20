@@ -37,10 +37,10 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     BillingConfig.lifetime,
   ];
 
-  static const _discountOrder = [
-    BillingConfig.discountYearly,
-    BillingConfig.discountLifetime,
-  ];
+  static List<String> get _discountOrder => [
+        BillingConfig.discountYearly,
+        BillingConfig.discountLifetime,
+      ];
 
   List<String> get _visibleOrder =>
       widget.args.welcome ? _discountOrder : _order;

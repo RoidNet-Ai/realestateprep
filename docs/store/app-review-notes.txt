@@ -13,8 +13,8 @@ Paid content: Pro unlocks all 588 questions, unlimited mock exams,
 weak-area drills, and removes all ads.
 Products (all unlock the same "pro" entitlement):
 - pro_weekly $3.99/week, pro_monthly $8.99/month,
-  pro_yearly $34.99/year, pro_yearly_discount $24.99/year,
-  pro_lifetime $49.99 one-time, pro_lifetime_discount $39.99 one-time.
+  pro_yearly $34.99/year, pro_yearly_offer $24.99/year (Apple; Google Play id pro_yearly_discount),
+  pro_lifetime $49.99 one-time, pro_lifetime_offer $39.99 one-time (Apple; Google Play id pro_lifetime_discount).
 External services: RevenueCat (purchases), Google AdMob (ads, UMP
 consent, ATT on iOS), no backend, no user data collected by us.
 Regional differences: none; content is the national portion, state law
