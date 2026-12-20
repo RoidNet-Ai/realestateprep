@@ -20,4 +20,11 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter analyze --no-fatal-infos
-      - run: flutter test test/free_tier_test.dart test/owner_rules_guard_test.dart test/bank_test.dart test/strings_test.dart test/copy_consistency_test.dart test/longest_bias_test.dart test/category_titles_test.dart test/template_leftover_test.dart test/no_adfree_claims_test.dart test/practice_tile_subtitle_test.dart
+      # The whole directory, not a list of ten files: a named list stops
+      # covering every test added after it was written.
+      #
+      # test/screenshot_test.dart is excluded because it is a capture, not a
+      # check - it writes the store frames and needs STORE_SHOTS and
+      # --update-goldens, and it runs in screenshots.yml where those exist.
+      # Running it here would compare this job against art this job never made.
+      - run: flutter test test/ --exclude-tags screenshots
