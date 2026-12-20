@@ -169,9 +169,13 @@ void main() {
     demoAttempts['td-008'] = 1; // the fiftieth answer, also wrong
     demoMissed['td-008'] = 0;
     SharedPreferences.setMockInitialValues({
-      // Store frames show the app unlocked: a locked screen puts the free-tier
-      // line on the store art, which the store image rules forbid.
-      'pro_cached': true,
+      // Store frames show the app a reader will actually see: the free tier,
+      // as it is before they have bought anything. The one thing a store set
+      // must not do is promise a screen the buyer cannot reach without paying.
+      // If the free tier looks thin in the art, the fix is a richer free tier
+      // or a line that says plainly what is behind the upgrade - not a photo of
+      // the upgrade.
+      'pro_cached': false,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
