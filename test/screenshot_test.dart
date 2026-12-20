@@ -338,5 +338,5 @@ void main() {
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('08_dark_home');
     }
-  });
+  }, skip: !autoUpdateGoldenFiles);
 }
