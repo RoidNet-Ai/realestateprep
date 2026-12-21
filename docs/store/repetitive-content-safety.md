@@ -41,7 +41,7 @@ carry the same disclaimer plus a Distinctness (Guideline 4.3) section.
   license", "294 questions - 7 rooms - 35% free". STALE as of 2026-12-19: the
   bank is 588 and the free share is not stated on store assets at all (2.3.7).
   Regenerate before submission.
-- Screenshots store/screenshots/en/01.png to 06.png, 1080x1920, real
+- Screenshots store/screenshots/en/01.png to 06.png, 1290x2796 (App Store), and fastlane/metadata/android/en-US/images/phoneScreenshots/01.png to 06.png, 1080x1920 (Play), real
   release screens in emerald/gold frames with house-tour headlines
   ("Get the keys to your license", "Your house tour to exam day",
   "7 rooms, one for each section", "Every room has questions / 588 questions
