@@ -158,7 +158,7 @@ class Strings {
       // Exam
       'examTitle': 'Exam simulator',
       'examSubtitle':
-          'Timed, no feedback until the end. Passing score: {pct}%, like the real thing.',
+          'Timed, no feedback until the end. Passing score: {pct}%, the common standard.',
       'examQuestions': '{n} questions',
       'examMinutes': '~{n} min',
       'examStart': 'Start exam',
