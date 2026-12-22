@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import '../../core/ui/category_icons.dart';
 
 import '../../core/ads/native_ad_tile.dart';
 import '../../core/ads/rewarded_ad.dart';
@@ -336,6 +337,9 @@ class _RoomCard extends ConsumerWidget {
                 children: [
                   Row(
                     children: [
+                      Icon(categoryIcon(category.icon),
+                          size: 20, color: AppColors.emerald),
+                      const SizedBox(width: 8),
                       Expanded(
                         child: Text(
                           context.cat(category.id, category.title),
