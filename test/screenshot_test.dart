@@ -271,7 +271,20 @@ void main() {
       final shortQs = general
           .where((q) => q.explanation.length <= 110 && q.question.length <= 95)
           .toList();
-      final qs = (shortQs.length >= 5 ? shortQs : general).take(5).toList();
+      // Twenty questions, like the exam mode's Ownership set the frame shows
+      // beside it, and the first one short so the stem, the options and the
+      // explanation all fit above the sticky bar.
+      // Twenty questions in bank order, like the exam mode's Ownership set the
+      // frame shows beside it. Bank order matters: a reordered list can reach a
+      // question the free tier has not opened, and the page then sends the user
+      // to the paywall instead of rendering.
+      final first20 = general.take(20).toList();
+      final lead = first20.reduce((a, b) =>
+          (a.question.length + a.explanation.length) <=
+                  (b.question.length + b.explanation.length)
+              ? a
+              : b);
+      final qs = [lead, ...first20.where((q) => !identical(q, lead))];
       final quiz = QuizConfig(
         title: Strings.debugTable[lang]!['cat_ownership']!,
         questions: qs,
@@ -280,9 +293,20 @@ void main() {
       );
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'ownership', false);
-      await showSource();
+      // The explanation ends above the sticky bar and the source card sits
+      // entirely behind it, so the frame shows a clean edge instead of a line of
+      // glyphs sliced by the button.
+      await backToTop();
+      // A short nudge so the source card sits entirely behind the sticky bar:
+      // the explanation ends cleanly instead of a line of glyphs being sliced.
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -72));
+      await tester.pumpAndSettle();
       await shot('02_quiz');
       await _pumpScreen(tester, const ExamPage(), prefs);
+      // Move the mode list by a few pixels so its cut lands in the gap between
+      // two rows rather than through the last row's text.
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, -62));
+      await tester.pumpAndSettle();
       await shot('04_exam');
 
       await _pumpScreen(tester, const PracticePage(), prefs);
