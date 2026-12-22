@@ -19,3 +19,12 @@ was changed in this repo.
 
 The shape to copy is the quitvaping set (branch `art/search-3840x2560`,
 `fastlane/screenshots/<locale>/designed/`).
+
+## The numbers on the stats screen
+
+The search-results frame shows "52/588 answered" and seven category percentages.
+A reader who multiplies a percentage by a room's question count gets one more
+than 52 and concludes the screen is broken. It is not: 52 counts distinct
+questions answered (50 seeded attempts plus the two the capture answers), while
+each category figure is accuracy - correct over attempted - not coverage of the
+room. 7 of 9 is 78, 6 of 7 is 86, 7 of 8 is 88, 6 of 8 is 75.
