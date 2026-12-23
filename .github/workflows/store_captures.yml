@@ -74,6 +74,9 @@ jobs:
           script: |
             SIZES="1290x2796:480" python3 tool/store_shots.py /tmp/capture.apk
             # Release build, same define: its bars must still be there.
+            # The profile and release builds are signed differently, so the
+            # package has to go before the proof can be installed over it.
+            adb uninstall com.roidnet.realestateprep || true
             adb install -r /tmp/release-proof.apk
             adb shell am force-stop com.roidnet.realestateprep
             adb shell monkey -p com.roidnet.realestateprep -c android.intent.category.LAUNCHER 1

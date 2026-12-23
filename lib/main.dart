@@ -23,6 +23,10 @@ Future<void> main() async {
   // and compiled out of release builds, so a shipped app behaves exactly as if
   // this were absent.
   if (!kReleaseMode && const bool.fromEnvironment('CAPTURE_BARS')) {
+    // edgeToEdge first: without it the Flutter view is laid out below the
+    // status bar inset, and hiding the bar leaves that inset black at the top
+    // of the frame (149px at this density in the first profile run).
+    await SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
     await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
   }
 
