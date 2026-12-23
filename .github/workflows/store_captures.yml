@@ -68,7 +68,10 @@ jobs:
           api-level: 34
           target: google_apis
           arch: x86_64
-          profile: pixel_6
+          # No display cutout: the app lays itself out below the cutout inset and
+          # that inset is black once the bars are hidden, which is what put a
+          # 149px band across the top of every frame on pixel_6.
+          profile: pixel_2
           disable-animations: true
           emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect
           script: |
