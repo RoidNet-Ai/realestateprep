@@ -109,6 +109,17 @@ class AppTheme {
           ),
         ),
       ),
+      // Tabs that sit in an app bar inherit the scheme's primary colour, which is
+      // the app bar's own colour: the selected label disappeared into the bar and
+      // the unselected one was nearly black on emerald. Selected is the light
+      // gold the design already uses for emphasis, unselected a legible muted
+      // ivory, and both read on the emerald bar.
+      tabBarTheme: TabBarThemeData(
+        labelColor: AppColors.goldBright,
+        unselectedLabelColor: AppColors.ivory,
+        indicatorColor: AppColors.goldBright,
+        indicatorSize: TabBarIndicatorSize.tab,
+      ),
       appBarTheme: AppBarTheme(
         centerTitle: false,
         // Clear top bar on every screen: deep emerald with ivory text so

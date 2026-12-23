@@ -218,19 +218,28 @@ class _QuizPageState extends ConsumerState<QuizPage> {
               value: (_index + 1) / config.questions.length,
               minHeight: 4,
             ),
+            // The counter sits outside the scrolling list so it is always fully
+            // visible. Inside it, opening an explanation scrolled it half under
+            // the app bar, which reads as a rendering fault rather than a scroll:
+            // a caption sliced in half is worse than one that has scrolled away.
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+              child: Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: Text(
+                  context.tr('questionOf', {
+                    'current': '${_index + 1}',
+                    'total': '${config.questions.length}',
+                  }),
+                  style: Theme.of(context).textTheme.labelMedium,
+                ),
+              ),
+            ),
             Expanded(
               child: ListView(
                 controller: _scroll,
                 padding: const EdgeInsets.all(16),
                 children: [
-                  Text(
-                    context.tr('questionOf', {
-                      'current': '${_index + 1}',
-                      'total': '${config.questions.length}',
-                    }),
-                    style: Theme.of(context).textTheme.labelMedium,
-                  ),
-                  const SizedBox(height: 8),
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [

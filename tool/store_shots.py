@@ -521,37 +521,66 @@ def capture_size(px, dpi, tag):
     walk_in()
     # The five tabs are Tour, Rooms, Exam, Review, Settings. Stats is not a tab:
     # it is the app bar's own action on the Tour screen.
+    #
+    # The order is the story a user lives: look at the rooms, answer a few
+    # questions, then see what the app says about you. Stats and Review are shot
+    # after the questions for that reason - an empty dashboard and a review list
+    # with one row are honest and sell nothing, and the author ruled them out.
     shot(f"{tag}_01_tour", "Real Estate Prep", "Walk through the rooms")
-    tap_text("Stats", band=(0.0, 0.12), timeout=8)
-    shot(f"{tag}_02_stats", "Accuracy", "Streak", "Questions", "Progress")
-    # Stats is a pushed route with no bottom navigation, so the walk comes back
-    # out of it before reaching for a tab.
-    adb("shell", "input", "keyevent", "4")
-    time.sleep(2)
     tap_nav("Rooms")
-    shot(f"{tag}_03_rooms", "Rooms of the house", "Quick modes")
+    shot(f"{tag}_02_rooms", "Rooms of the house", "Quick modes")
     # A quick mode is a real session with a real question list, and it is one
     # tap from here; the room cards sit below the fold.
     tap_text("Random 20", timeout=10)
-    shot(f"{tag}_04_quiz", "Question")
+    shot(f"{tag}_03_quiz", "Question")
     # One tap on an answer shows correct/wrong and the explanation at once in
     # practice: that is a real answer, and it is what the frame carries.
-    nodes, _ = dump()
-    h = (size() or (0, 0))[1] or 1
-    for text, x1, y1, x2, y2, _cl in (nodes or []):
-        if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
-            tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
+    answer_one()
+    shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
+    # Four more answers, the first option each time, which is what a user does
+    # when they are working quickly. Whatever mix of right and wrong comes out is
+    # the app's own doing: wrong ones land in Review, and all of them count in
+    # Stats.
+    for _ in range(4):
+        if not answer_one():
             break
-    shot(f"{tag}_05_feedback", "Correct", "Incorrect", "Explanation")
     # The quiz is a pushed route with no bottom navigation, so the walk comes
     # back out of it before reaching for a tab.
     back_to_tabs()
+    tap_text("Stats", band=(0.0, 0.12), timeout=8)
+    shot(f"{tag}_05_stats", "Accuracy", "Streak", "Questions", "Progress")
+    # Stats is a pushed route with no bottom navigation either.
+    adb("shell", "input", "keyevent", "4")
+    time.sleep(2)
     tap_nav("Exam")
     shot(f"{tag}_06_exam", "Exam simulator")
     tap_nav("Review")
     shot(f"{tag}_07_review", "Review")
     tap_nav("Settings")
     shot(f"{tag}_08_settings", "Settings")
+
+
+def answer_one():
+    """Tap the first answer plate, then Next, so the next question is up.
+
+    Returns False when there is no answer plate to tap, which is how a walk that
+    has left the quiz by itself ends rather than tapping at nothing."""
+    nodes, _ = dump()
+    h = (size() or (0, 0))[1] or 1
+    tapped = False
+    for text, x1, y1, x2, y2, _cl in (nodes or []):
+        if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
+            tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
+            tapped = True
+            break
+    if not tapped:
+        return False
+    time.sleep(2)
+    # Next moves on; on the last question of a session there is none and the
+    # score screen appears instead, which is not a failure here.
+    tap_clickable("Next", "Finish", timeout=4)
+    time.sleep(2)
+    return True
 
 
 def main():
