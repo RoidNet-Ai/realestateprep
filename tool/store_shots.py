@@ -256,6 +256,10 @@ def shot(name, *markers):
     if not gate(nodes, name):
         open(f"{OUT}/rejected_{name}.xml", "w").write(xml)
         return False
+    # Immersive bars reappear on a touch and hide again a few seconds later, so a
+    # frame taken straight after a tap carries the status bar and the navigation
+    # bar even when the policy is right. Let them go before the capture.
+    time.sleep(3)
     data = subprocess.run(["adb", "exec-out", "screencap", "-p"],
                           capture_output=True).stdout
     if len(data) < 20000:
@@ -280,10 +284,20 @@ def hide_bars():
     should not carry device chrome: a black strip with a gesture pill reads as a
     screenshot someone took rather than a frame someone made, and removing it
     also removes a measurement from every downstream step."""
-    adb("shell", "settings", "put", "global", "policy_control", "immersive.full=*")
+    # The value has to reach the device shell quoted. Sent as a bare argument,
+    # the remote shell expands the * into the file names in its working
+    # directory, so the setting stores garbage and nothing is hidden - while the
+    # harness still printed that it had set it. That is why the status bar was
+    # in every frame of run 13: the line said "set" and the pixels said 7:58.
+    adb("shell", "settings put global policy_control 'immersive.full=*'")
     time.sleep(2)
+    got = adb("shell", "settings get global policy_control").strip()
     s = size()
-    print("  bars: policy_control immersive.full=* set" + (f", display {s[0]}x{s[1]}" if s else ""))
+    if got != "immersive.full=*":
+        print(f"::error::bars: policy_control reads {got!r}, not 'immersive.full=*'")
+        return False
+    print("  bars: policy_control reads immersive.full=*" + (f", display {s[0]}x{s[1]}" if s else ""))
+    return True
 
 
 # The free tier draws live ad banners. Pro removes them (banner_ad_bar.dart and
