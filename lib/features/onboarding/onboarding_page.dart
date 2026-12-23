@@ -47,14 +47,25 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       2 => _dateStep(context),
       _ => _goalStep(context),
     };
+    // This page has no app bar, so the status bar icons sit on the page's own
+    // background. Without this they stay white and the time is unreadable on
+    // ivory - the defect visible in the release screenshot of 24 December.
+    //
+    // Fields set explicitly rather than with SystemUiOverlayStyle.light/.dark:
+    // those two presets carry the navigation bar colour and its icon brightness,
+    // not the status bar's, so they would leave the clock as it was and paint the
+    // navigation bar black on a page that is otherwise ivory.
+    //
+    // statusBarBrightness is the iOS field and it is inverted by design: dark
+    // brightness means light icons. statusBarIconBrightness is the Android one.
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final overlay = SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      statusBarIconBrightness: dark ? Brightness.light : Brightness.dark,
+      statusBarBrightness: dark ? Brightness.dark : Brightness.light,
+    );
     return AnnotatedRegion<SystemUiOverlayStyle>(
-      // This page has no app bar, so the status bar icons sit on the page's own
-      // background: dark icons on the ivory page, light ones in the dark theme.
-      // Without this they stay white, and the time is unreadable on ivory - the
-      // defect visible in the release screenshot of 24 December.
-      value: Theme.of(context).brightness == Brightness.dark
-          ? SystemUiOverlayStyle.light
-          : SystemUiOverlayStyle.dark,
+      value: overlay,
       child: Scaffold(
         body: SafeArea(
         child: Column(
