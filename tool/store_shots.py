@@ -1,0 +1,332 @@
+#!/usr/bin/env python3
+"""Store captures from the real app on a real emulator.
+
+Derived from tool/emulator_proof.py, which already walks this app on a device:
+install the APK, tap through onboarding, disclaimer, paywall and home, then work
+the app with real taps.
+
+Nothing here seeds storage. Every number that appears in a frame comes from taps
+this walk made in the running app. A screen that cannot be reached by tapping is
+left out of the set and named in the log, never invented for - the set that this
+replaces was drawn from a widget test with a seeded progress blob, and that is
+the exact failure this harness exists to prevent.
+
+Sizes come from SIZES as px:dpi pairs. Frames are written to store-shots/ and
+copied into store/screenshots/en only when the whole set exists, so the old set
+is never missing in between.
+
+Usage: python3 tool/store_shots.py build/app/outputs/flutter-apk/app-release.apk
+"""
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
+
+PKG = "com.roidnet.realestateprep"
+OUT = "store-shots"
+SET = "store/screenshots/en"
+SIZES = os.environ.get("SIZES", "1290x2796:480,2048x2732:320").split(",")
+BOTTOM_GATE_PX = int(os.environ.get("BOTTOM_GATE_PX", "60"))
+
+# A frame may not carry a price, a free-tier count, or a claim. Same list the
+# sibling harnesses use, and it is checked against the dump, not the pixels.
+BANNED = [
+    "free", "Free", "FREE", "مجان", "gratis", "Gratis", "GRATIS",
+    "price", "Price", "سعر", "discount", "Discount", "offer", "Offer",
+    "Go Pro", "Upgrade", "اشترك", "RoidNet",
+]
+
+BAD = 0
+KEPT = []
+
+
+def sh(*args, check=False):
+    r = subprocess.run(args, capture_output=True, text=True)
+    if check and r.returncode != 0:
+        print("FAIL", args, r.stdout[-500:], r.stderr[-500:])
+        sys.exit(1)
+    return r.stdout
+
+
+def adb(*args):
+    return sh("adb", *args)
+
+
+def size():
+    out = adb("shell", "wm", "size")
+    m = re.search(r"Override size:\s*(\d+)x(\d+)", out) or \
+        re.search(r"Physical size:\s*(\d+)x(\d+)", out)
+    if not m:
+        return None
+    return int(m.group(1)), int(m.group(2))
+
+
+def dump():
+    """Return [(text, x1, y1, x2, y2)] for every node with bounds."""
+    for _ in range(3):
+        adb("shell", "rm", "-f", "/sdcard/ui.xml")
+        adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
+        xml = adb("shell", "cat", "/sdcard/ui.xml")
+        if "<hierarchy" not in xml:
+            time.sleep(1)
+            continue
+        try:
+            root = ET.fromstring(xml)
+        except ET.ParseError:
+            time.sleep(1)
+            continue
+        nodes = []
+        for n in root.iter("node"):
+            text = ((n.get("text") or "") + " " + (n.get("content-desc") or "")).strip()
+            m = re.match(r"\[(\d+),(\d+)\]\[(\d+),(\d+)\]", n.get("bounds") or "")
+            if not m:
+                continue
+            nodes.append((text, int(m.group(1)), int(m.group(2)),
+                          int(m.group(3)), int(m.group(4))))
+        return nodes, xml
+    return None, ""
+
+
+def tap_xy(x, y, label):
+    print(f"TAP {label} at {x},{y}")
+    adb("shell", "input", "tap", str(x), str(y))
+    time.sleep(2)
+
+
+def tap_text(*needles, timeout=15, band=None):
+    """Tap the first node containing one of the needles. band=(lo,hi) limits the
+    vertical fraction of the screen, which is how a navigation tab is told apart
+    from a heading with the same word."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        nodes, _ = dump()
+        if nodes is None:
+            time.sleep(1)
+            continue
+        h = (size() or (0, 0))[1] or 1
+        for text, x1, y1, x2, y2 in nodes:
+            if not text:
+                continue
+            if not any(n.lower() in text.lower() for n in needles):
+                continue
+            if band and not (band[0] * h <= (y1 + y2) / 2 <= band[1] * h):
+                continue
+            tap_xy((x1 + x2) // 2, (y1 + y2) // 2, f"{needles[0]!r}")
+            return True
+        time.sleep(1)
+    print("NOT_FOUND", needles)
+    return False
+
+
+def tap_nav(label):
+    """A bottom-navigation tab: the same word appears in headings, so the tap is
+    restricted to the bottom band of the screen."""
+    return tap_text(label, band=(0.86, 1.0), timeout=8)
+
+
+def taskbar_visible():
+    out = adb("shell", "dumpsys", "window", "windows")
+    return bool(re.search(r"Window\{[^}]*[Tt]askbar", out))
+
+
+def kill_taskbar():
+    """Android 12L+ draws the launcher's taskbar along the bottom of a large
+    display. It is the launcher's window, not a system bar, so immersive mode
+    leaves it up and the app's window simply ends above it. A store frame
+    carrying the app drawer, Gmail, Chrome and YouTube reads as a phone someone
+    was using."""
+    adb("shell", "settings", "put", "global", "enable_taskbar", "0")
+    adb("shell", "settings", "put", "secure", "taskbar_enabled", "0")
+    for o in ("com.android.internal.systemui.navbar.taskbar",
+              "com.google.android.apps.nexuslauncher.taskbar"):
+        adb("shell", "cmd", "overlay", "disable", o)
+    time.sleep(2)
+    if taskbar_visible():
+        print("  taskbar still up after settings and overlays: disabling its window owner")
+        adb("shell", "pm", "disable-user", "--user", "0",
+            "com.google.android.apps.nexuslauncher")
+        time.sleep(3)
+    print("  taskbar: " + ("STILL ON SCREEN" if taskbar_visible() else "off"))
+
+
+def gate(nodes, tag, strict=True):
+    """The dump's first node is the display, so it proves nothing about the app.
+    The second is the app's own content: if it stops short of the display by more
+    than a navigation bar, something else owns the bottom of the frame."""
+    global BAD
+    s = size()
+    if not s:
+        print(f"::error::{tag}: could not read the display size, so the frame cannot be measured")
+        BAD += 1
+        return False
+    w, h = s
+    if len(nodes) < 2:
+        print(f"::error::{tag}: the dump has no content node to measure")
+        BAD += 1
+        return False
+    bottom = nodes[1][4]
+    gap = h - bottom
+    if gap > BOTTOM_GATE_PX:
+        print(f"::error::{tag}: app content ends {gap}px above the display "
+              f"({bottom} of {h}) - a taskbar or bar is over the bottom of the frame")
+        BAD += 1
+        return False
+    return True
+
+
+def selftest():
+    """A gate that has never been seen refusing is a line in a log, not a gate.
+    Run the bottom gate against a frame that reaches the display bottom, which it
+    must accept, and one 120px short, which it must refuse."""
+    global BAD
+    s = size()
+    if not s:
+        print("::error::gate control: no display size, cannot run the control")
+        BAD += 1
+        return
+    w, h = s
+    full = [("", 0, 0, w, h), ("", 0, 0, w, h)]
+    short = [("", 0, 0, w, h), ("", 0, 0, w, h - 120)]
+    saved = BAD
+    ok_full = gate(full, "selftest_full")
+    ok_short = gate(short, "selftest_taskbar")
+    BAD = saved
+    if ok_full and not ok_short:
+        print("  gate control: a full-height frame is accepted, a 120px gap is refused")
+    else:
+        print("::error::gate control FAILED: the bottom gate is not measuring the frame")
+        BAD += 1
+
+
+def shot(name, *markers):
+    """Capture the screen that is already up, with the same gates a frame needs."""
+    global BAD
+    nodes, xml = dump()
+    if nodes is None:
+        print(f"::error::{name}: could not read the screen")
+        BAD += 1
+        return False
+    if markers and not any(m in xml for m in markers):
+        print(f"::error::{name}: screen does not contain any of {markers}")
+        open(f"{OUT}/rejected_{name}.xml", "w").write(xml)
+        BAD += 1
+        return False
+    for bad in BANNED:
+        if bad in xml:
+            print(f"::error::{name}: screen text contains banned {bad!r}")
+            open(f"{OUT}/rejected_{name}.xml", "w").write(xml)
+            BAD += 1
+            return False
+    if not gate(nodes, name):
+        open(f"{OUT}/rejected_{name}.xml", "w").write(xml)
+        return False
+    data = subprocess.run(["adb", "exec-out", "screencap", "-p"],
+                          capture_output=True).stdout
+    if len(data) < 20000:
+        print(f"::error::{name}: screencap returned {len(data)} bytes")
+        BAD += 1
+        return False
+    open(f"{OUT}/{name}.png", "wb").write(data)
+    KEPT.append(name)
+    print(f"shot {name} ({len(data)} bytes)")
+    return True
+
+
+def set_size(px, dpi):
+    adb("shell", "wm", "size", px)
+    adb("shell", "wm", "density", dpi)
+    time.sleep(3)
+    kill_taskbar()
+
+
+def launch():
+    adb("shell", "am", "force-stop", PKG)
+    time.sleep(1)
+    adb("shell", "monkey", "-p", PKG, "-c",
+        "android.intent.category.LAUNCHER", "1")
+    time.sleep(6)
+    tap_text("Wait", timeout=3)
+
+
+def walk_in():
+    """Onboarding, disclaimer, paywall and the discount screen, by tapping what
+    the app itself shows. Nothing is written into storage to skip this."""
+    for _ in range(6):
+        if not tap_text("Continue", "Next", "Build my plan", "Get started",
+                        "Start", timeout=8):
+            break
+    tap_text("I understand", "Accept", "Agree", "OK", timeout=10)
+    time.sleep(2)
+    # Paywall and the discount offer that follows it: close with the app bar's
+    # own control, and fall back to the top-left corner only if it is missing.
+    for _ in range(2):
+        if tap_text("Close", "Not now", "Maybe later", timeout=4):
+            continue
+        w, h = size() or (0, 0)
+        if w and h:
+            tap_xy(int(w * 0.06), int(h * 0.05), "app bar close")
+    time.sleep(2)
+
+
+def capture_size(px, dpi, tag):
+    set_size(px, dpi)
+    # A fresh install state, so the walk-in below is the real onboarding rather
+    # than a resumed session.
+    adb("shell", "pm", "clear", PKG)
+    time.sleep(2)
+    launch()
+    walk_in()
+    shot(f"{tag}_01_home", "Rooms", "Practice", "Home")
+    tap_nav("Rooms")
+    shot(f"{tag}_02_practice", "Practice", "Rooms", "Questions")
+    tap_text("Ownership", timeout=8)
+    shot(f"{tag}_03_category", "Ownership")
+    tap_text("All questions", timeout=8)
+    shot(f"{tag}_04_quiz", "Question", "Answer")
+    # One tap on an answer shows correct/wrong and the explanation at once in
+    # practice: that is a real answer, and it is what the frame carries.
+    nodes, _ = dump()
+    h = (size() or (0, 0))[1] or 1
+    for text, x1, y1, x2, y2 in (nodes or []):
+        if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
+            tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
+            break
+    shot(f"{tag}_05_feedback", "Correct", "Incorrect", "Explanation")
+    tap_nav("Exam")
+    shot(f"{tag}_06_exam", "Exam")
+    tap_nav("Review")
+    shot(f"{tag}_07_review", "Review", "No missed", "Mistakes")
+    tap_nav("Stats")
+    shot(f"{tag}_08_stats", "Stats", "Accuracy", "Streak")
+    tap_nav("Settings")
+    shot(f"{tag}_09_settings", "Settings")
+
+
+def main():
+    apk = sys.argv[1]
+    os.makedirs(f"{OUT}/rejected", exist_ok=True)
+    sh("adb", "install", "-r", apk, check=True)
+    print("INSTALLED", apk)
+    adb("logcat", "-c")
+    selftest()
+    for i, s in enumerate(SIZES):
+        px, dpi = s.split(":")
+        capture_size(px, dpi, f"en_{px}")
+    # The set is published only when every frame it promised exists: a half
+    # written set would be worse than the old one.
+    wanted = len(SIZES) * 9
+    if BAD or len(KEPT) < wanted:
+        print(f"::error::set incomplete: {len(KEPT)} frames kept of {wanted}, {BAD} failures")
+        return 1
+    os.makedirs(SET, exist_ok=True)
+    for f in KEPT:
+        shutil.copyfile(f"{OUT}/{f}.png", f"{SET}/{f}.png")
+    print("PUBLISHED", len(KEPT), "frames to", SET)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
