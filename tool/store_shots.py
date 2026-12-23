@@ -316,26 +316,31 @@ def ads_on_screen():
 
 
 def pro_control():
-    """Break the seed once and watch the check go red: with the entitlement off
-    the ad must be there, with it on it must be gone. A gate that cannot fail is
-    not a check."""
+    """Prove the seed through the app's own screen, not through an ad that may or
+    may not have loaded. With the entitlement off the settings page must not say
+    "Pro is active"; with it on it must. That is the entitlement read back from
+    the app's own UI, and it fails both ways if the seed is not doing what the
+    comment claims.
+
+    The first version of this control waited for an ad banner and required one to
+    appear with the entitlement off. It went red on a run where the ad simply had
+    not loaded yet, which proves the control was measuring the ad network's
+    timing rather than the entitlement. Ads are still refused in frames by the
+    banned-token gate; that is where an ad belongs."""
     global BAD
-    seed_pro(False)
-    launch()
-    walk_in()
-    off = ads_on_screen()
-    seed_pro(True)
-    launch()
-    walk_in()
-    on = ads_on_screen()
-    print(f"  pro control: entitlement off -> ad tokens {off or 'none'}")
-    print(f"  pro control: entitlement on  -> ad tokens {on or 'none'}")
-    if not off:
-        print("::error::pro control: with the entitlement off no ad appeared, so the "
-              "entitlement check proves nothing")
-        BAD += 1
-    if on:
-        print(f"::error::pro control: with the entitlement on the screen still carries {on}")
+    seen = {}
+    for enabled in (False, True):
+        seed_pro(enabled)
+        launch()
+        walk_in()
+        tap_nav("Settings")
+        _, xml = dump()
+        seen[enabled] = "Pro is active" in xml
+        print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
+              f"settings says Pro is active: {seen[enabled]}")
+    if seen.get(False) or not seen.get(True):
+        print("::error::pro control failed: the entitlement does not read back from "
+              "the app's own settings screen, so the seed proves nothing")
         BAD += 1
 
 
@@ -384,6 +389,19 @@ def walk_in():
     time.sleep(2)
 
 
+def back_to_tabs():
+    """A quiz or a pushed route has no bottom navigation. Back out until the tabs
+    are on screen, bounded, so the next nav tap is not aimed at nothing."""
+    for _ in range(4):
+        _, xml = dump()
+        if any(t in xml for t in ("Tour", "Rooms", "Exam", "Review", "Settings")):
+            return True
+        adb("shell", "input", "keyevent", "4")
+        time.sleep(2)
+    print("::warning::could not get back to a tabbed screen")
+    return False
+
+
 def capture_size(px, dpi, tag):
     set_size(px, dpi)
     # Pro through the app's own startup read, then a fresh install state so the
@@ -422,8 +440,7 @@ def capture_size(px, dpi, tag):
     shot(f"{tag}_05_feedback", "Correct", "Incorrect", "Explanation")
     # The quiz is a pushed route with no bottom navigation, so the walk comes
     # back out of it before reaching for a tab.
-    adb("shell", "input", "keyevent", "4")
-    time.sleep(2)
+    back_to_tabs()
     tap_nav("Exam")
     shot(f"{tag}_06_exam", "Exam simulator")
     tap_nav("Review")
