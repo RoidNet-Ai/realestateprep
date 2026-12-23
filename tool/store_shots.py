@@ -414,6 +414,10 @@ def back_to_tabs():
     """A quiz or a pushed route has no bottom navigation. Back out until the tabs
     are on screen, bounded, so the next nav tap is not aimed at nothing.
 
+    This ladder is the org's, not this app's: it lives in
+    roidnet-workflows/checks/harness-nav-back.md so the next app's capture walk
+    starts from it instead of rediscovering the end-session dialog.
+
     A plain BACK is not enough: this app's quiz answers BACK with an end-session
     dialog, so the walk would sit on a dialog that has no tabs behind it. The
     app bar's own Back arrow is tried first, then BACK, and any dialog is
