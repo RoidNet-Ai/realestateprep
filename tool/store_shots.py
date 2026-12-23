@@ -33,23 +33,18 @@ BOTTOM_GATE_PX = int(os.environ.get("BOTTOM_GATE_PX", "100"))
 
 # A frame may not carry a price, a free-tier count, or a claim. Same list the
 # sibling harnesses use, and it is checked against the dump, not the pixels.
-BANNED = [
-    "free", "Free", "FREE", "مجان", "gratis", "Gratis", "GRATIS",
-    "price", "Price", "سعر", "discount", "Discount", "offer", "Offer",
-    "Go Pro", "Upgrade", "اشترك",
-    # This app draws live ad banners on the free tier. An ad inside a store
-    # frame is a third party's price and product in our image, so a screen that
-    # carries one is refused rather than shipped. "RoidNet" is deliberately NOT
-    # here: the developer's own name in his own settings screen is not a third
-    # party, and a settings frame showing who made the app is normal.
-    # "offer" is deliberately NOT here either: it is ordinary real-estate
-    # vocabulary and it refused a legitimate quiz frame. "price" and "discount"
-    # stay because they are the author's own rule, even though a question about
-    # a property price will trip them - that tension is reported rather than
-    # resolved here.
-    "Test Ad", "Ad Choices", "Sponsored", "price", "Price", "discount",
-    "Discount", "free", "Free",
+# A frame may not carry an ad, and it may not carry a claim about what the app
+# costs. It may carry money the content mentions: a real-estate question about a
+# property price is the subject matter of the app, not a statement about the app.
+# The distinction is the author's own ruling (2026-12-23): literal for anything
+# the app says about money, vocabulary is fine.
+AD_TOKENS = ["Test Ad", "Ad Choices", "Sponsored"]
+CLAIM_TOKENS = [
+    "per week", "per month", "per year", "Free trial", "free trial",
+    "Go Pro", "Upgrade to", "Subscribe", "subscription", "% off",
+    "Save 50", "Save 40", "limited offer",
 ]
+BANNED = AD_TOKENS + CLAIM_TOKENS
 
 BAD = 0
 KEPT = []
