@@ -29,7 +29,7 @@ PKG = "com.roidnet.realestateprep"
 OUT = "store-shots"
 SET = "store/screenshots/en"
 SIZES = os.environ.get("SIZES", "1290x2796:480,2048x2732:320").split(",")
-BOTTOM_GATE_PX = int(os.environ.get("BOTTOM_GATE_PX", "60"))
+BOTTOM_GATE_PX = int(os.environ.get("BOTTOM_GATE_PX", "100"))
 
 # A frame may not carry a price, a free-tier count, or a claim. Same list the
 # sibling harnesses use, and it is checked against the dump, not the pixels.
@@ -37,6 +37,10 @@ BANNED = [
     "free", "Free", "FREE", "مجان", "gratis", "Gratis", "GRATIS",
     "price", "Price", "سعر", "discount", "Discount", "offer", "Offer",
     "Go Pro", "Upgrade", "اشترك", "RoidNet",
+    # This app draws live ad banners on the free tier. An ad inside a store
+    # frame is a third party's price and product in our image, so a screen that
+    # carries one is refused rather than shipped.
+    "Test Ad", "Ad Choices", "Sponsored", "£", "$", "€",
 ]
 
 BAD = 0
@@ -295,13 +299,17 @@ def capture_size(px, dpi, tag):
     time.sleep(2)
     launch()
     walk_in()
-    shot(f"{tag}_01_home", "Rooms", "Practice", "Home")
+    # The five tabs are Tour, Rooms, Exam, Review, Settings. Stats is not a tab:
+    # it is the app bar's own action on the Tour screen.
+    shot(f"{tag}_01_tour", "Real Estate Prep", "Walk through the rooms")
+    tap_text("Stats", band=(0.0, 0.12), timeout=8)
+    shot(f"{tag}_02_stats", "Accuracy", "Streak", "Questions", "Progress")
     tap_nav("Rooms")
-    shot(f"{tag}_02_practice", "Practice", "Rooms", "Questions")
-    tap_text("Ownership", timeout=8)
-    shot(f"{tag}_03_category", "Ownership")
-    tap_text("All questions", timeout=8)
-    shot(f"{tag}_04_quiz", "Question", "Answer")
+    shot(f"{tag}_03_rooms", "Rooms of the house", "Quick modes")
+    # A quick mode is a real session with a real question list, and it is one
+    # tap from here; the room cards sit below the fold.
+    tap_text("Random 20", timeout=10)
+    shot(f"{tag}_04_quiz", "Question")
     # One tap on an answer shows correct/wrong and the explanation at once in
     # practice: that is a real answer, and it is what the frame carries.
     nodes, _ = dump()
@@ -312,13 +320,11 @@ def capture_size(px, dpi, tag):
             break
     shot(f"{tag}_05_feedback", "Correct", "Incorrect", "Explanation")
     tap_nav("Exam")
-    shot(f"{tag}_06_exam", "Exam")
+    shot(f"{tag}_06_exam", "Exam simulator")
     tap_nav("Review")
-    shot(f"{tag}_07_review", "Review", "No missed", "Mistakes")
-    tap_nav("Stats")
-    shot(f"{tag}_08_stats", "Stats", "Accuracy", "Streak")
+    shot(f"{tag}_07_review", "Review")
     tap_nav("Settings")
-    shot(f"{tag}_09_settings", "Settings")
+    shot(f"{tag}_08_settings", "Settings")
 
 
 def main():
@@ -333,7 +339,7 @@ def main():
         capture_size(px, dpi, f"en_{px}")
     # The set is published only when every frame it promised exists: a half
     # written set would be worse than the old one.
-    wanted = len(SIZES) * 9
+    wanted = len(SIZES) * 8
     if BAD or len(KEPT) < wanted:
         print(f"::error::set incomplete: {len(KEPT)} frames kept of {wanted}, {BAD} failures")
         return 1
