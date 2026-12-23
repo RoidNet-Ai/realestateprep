@@ -42,7 +42,11 @@ BANNED = [
     # carries one is refused rather than shipped. "RoidNet" is deliberately NOT
     # here: the developer's own name in his own settings screen is not a third
     # party, and a settings frame showing who made the app is normal.
-    "Test Ad", "Ad Choices", "Sponsored", "£", "$", "€",
+    # Currency symbols are deliberately NOT here either: an exam question about
+    # a $300,000 loan answers in dollars, and a rule that refuses a maths
+    # question is a rule that throws away a good frame. The ad's own tokens are
+    # what identify an ad.
+    "Test Ad", "Ad Choices", "Sponsored",
 ]
 
 BAD = 0
@@ -404,6 +408,10 @@ def capture_size(px, dpi, tag):
             tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
             break
     shot(f"{tag}_05_feedback", "Correct", "Incorrect", "Explanation")
+    # The quiz is a pushed route with no bottom navigation, so the walk comes
+    # back out of it before reaching for a tab.
+    adb("shell", "input", "keyevent", "4")
+    time.sleep(2)
     tap_nav("Exam")
     shot(f"{tag}_06_exam", "Exam simulator")
     tap_nav("Review")
