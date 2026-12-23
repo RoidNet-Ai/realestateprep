@@ -253,12 +253,28 @@ def launch():
 
 def walk_in():
     """Onboarding, disclaimer, paywall and the discount screen, by tapping what
-    the app itself shows. Nothing is written into storage to skip this."""
+    the app itself shows. Nothing is written into storage to skip this.
+
+    The disclaimer is the screen that stalled the first run: its body fills the
+    display and the accept control is not in the dump until the page is scrolled
+    to the end. So the page is scrolled first, and the accept tap only happens
+    once the button is actually on screen."""
     for _ in range(6):
         if not tap_text("Continue", "Next", "Build my plan", "Get started",
                         "Start", timeout=8):
             break
-    tap_text("I understand", "Accept", "Agree", "OK", timeout=10)
+    accepted = False
+    for _ in range(4):
+        if tap_text("I understand", "Accept", "Agree", timeout=4):
+            accepted = True
+            break
+        w, h = size() or (0, 0)
+        if w and h:
+            adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.8)),
+                str(w // 2), str(int(h * 0.35)), "300")
+            time.sleep(2)
+    if not accepted:
+        print("::error::disclaimer accept control never appeared; the walk stops here")
     time.sleep(2)
     # Paywall and the discount offer that follows it: close with the app bar's
     # own control, and fall back to the top-left corner only if it is missing.
