@@ -328,24 +328,29 @@ def pro_control():
     never pass.
 
     A Pro-only mode is the honest observable, but it has to be the mode that is
-    actually gated. Challenge is not: the control tapped it with the entitlement
-    off and a quiz started anyway, which the log recorded as "Challenge opened a
-    quiz: True" in both states. practice_page.dart marks 'Hard questions'
-    proOnly, and quiz_page.dart turns a proOnly config into the paywall, so that
-    is the mode the control uses."""
+    actually gated, and two of those were not: Challenge behaves the same either
+    way, and 'Hard questions' did not open a quiz in either state on this device.
+
+    What is left is the one widget that reads the entitlement and is on the first
+    screen: the golden-key card. home_page.dart hides it when pro, so the tour
+    screen carries it with the entitlement off and must not with it on. That is
+    the app's own read of the entitlement, on the screen the walk already opens,
+    with no network and no navigation to get wrong."""
     global BAD
     seen = {}
     for enabled in (False, True):
         seed_pro(enabled)
         launch()
         walk_in()
-        tap_nav("Rooms")
-        tap_text("Hard questions", timeout=10)
-        time.sleep(3)
         _, xml = dump()
-        seen[enabled] = "Question 1 of" in xml
+        seen[enabled] = "Golden key" in xml
+        open(f"{OUT}/pro_control_{'on' if enabled else 'off'}.xml", "w").write(xml)
         print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
-              f"Hard questions opened a quiz: {seen[enabled]}")
+              f"tour screen shows the golden-key card: {seen[enabled]}")
+    if not seen.get(False) or seen.get(True):
+        print("::error::pro control failed: the golden-key card does not follow the "
+              "entitlement, so the seed proves nothing")
+        BAD += 1
     if seen.get(False) or not seen.get(True):
         print("::error::pro control failed: a Pro-only mode behaves the same with "
               "the entitlement on and off, so the seed proves nothing")
