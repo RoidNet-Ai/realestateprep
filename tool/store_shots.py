@@ -270,7 +270,6 @@ def hide_bars():
 # this walk makes - and the seed is proven by breaking it: pro_control runs the
 # same screen with the entitlement off and requires the ad to appear.
 PREFS = f"/data/data/{PKG}/shared_prefs/FlutterSharedPreferences.xml"
-AD_TOKENS = ("Test Ad", "Ad Choices", "Sponsored")
 
 
 def seed_pro(enabled):
