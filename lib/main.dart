@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -16,6 +17,15 @@ import 'core/state/app_state.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+
+  // Capture-only: hide the system bars so a store frame is the app and nothing
+  // else. Off unless the capture lane passes --dart-define=CAPTURE_BARS=true,
+  // and compiled out of release builds, so a shipped app behaves exactly as if
+  // this were absent.
+  if (!kReleaseMode && const bool.fromEnvironment('CAPTURE_BARS')) {
+    await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  }
+
   final prefs = await SharedPreferences.getInstance();
 
   // Smart review prompt: on the 2nd open, 3 seconds after launch.
