@@ -36,10 +36,12 @@ BOTTOM_GATE_PX = int(os.environ.get("BOTTOM_GATE_PX", "100"))
 BANNED = [
     "free", "Free", "FREE", "مجان", "gratis", "Gratis", "GRATIS",
     "price", "Price", "سعر", "discount", "Discount", "offer", "Offer",
-    "Go Pro", "Upgrade", "اشترك", "RoidNet",
+    "Go Pro", "Upgrade", "اشترك",
     # This app draws live ad banners on the free tier. An ad inside a store
     # frame is a third party's price and product in our image, so a screen that
-    # carries one is refused rather than shipped.
+    # carries one is refused rather than shipped. "RoidNet" is deliberately NOT
+    # here: the developer's own name in his own settings screen is not a third
+    # party, and a settings frame showing who made the app is normal.
     "Test Ad", "Ad Choices", "Sponsored", "£", "$", "€",
 ]
 
@@ -246,6 +248,69 @@ def set_size(px, dpi):
     kill_taskbar()
 
 
+# The free tier draws live ad banners. Pro removes them (banner_ad_bar.dart and
+# native_ad_tile.dart both return an empty box when the entitlement is on), and
+# a store frame carrying a merchant's product and price is not shippable.
+#
+# The entitlement is seeded the way the app itself reads it: BillingNotifier.build
+# reads the 'pro_cached' preference at startup and starts in Pro when it is true.
+# Nothing else is written - progress, streak and scores still come from the taps
+# this walk makes - and the seed is proven by breaking it: pro_control runs the
+# same screen with the entitlement off and requires the ad to appear.
+PREFS = f"/data/data/{PKG}/shared_prefs/FlutterSharedPreferences.xml"
+AD_TOKENS = ("Test Ad", "Ad Choices", "Sponsored")
+
+
+def seed_pro(enabled):
+    adb("root")
+    time.sleep(2)
+    adb("shell", "am", "force-stop", PKG)
+    time.sleep(1)
+    body = ("<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n"
+            f"    <boolean name=\"flutter.pro_cached\" value=\"{'true' if enabled else 'false'}\" />\n"
+            "</map>\n")
+    local = "/tmp/realestateprep_prefs.xml"
+    open(local, "w").write(body)
+    adb("push", local, "/data/local/tmp/prefs.xml")
+    owner = adb("shell", "stat", "-c", "%u:%g", f"/data/data/{PKG}").strip()
+    adb("shell", f"mkdir -p /data/data/{PKG}/shared_prefs")
+    adb("shell", f"cp /data/local/tmp/prefs.xml {PREFS}")
+    if owner:
+        adb("shell", f"chown {owner} {PREFS}")
+    adb("shell", f"chmod 660 {PREFS}")
+    adb("shell", f"restorecon {PREFS}")
+    print(f"SEEDED pro_cached={enabled} at {PREFS}")
+
+
+def ads_on_screen():
+    _, xml = dump()
+    return [t for t in AD_TOKENS if t in xml]
+
+
+def pro_control():
+    """Break the seed once and watch the check go red: with the entitlement off
+    the ad must be there, with it on it must be gone. A gate that cannot fail is
+    not a check."""
+    global BAD
+    seed_pro(False)
+    launch()
+    walk_in()
+    off = ads_on_screen()
+    seed_pro(True)
+    launch()
+    walk_in()
+    on = ads_on_screen()
+    print(f"  pro control: entitlement off -> ad tokens {off or 'none'}")
+    print(f"  pro control: entitlement on  -> ad tokens {on or 'none'}")
+    if not off:
+        print("::error::pro control: with the entitlement off no ad appeared, so the "
+              "entitlement check proves nothing")
+        BAD += 1
+    if on:
+        print(f"::error::pro control: with the entitlement on the screen still carries {on}")
+        BAD += 1
+
+
 def launch():
     adb("shell", "am", "force-stop", PKG)
     time.sleep(1)
@@ -293,10 +358,13 @@ def walk_in():
 
 def capture_size(px, dpi, tag):
     set_size(px, dpi)
-    # A fresh install state, so the walk-in below is the real onboarding rather
-    # than a resumed session.
+    # Pro through the app's own startup read, then a fresh install state so the
+    # walk-in below is the real onboarding rather than a resumed session. Only
+    # the entitlement is seeded; everything else in a frame comes from taps.
+    seed_pro(True)
     adb("shell", "pm", "clear", PKG)
     time.sleep(2)
+    seed_pro(True)
     launch()
     walk_in()
     # The five tabs are Tour, Rooms, Exam, Review, Settings. Stats is not a tab:
@@ -334,6 +402,7 @@ def main():
     print("INSTALLED", apk)
     adb("logcat", "-c")
     selftest()
+    pro_control()
     for i, s in enumerate(SIZES):
         px, dpi = s.split(":")
         capture_size(px, dpi, f"en_{px}")
