@@ -327,10 +327,12 @@ def pro_control():
     carries no RevenueCat key, so the line can never appear and the control could
     never pass.
 
-    A Pro-only mode is the honest observable. With the entitlement off, tapping
-    Challenge opens the paywall; with it on, the same tap starts a quiz. So the
-    control taps Challenge both ways and requires the quiz with the seed on and
-    no quiz with it off."""
+    A Pro-only mode is the honest observable, but it has to be the mode that is
+    actually gated. Challenge is not: the control tapped it with the entitlement
+    off and a quiz started anyway, which the log recorded as "Challenge opened a
+    quiz: True" in both states. practice_page.dart marks 'Hard questions'
+    proOnly, and quiz_page.dart turns a proOnly config into the paywall, so that
+    is the mode the control uses."""
     global BAD
     seen = {}
     for enabled in (False, True):
@@ -338,12 +340,12 @@ def pro_control():
         launch()
         walk_in()
         tap_nav("Rooms")
-        tap_text("Challenge", timeout=10)
+        tap_text("Hard questions", timeout=10)
         time.sleep(3)
         _, xml = dump()
         seen[enabled] = "Question 1 of" in xml
         print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
-              f"Challenge opened a quiz: {seen[enabled]}")
+              f"Hard questions opened a quiz: {seen[enabled]}")
     if seen.get(False) or not seen.get(True):
         print("::error::pro control failed: a Pro-only mode behaves the same with "
               "the entitlement on and off, so the seed proves nothing")
