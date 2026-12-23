@@ -283,8 +283,21 @@ def seed_pro(enabled):
 
 
 def ads_on_screen():
-    _, xml = dump()
-    return [t for t in AD_TOKENS if t in xml]
+    """Ad banners load asynchronously, so a dump taken the moment the screen is up
+    reads no ad on a screen that will carry one. Both checks below wait, and the
+    second looks on the rooms screen too, which is where the banner sits."""
+    found = []
+    for attempt in range(3):
+        _, xml = dump()
+        found += [t for t in AD_TOKENS if t in xml and t not in found]
+        if found:
+            return found
+        if attempt == 0:
+            time.sleep(10)
+        else:
+            tap_nav("Rooms")
+            time.sleep(6)
+    return found
 
 
 def pro_control():
@@ -372,6 +385,10 @@ def capture_size(px, dpi, tag):
     shot(f"{tag}_01_tour", "Real Estate Prep", "Walk through the rooms")
     tap_text("Stats", band=(0.0, 0.12), timeout=8)
     shot(f"{tag}_02_stats", "Accuracy", "Streak", "Questions", "Progress")
+    # Stats is a pushed route with no bottom navigation, so the walk comes back
+    # out of it before reaching for a tab.
+    adb("shell", "input", "keyevent", "4")
+    time.sleep(2)
     tap_nav("Rooms")
     shot(f"{tag}_03_rooms", "Rooms of the house", "Quick modes")
     # A quick mode is a real session with a real question list, and it is one
