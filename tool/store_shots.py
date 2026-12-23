@@ -252,6 +252,17 @@ def set_size(px, dpi):
     kill_taskbar()
 
 
+def hide_bars():
+    """Ask the system to hide its own bars so the app fills the display. Store art
+    should not carry device chrome: a black strip with a gesture pill reads as a
+    screenshot someone took rather than a frame someone made, and removing it
+    also removes a measurement from every downstream step."""
+    adb("shell", "settings", "put", "global", "policy_control", "immersive.full=*")
+    time.sleep(2)
+    s = size()
+    print("  bars: policy_control immersive.full=* set" + (f", display {s[0]}x{s[1]}" if s else ""))
+
+
 # The free tier draws live ad banners. Pro removes them (banner_ad_bar.dart and
 # native_ad_tile.dart both return an empty box when the entitlement is on), and
 # a store frame carrying a merchant's product and price is not shippable.
@@ -383,6 +394,7 @@ def capture_size(px, dpi, tag):
     time.sleep(2)
     seed_pro(True)
     launch()
+    hide_bars()
     walk_in()
     # The five tabs are Tour, Rooms, Exam, Review, Settings. Stats is not a tab:
     # it is the app bar's own action on the Tour screen.
