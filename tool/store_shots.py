@@ -335,25 +335,37 @@ def pro_control():
     screen: the golden-key card. home_page.dart hides it when pro, so the tour
     screen carries it with the entitlement off and must not with it on. That is
     the app's own read of the entitlement, on the screen the walk already opens,
-    with no network and no navigation to get wrong."""
+    with no network and no navigation to get wrong.
+
+    The card is also conditional on locked questions existing, and it appears
+    once the bank has loaded, so the check waits for the home content to be up
+    before it reads anything: run 10 read both states as False because the dump
+    was taken before the screen had finished drawing."""
     global BAD
     seen = {}
     for enabled in (False, True):
         seed_pro(enabled)
         launch()
         walk_in()
-        _, xml = dump()
-        seen[enabled] = "Golden key" in xml
+        card = False
+        for _ in range(10):
+            _, xml = dump()
+            if "Golden key" in xml:
+                card = True
+                break
+            # The card is hidden for pro, so its absence only means something
+            # once the home content itself is up.
+            if any(t in xml for t in ("Walk through the rooms", "Exam simulator",
+                                      "Missed questions", "Question of the day")):
+                break
+            time.sleep(2)
+        seen[enabled] = card
         open(f"{OUT}/pro_control_{'on' if enabled else 'off'}.xml", "w").write(xml)
         print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
-              f"tour screen shows the golden-key card: {seen[enabled]}")
+              f"tour screen shows the golden-key card: {card}")
     if not seen.get(False) or seen.get(True):
         print("::error::pro control failed: the golden-key card does not follow the "
               "entitlement, so the seed proves nothing")
-        BAD += 1
-    if seen.get(False) or not seen.get(True):
-        print("::error::pro control failed: a Pro-only mode behaves the same with "
-              "the entitlement on and off, so the seed proves nothing")
         BAD += 1
 
 
