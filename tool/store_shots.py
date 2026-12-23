@@ -289,6 +289,7 @@ def hide_bars():
     # directory, so the setting stores garbage and nothing is hidden - while the
     # harness still printed that it had set it. That is why the status bar was
     # in every frame of run 13: the line said "set" and the pixels said 7:58.
+    adb("shell", "settings put secure immersive_mode_confirmations confirmed")
     adb("shell", "settings put global policy_control 'immersive.full=*'")
     time.sleep(2)
     got = adb("shell", "settings get global policy_control").strip()
@@ -296,7 +297,20 @@ def hide_bars():
     if got != "immersive.full=*":
         print(f"::error::bars: policy_control reads {got!r}, not 'immersive.full=*'")
         return False
-    print("  bars: policy_control reads immersive.full=*" + (f", display {s[0]}x{s[1]}" if s else ""))
+    # The policy is read when a window is created, so an app that is already up
+    # keeps the bars it was born with. Run 14 proved that: the setting read back
+    # correctly and every frame still carried 8:19. The app is restarted here so
+    # its window is created under the policy, and the bars are then measured
+    # rather than assumed - the top rows of a probe capture must not contain the
+    # status bar's clock, which is a bright row on a dark band above the app's
+    # own first pixel.
+    adb("shell", "am", "force-stop", PKG)
+    time.sleep(2)
+    adb("shell", "monkey", "-p", PKG, "-c",
+        "android.intent.category.LAUNCHER", "1")
+    time.sleep(8)
+    print("  bars: policy_control reads immersive.full=*" + (f", display {s[0]}x{s[1]}" if s else "")
+          + ", app restarted under the policy")
     return True
 
 
