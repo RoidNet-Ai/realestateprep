@@ -549,6 +549,11 @@ def capture_size(px, dpi, tag):
     # took the picture of the next question instead - run 19 lost this frame
     # that way.
     if tap_answer():
+        # The app scrolls to reveal the explanation when an answer is tapped, and
+        # it stops with the last line of the question stem sliced across the top
+        # of the list. A caption sliced in half is a defect; nudging the list
+        # until nothing straddles the counter's bottom edge is not.
+        clear_sliced_text()
         shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
         tap_clickable("Next", "Finish", timeout=4)
         time.sleep(2)
@@ -594,6 +599,29 @@ def tap_answer():
             time.sleep(2)
             return True
     return False
+
+
+def clear_sliced_text():
+    """Nudge the list up until no node straddles the counter's bottom edge.
+
+    After an answer, the app leaves the question stem half scrolled under the
+    counter: the top of a large text node sits above the counter's lower edge and
+    its bottom below it, so the frame shows a sliced line. Three small nudges at
+    most, and each is checked rather than assumed."""
+    w, h = size() or (0, 0)
+    if not w or not h:
+        return
+    cut = int(h * 0.115)
+    for _ in range(3):
+        nodes, _ = dump()
+        sliced = any(y1 < cut < y2 and (y2 - y1) > h * 0.02
+                     for _t, _x1, y1, _x2, y2, _c in (nodes or []))
+        if not sliced:
+            return
+        adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.55)),
+            str(w // 2), str(int(h * 0.51)), "200")
+        time.sleep(2)
+    print("::warning::could not clear a sliced line above the counter")
 
 
 def answer_one():
