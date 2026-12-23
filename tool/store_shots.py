@@ -42,11 +42,13 @@ BANNED = [
     # carries one is refused rather than shipped. "RoidNet" is deliberately NOT
     # here: the developer's own name in his own settings screen is not a third
     # party, and a settings frame showing who made the app is normal.
-    # Currency symbols are deliberately NOT here either: an exam question about
-    # a $300,000 loan answers in dollars, and a rule that refuses a maths
-    # question is a rule that throws away a good frame. The ad's own tokens are
-    # what identify an ad.
-    "Test Ad", "Ad Choices", "Sponsored",
+    # "offer" is deliberately NOT here either: it is ordinary real-estate
+    # vocabulary and it refused a legitimate quiz frame. "price" and "discount"
+    # stay because they are the author's own rule, even though a question about
+    # a property price will trip them - that tension is reported rather than
+    # resolved here.
+    "Test Ad", "Ad Choices", "Sponsored", "price", "Price", "discount",
+    "Discount", "free", "Free",
 ]
 
 BAD = 0
@@ -416,13 +418,28 @@ def walk_in():
 
 def back_to_tabs():
     """A quiz or a pushed route has no bottom navigation. Back out until the tabs
-    are on screen, bounded, so the next nav tap is not aimed at nothing."""
+    are on screen, bounded, so the next nav tap is not aimed at nothing.
+
+    A plain BACK is not enough: this app's quiz answers BACK with an end-session
+    dialog, so the walk would sit on a dialog that has no tabs behind it. The
+    app bar's own Back arrow is tried first, then BACK, and any dialog is
+    confirmed."""
     for _ in range(4):
         _, xml = dump()
         if any(t in xml for t in ("Tour", "Rooms", "Exam", "Review", "Settings")):
             return True
-        adb("shell", "input", "keyevent", "4")
-        time.sleep(2)
+        for word in ("End session", "End", "Leave", "Exit", "Discard"):
+            if word in xml:
+                tap_text(word, timeout=3)
+                time.sleep(2)
+                break
+        else:
+            if not tap_text("Back", timeout=3):
+                adb("shell", "input", "keyevent", "4")
+                time.sleep(2)
+    _, xml = dump()
+    if any(t in xml for t in ("Tour", "Rooms", "Exam", "Review", "Settings")):
+        return True
     print("::warning::could not get back to a tabbed screen")
     return False
 
