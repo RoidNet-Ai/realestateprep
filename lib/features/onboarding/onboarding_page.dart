@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -46,8 +47,16 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
       2 => _dateStep(context),
       _ => _goalStep(context),
     };
-    return Scaffold(
-      body: SafeArea(
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      // This page has no app bar, so the status bar icons sit on the page's own
+      // background: dark icons on the ivory page, light ones in the dark theme.
+      // Without this they stay white, and the time is unreadable on ivory - the
+      // defect visible in the release screenshot of 24 December.
+      value: Theme.of(context).brightness == Brightness.dark
+          ? SystemUiOverlayStyle.light
+          : SystemUiOverlayStyle.dark,
+      child: Scaffold(
+        body: SafeArea(
         child: Column(
           children: [
             // Key-handover progress: one gold key fills per step.
@@ -108,7 +117,8 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
                 ],
               ),
             ),
-          ],
+            ],
+          ),
         ),
       ),
     );
