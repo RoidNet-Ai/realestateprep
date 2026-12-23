@@ -316,31 +316,37 @@ def ads_on_screen():
 
 
 def pro_control():
-    """Prove the seed through the app's own screen, not through an ad that may or
-    may not have loaded. With the entitlement off the settings page must not say
-    "Pro is active"; with it on it must. That is the entitlement read back from
-    the app's own UI, and it fails both ways if the seed is not doing what the
-    comment claims.
+    """Prove the seed through the app's own behaviour, on a screen that behaves
+    differently with the entitlement on.
 
-    The first version of this control waited for an ad banner and required one to
-    appear with the entitlement off. It went red on a run where the ad simply had
-    not loaded yet, which proves the control was measuring the ad network's
-    timing rather than the entitlement. Ads are still refused in frames by the
-    banned-token gate; that is where an ad belongs."""
+    Two earlier versions of this control were wrong in different ways. The first
+    waited for an ad banner and required one with the entitlement off: that
+    measured the ad network's timing and went red on a run where the ad simply
+    had not loaded. The second read "Pro is active" off the settings page: that
+    tile only renders when the billing SDK reports configured, and this build
+    carries no RevenueCat key, so the line can never appear and the control could
+    never pass.
+
+    A Pro-only mode is the honest observable. With the entitlement off, tapping
+    Challenge opens the paywall; with it on, the same tap starts a quiz. So the
+    control taps Challenge both ways and requires the quiz with the seed on and
+    no quiz with it off."""
     global BAD
     seen = {}
     for enabled in (False, True):
         seed_pro(enabled)
         launch()
         walk_in()
-        tap_nav("Settings")
+        tap_nav("Rooms")
+        tap_text("Challenge", timeout=10)
+        time.sleep(3)
         _, xml = dump()
-        seen[enabled] = "Pro is active" in xml
+        seen[enabled] = "Question 1 of" in xml
         print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
-              f"settings says Pro is active: {seen[enabled]}")
+              f"Challenge opened a quiz: {seen[enabled]}")
     if seen.get(False) or not seen.get(True):
-        print("::error::pro control failed: the entitlement does not read back from "
-              "the app's own settings screen, so the seed proves nothing")
+        print("::error::pro control failed: a Pro-only mode behaves the same with "
+              "the entitlement on and off, so the seed proves nothing")
         BAD += 1
 
 
