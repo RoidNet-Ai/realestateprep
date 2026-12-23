@@ -72,7 +72,12 @@ def size():
 
 
 def dump():
-    """Return [(text, x1, y1, x2, y2)] for every node with bounds."""
+    """Return [(text, x1, y1, x2, y2, clickable)] for every node with bounds.
+
+    The clickable flag is kept because a word in a dump is not an action: this
+    app's quiz dialog puts "End session" in a heading and the button below it is
+    "End". Tapping the heading does nothing at all and looks exactly like a tap
+    that worked."""
     for _ in range(3):
         adb("shell", "rm", "-f", "/sdcard/ui.xml")
         adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
@@ -92,7 +97,8 @@ def dump():
             if not m:
                 continue
             nodes.append((text, int(m.group(1)), int(m.group(2)),
-                          int(m.group(3)), int(m.group(4))))
+                          int(m.group(3)), int(m.group(4)),
+                          (n.get("clickable") or "") == "true"))
         return nodes, xml
     return None, ""
 
@@ -114,7 +120,7 @@ def tap_text(*needles, timeout=15, band=None):
             time.sleep(1)
             continue
         h = (size() or (0, 0))[1] or 1
-        for text, x1, y1, x2, y2 in nodes:
+        for text, x1, y1, x2, y2, _cl in nodes:
             if not text:
                 continue
             if not any(n.lower() in text.lower() for n in needles):
@@ -125,6 +131,26 @@ def tap_text(*needles, timeout=15, band=None):
             return True
         time.sleep(1)
     print("NOT_FOUND", needles)
+    return False
+
+
+def tap_clickable(*needles, timeout=8):
+    """Tap a node that is itself the control, not just the word.
+
+    A dump matches text anywhere: a dialog title, a section heading, a caption.
+    Only the clickable node performs the action, so a step that dismisses
+    something asks for clickable."""
+    deadline = time.time() + timeout
+    while time.time() < deadline:
+        nodes, _ = dump()
+        for text, x1, y1, x2, y2, cl in (nodes or []):
+            if not cl or not text:
+                continue
+            if any(n.lower() in text.lower() for n in needles):
+                tap_xy((x1 + x2) // 2, (y1 + y2) // 2, f"{needles[0]!r} (clickable)")
+                return True
+        time.sleep(1)
+    print("NOT_FOUND_CLICKABLE", needles)
     return False
 
 
@@ -371,7 +397,14 @@ def launch():
     adb("shell", "monkey", "-p", PKG, "-c",
         "android.intent.category.LAUNCHER", "1")
     time.sleep(6)
-    tap_text("Wait", timeout=3)
+    # "Wait" is the system's answer to an app that is not responding, and it
+    # only exists when that dialog does. Tapping it blind in run 12 dismissed a
+    # dialog the walk had not seen and left the app on a screen the onboarding
+    # taps then missed, which cost the whole pro control.
+    _, xml = dump()
+    if "isn't responding" in xml or "not responding" in xml:
+        print("  launch: the system offered an ANR dialog, answering Wait")
+        tap_clickable("Wait", timeout=5)
 
 
 def walk_in():
@@ -426,13 +459,17 @@ def back_to_tabs():
         _, xml = dump()
         if any(t in xml for t in ("Tour", "Rooms", "Exam", "Review", "Settings")):
             return True
+        # The dialog's own confirm button, and only the clickable one: this
+        # app's dialog titles itself "End session" and the button says "End", so
+        # a text tap hit the heading three times in run 12 and the walk never
+        # left the quiz.
         for word in ("End session", "End", "Leave", "Exit", "Discard"):
             if word in xml:
-                tap_text(word, timeout=3)
-                time.sleep(2)
+                if tap_clickable(word, timeout=3):
+                    time.sleep(2)
                 break
         else:
-            if not tap_text("Back", timeout=3):
+            if not tap_clickable("Back", timeout=3):
                 adb("shell", "input", "keyevent", "4")
                 time.sleep(2)
     _, xml = dump()
@@ -473,7 +510,7 @@ def capture_size(px, dpi, tag):
     # practice: that is a real answer, and it is what the frame carries.
     nodes, _ = dump()
     h = (size() or (0, 0))[1] or 1
-    for text, x1, y1, x2, y2 in (nodes or []):
+    for text, x1, y1, x2, y2, _cl in (nodes or []):
         if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
             tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
             break
@@ -495,6 +532,13 @@ def main():
     sh("adb", "install", "-r", apk, check=True)
     print("INSTALLED", apk)
     adb("logcat", "-c")
+    # The control runs at the capture geometry with the system bars hidden, the
+    # same state the frames are shot in. Run 12 measured the taskbar gate at the
+    # emulator's default 1080x2400 with its navigation bar up and reported a
+    # 120px gap that no frame would ever have had.
+    first_px, first_dpi = SIZES[0].split(":")
+    set_size(first_px, first_dpi)
+    hide_bars()
     selftest()
     pro_control()
     for i, s in enumerate(SIZES):
