@@ -397,17 +397,26 @@ def pro_control():
         seed_pro(enabled)
         launch()
         walk_in()
+        # The card is drawn when the question bank has loaded, which can be after
+        # the home content is already up. Breaking on the first home marker raced
+        # it and read False both ways in run 19, so with the entitlement off the
+        # walk waits for the card itself, and with it on it requires the home
+        # content up and the card absent on three consecutive reads.
         card = False
-        for _ in range(10):
+        home = ("Walk through the rooms", "Exam simulator", "Missed questions",
+                "Question of the day")
+        deadline = time.time() + (40 if not enabled else 25)
+        clean = 0
+        while time.time() < deadline:
             _, xml = dump()
             if "Golden key" in xml:
                 card = True
                 break
-            # The card is hidden for pro, so its absence only means something
-            # once the home content itself is up.
-            if any(t in xml for t in ("Walk through the rooms", "Exam simulator",
-                                      "Missed questions", "Question of the day")):
-                break
+            if enabled and any(t in xml for t in home):
+                clean += 1
+                if clean >= 3:
+                    card = False
+                    break
             time.sleep(2)
         seen[enabled] = card
         open(f"{OUT}/pro_control_{'on' if enabled else 'off'}.xml", "w").write(xml)
@@ -535,8 +544,14 @@ def capture_size(px, dpi, tag):
     shot(f"{tag}_03_quiz", "Question")
     # One tap on an answer shows correct/wrong and the explanation at once in
     # practice: that is a real answer, and it is what the frame carries.
-    answer_one()
-    shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
+    # The first answer is tapped but not advanced: the feedback frame is the
+    # screen with the explanation on it, and tapping Next before the capture
+    # took the picture of the next question instead - run 19 lost this frame
+    # that way.
+    if tap_answer():
+        shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
+        tap_clickable("Next", "Finish", timeout=4)
+        time.sleep(2)
     # Four more answers, the first option each time, which is what a user does
     # when they are working quickly. Whatever mix of right and wrong comes out is
     # the app's own doing: wrong ones land in Review, and all of them count in
@@ -547,8 +562,14 @@ def capture_size(px, dpi, tag):
     # The quiz is a pushed route with no bottom navigation, so the walk comes
     # back out of it before reaching for a tab.
     back_to_tabs()
+    # Stats is the Tour screen's own app-bar action, so the walk goes to that tab
+    # first rather than assuming which tab it was left on.
+    tap_nav("Tour")
     tap_text("Stats", band=(0.0, 0.12), timeout=8)
-    shot(f"{tag}_05_stats", "Accuracy", "Streak", "Questions", "Progress")
+    # "Accuracy by category" is on the stats screen and nowhere else: the first
+    # version accepted "Questions", which the rooms list also carries, and run 19
+    # shipped the rooms screen under the stats name.
+    shot(f"{tag}_05_stats", "Accuracy by category")
     # Stats is a pushed route with no bottom navigation either.
     adb("shell", "input", "keyevent", "4")
     time.sleep(2)
@@ -560,22 +581,25 @@ def capture_size(px, dpi, tag):
     shot(f"{tag}_08_settings", "Settings")
 
 
-def answer_one():
-    """Tap the first answer plate, then Next, so the next question is up.
+def tap_answer():
+    """Tap the first answer plate and wait for the app to answer it.
 
-    Returns False when there is no answer plate to tap, which is how a walk that
-    has left the quiz by itself ends rather than tapping at nothing."""
+    Returns False when there is no plate to tap, which is how a walk that has
+    already left the quiz ends rather than tapping at nothing."""
     nodes, _ = dump()
     h = (size() or (0, 0))[1] or 1
-    tapped = False
     for text, x1, y1, x2, y2, _cl in (nodes or []):
         if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
             tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
-            tapped = True
-            break
-    if not tapped:
+            time.sleep(2)
+            return True
+    return False
+
+
+def answer_one():
+    """Tap the first answer plate, then Next, so the next question is up."""
+    if not tap_answer():
         return False
-    time.sleep(2)
     # Next moves on; on the last question of a session there is none and the
     # score screen appears instead, which is not a failure here.
     tap_clickable("Next", "Finish", timeout=4)
