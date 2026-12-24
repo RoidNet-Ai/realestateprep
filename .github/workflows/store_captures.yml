@@ -23,7 +23,6 @@ on:
         type: string
         required: false
         default: 'both'
-    inputs:
   push:
     branches:
       - 'store/**'
