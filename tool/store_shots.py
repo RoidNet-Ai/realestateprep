@@ -774,16 +774,27 @@ def open_room(title):
                 nodes2, xml2 = dump()
                 if room_opened(nodes2):
                     return True
-                # Run 51473554383 tapped all seven room cards and opened no
-                # question in any of them, and the walk then reported "no bank
-                # row for this stem" as if the question were merely unknown. One
-                # more tap at the same point, and the screen that came back is
-                # kept so the reason is inspectable instead of guessed at.
-                tap_xy((x1 + x2) // 2, cy, f"room {title!r} (retry)")
-                time.sleep(3)
-                nodes2, xml2 = dump()
-                if room_opened(nodes2):
-                    return True
+                # The room tiles are ExpansionTiles, not buttons: the first tap
+                # opens the tile and reveals the mode buttons, and a second tap
+                # on the tile closes it again. Runs 51473554383 and 51480982997
+                # tapped every tile twice and opened no question at all, and the
+                # screen saved from that run still reads ", Collapsed". So the
+                # tile is opened once and then the app's own "All questions"
+                # button inside it starts the session.
+                opened = False
+                for _ in range(6):
+                    if room_opened(nodes2):
+                        return True
+                    if "All questions" in (xml2 or ""):
+                        opened = True
+                        break
+                    time.sleep(2)
+                    nodes2, xml2 = dump()
+                if opened and tap_clickable("All questions", timeout=4):
+                    time.sleep(3)
+                    nodes2, xml2 = dump()
+                    if room_opened(nodes2):
+                        return True
                 os.makedirs(f"{OUT}/rejected", exist_ok=True)
                 slug = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
                 open(f"{OUT}/rejected/ROOM_{slug}.xml", "w").write(xml2 or "")
