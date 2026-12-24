@@ -49,6 +49,7 @@ BANNED = AD_TOKENS + CLAIM_TOKENS
 
 BAD = 0
 KEPT = []
+WALKED_IN = False
 
 
 def sh(*args, check=False):
@@ -496,8 +497,10 @@ def walk_in():
             adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.8)),
                 str(w // 2), str(int(h * 0.35)), "300")
             time.sleep(2)
-    if not accepted:
+    global WALKED_IN
+    if not accepted and not WALKED_IN:
         print("::error::disclaimer accept control never appeared; the walk stops here")
+    WALKED_IN = True
     time.sleep(2)
     # Paywall and the discount offer that follows it: close with the app bar's
     # own control, and fall back to the top-left corner only if it is missing.
@@ -578,15 +581,29 @@ def capture_size(px, dpi, tag):
     # screen with the explanation on it, and tapping Next before the capture
     # took the picture of the next question instead - run 19 lost this frame
     # that way.
-    if tap_answer():
-        # The app scrolls to reveal the explanation when an answer is tapped, and
-        # it stops with the last line of the question stem sliced across the top
-        # of the list. A caption sliced in half is a defect; nudging the list
-        # until nothing straddles the counter's bottom edge is not.
-        clear_sliced_text()
-        shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
+    # The answered frame is the best frame in the set only when nothing on it is
+    # sliced. The app scrolls the question stem under the counter to reveal the
+    # explanation, and how much of the stem ends up above the counter depends on
+    # how long the question is - so the frame is taken on the first answered
+    # question whose top edge is clean, and the walk moves to the next question
+    # when it is not. Nudging the scroll instead was tried and it either hides
+    # more of the question or pushes Next off the bottom of the frame.
+    got_feedback = False
+    for attempt in range(3):
+        if not tap_answer():
+            break
+        if not sliced_line():
+            got_feedback = True
+            shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
+            tap_clickable("Next", "Finish", timeout=4)
+            time.sleep(2)
+            break
+        print(f"  feedback: question {attempt + 1} left a line sliced under the "
+              f"counter; trying the next question")
         tap_clickable("Next", "Finish", timeout=4)
         time.sleep(2)
+    if not got_feedback:
+        print("::warning::no clean answered frame after three questions")
     # Six more answers, the first option each time, which is what a user does
     # when they are working quickly. Whatever mix of right and wrong comes out is
     # the app's own doing: wrong ones land in Review, and all of them count in
@@ -841,6 +858,34 @@ def tap_answer():
         if plate_letter(text) and (y1 + y2) / 2 > h * 0.3:
             tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
             time.sleep(2)
+            return True
+    return False
+
+
+def counter_cut():
+    """The y of the counter's bottom edge, from the dump.
+
+    The fixed fraction this used to be - 11.5% of the screen - sat well above the
+    real edge on a 2796-tall display, so a question stem sliced by the counter was
+    reported clean and shipped: run 51501331806's answered frame carries half a
+    line of the question under "Question 1 of 20"."""
+    nodes, _ = dump()
+    for text, _x1, _y1, _x2, y2, _cl in nodes or []:
+        if re.match(r"^Question \d+ of \d+", (text or "").strip()):
+            return y2 + 2
+    w, h = size() or (0, 0)
+    return int(h * 0.115) if h else 0
+
+
+def sliced_line():
+    """True when a line of text is cut by the counter's bottom edge."""
+    cut = counter_cut()
+    w, h = size() or (0, 0)
+    if not cut or not h:
+        return False
+    nodes, _ = dump()
+    for _t, _x1, y1, _x2, y2, _c in nodes or []:
+        if 0 < y1 < cut < y2 and h * 0.02 < (y2 - y1) < h * 0.4:
             return True
     return False
 
