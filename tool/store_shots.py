@@ -17,6 +17,7 @@ is never missing in between.
 
 Usage: python3 tool/store_shots.py build/app/outputs/flutter-apk/app-release.apk
 """
+import json
 import os
 import re
 import shutil
@@ -557,16 +558,41 @@ def capture_size(px, dpi, tag):
         shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
         tap_clickable("Next", "Finish", timeout=4)
         time.sleep(2)
-    # Four more answers, the first option each time, which is what a user does
+    # Six more answers, the first option each time, which is what a user does
     # when they are working quickly. Whatever mix of right and wrong comes out is
     # the app's own doing: wrong ones land in Review, and all of them count in
-    # Stats.
-    for _ in range(4):
+    # Stats. Six rather than four because a first-option guess is right about one
+    # time in four, and the Review frame needs real missed rows on it.
+    for _ in range(6):
         if not answer_one():
             break
     # The quiz is a pushed route with no bottom navigation, so the walk comes
     # back out of it before reaching for a tab.
     back_to_tabs()
+    # Stats is only worth a frame when it shows a learner rather than a blank
+    # dashboard: six of seven categories with no bar and three on a bare 0% read
+    # as a broken page, not as a new account (the author's ruling, 2026-12-24).
+    # So the walk enters the rooms the app offers and answers three questions in
+    # each. It answers them with the app's own key: the bank ships in
+    # assets/questions with the answer index in it, and tapping the option the app
+    # marks correct is what a learner who studied does. Nothing is written into
+    # storage - every count on the stats screen is the app's tally of taps made
+    # here.
+    right = wrong = 0
+    for title in CATEGORIES:
+        tap_nav("Rooms")
+        if not open_room(title):
+            continue
+        for _ in range(3):
+            got = tap_correct()
+            if got is None:
+                break
+            right += got == "right"
+            wrong += got == "wrong"
+            tap_clickable("Next", "Finish", timeout=4)
+            time.sleep(2)
+        back_to_tabs()
+    print(f"  aimed practice: {right} right, {wrong} wrong across the rooms")
     # Stats is the Tour screen's own app-bar action, so the walk goes to that tab
     # first rather than assuming which tab it was left on.
     tap_nav("Tour")
@@ -584,6 +610,130 @@ def capture_size(px, dpi, tag):
     shot(f"{tag}_07_review", "Review")
     tap_nav("Settings")
     shot(f"{tag}_08_settings", "Settings")
+
+
+# The rooms in the order the app lists them: one per exam section. The stats
+# screen breaks accuracy down by these, so each one the walk visits gets a bar.
+CATEGORIES = [
+    "Ownership & Rights", "Contracts & Agency", "Fair Housing & Law",
+    "Valuation & Finance", "Real Estate Math", "RESPA & Settlement",
+    "Title & Land Description",
+]
+
+BANK = {}
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+
+
+def load_bank():
+    """question text -> the choice the app marks correct, from assets/questions.
+
+    Reading the key is not writing state: the walk taps the option the app itself
+    calls correct, exactly as a learner who knows the material would. Nothing is
+    put into the app's storage, so every number the frames show is still the
+    app's own count of real taps."""
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    root = os.path.join(here, "assets", "questions")
+    if not os.path.isdir(root):
+        print(f"::warning::no question bank at {root}; the walk answers blind")
+        return
+    for name in sorted(os.listdir(root)):
+        if not name.endswith(".json") or name == "manifest.json":
+            continue
+        with open(os.path.join(root, name), encoding="utf-8") as f:
+            data = json.load(f)
+        for q in data.get("questions", []):
+            try:
+                correct = q["choices"][q["answer"]]
+            except (KeyError, IndexError, TypeError):
+                continue
+            BANK[norm(q.get("q"))] = correct
+    print(f"  answer key: {len(BANK)} questions from {root}")
+
+
+def bank_entry(nodes):
+    """The bank row for the question on screen, or None when it is not one."""
+    letters = [n for n in nodes if re.fullmatch(r"[A-D]", (n[0] or "").strip())]
+    if not letters:
+        return None
+    # The stem is the long text above the first option letter.
+    top = min(n[2] for n in letters)
+    stems = [n for n in nodes
+             if len((n[0] or "").strip()) > 20 and n[4] <= top + 4]
+    if not stems:
+        return None
+    key = norm(max(stems, key=lambda n: len(n[0]))[0])
+    if key in BANK:
+        return BANK[key]
+    # A long stem can be clipped in the dump, so a long shared prefix is enough.
+    for k, v in BANK.items():
+        if len(key) > 40 and (k.startswith(key[:40]) or key.startswith(k[:40])):
+            return v
+    return None
+
+
+def tap_correct():
+    """Answer with the app's own key, then say whether the app agreed.
+
+    Returns 'right', 'wrong', or None when there is no question on screen. The
+    answer is checked against the app's reply rather than assumed: the walk is
+    not allowed to claim an accuracy the app did not compute."""
+    nodes, _ = dump()
+    correct = bank_entry(nodes or [])
+    if correct is None:
+        print("  key: no bank row for this stem, falling back to the first option")
+        return "wrong" if tap_answer() else None
+    target = norm(correct)
+    best = None
+    for text, x1, y1, x2, y2, _cl in nodes or []:
+        nt = norm(text)
+        if not nt or re.fullmatch(r"[a-d]", nt):
+            continue
+        hit = (nt == target
+               or (len(target) > 10 and nt.startswith(target[:40]))
+               or (len(nt) > 10 and target.startswith(nt[:40])))
+        if hit and (best is None or len(nt) > len(best[0])):
+            best = (nt, x1, y1, x2, y2)
+    if best is None:
+        print("  key: matched the question but not its answer on screen")
+        return "wrong" if tap_answer() else None
+    tap_xy((best[1] + best[3]) // 2, (best[2] + best[4]) // 2, "answer (key)")
+    time.sleep(2)
+    _, xml = dump()
+    return "wrong" if "Incorrect" in (xml or "") else "right"
+
+
+def open_room(title):
+    """Tap a room card on the Rooms screen, scrolling the list to reach it.
+
+    The room cards sit below the quick modes, so most of them start below the
+    fold. A title in the dump is not a card on screen: the tap has to land inside
+    the display, so only a node whose centre is on screen counts."""
+    w, h = size() or (0, 0)
+    if not w or not h:
+        return False
+    # The previous room left the list scrolled, so start from the top.
+    for _ in range(3):
+        adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.35)),
+            str(w // 2), str(int(h * 0.85)), "250")
+        time.sleep(1)
+    for _ in range(8):
+        nodes, _ = dump()
+        for text, x1, y1, x2, y2, _cl in nodes or []:
+            if not (text or "").strip().startswith(title):
+                continue
+            cy = (y1 + y2) // 2
+            if 0 < cy < h * 0.90:
+                tap_xy((x1 + x2) // 2, cy, f"room {title!r}")
+                time.sleep(3)
+                return True
+        adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.80)),
+            str(w // 2), str(int(h * 0.45)), "250")
+        time.sleep(2)
+    print(f"::warning::room card {title!r} never came on screen")
+    return False
 
 
 def tap_answer():
@@ -641,6 +791,7 @@ def answer_one():
 
 def main():
     apk = sys.argv[1]
+    load_bank()
     os.makedirs(f"{OUT}/rejected", exist_ok=True)
     sh("adb", "install", "-r", apk, check=True)
     print("INSTALLED", apk)
