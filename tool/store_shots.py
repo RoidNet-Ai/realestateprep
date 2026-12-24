@@ -693,7 +693,7 @@ def load_bank():
 
 def bank_entry(nodes):
     """The bank row for the question on screen, or None when it is not one."""
-    letters = [n for n in nodes if re.fullmatch(r"[A-D]", (n[0] or "").strip())]
+    letters = [n for n in nodes if plate_letter(n[0])]
     if not letters:
         return None
     # The stem is the long text above the first option letter.
@@ -727,13 +727,17 @@ def tap_correct():
     best = None
     for text, x1, y1, x2, y2, _cl in nodes or []:
         nt = norm(text)
-        if not nt or re.fullmatch(r"[a-d]", nt):
+        if not nt:
             continue
-        hit = (nt == target
-               or (len(target) > 10 and nt.startswith(target[:40]))
-               or (len(nt) > 10 and target.startswith(nt[:40])))
-        if hit and (best is None or len(nt) > len(best[0])):
-            best = (nt, x1, y1, x2, y2)
+        # The plate's label is "A\nEarnest money", which normalises to
+        # "a earnest money": the letter comes off before the option text is
+        # compared with the key.
+        body = nt.split(" ", 1)[1] if plate_letter(text) else nt
+        hit = (body == target
+               or (len(target) > 10 and body.startswith(target[:40]))
+               or (len(body) > 10 and target.startswith(body[:40])))
+        if hit and (best is None or len(body) > len(best[0])):
+            best = (body, x1, y1, x2, y2)
     if best is None:
         print("  key: matched the question but not its answer on screen")
         return "wrong" if tap_answer() else None
@@ -743,9 +747,20 @@ def tap_correct():
     return "wrong" if "Incorrect" in (xml or "") else "right"
 
 
+def plate_letter(text):
+    """The letter of an answer plate, or None.
+
+    uiautomator merges the letter and the option into one node, so the dump
+    reads "A\nEarnest money". A question stem can begin "A home sells for...",
+    which is why a letter-and-boundary test is not enough: the plate's letter is
+    followed by a newline, the stem's is followed by a space."""
+    m = re.match(r"^([A-D])\n", text or "")
+    return m.group(1) if m else None
+
+
 def room_opened(nodes):
     """True when the screen in hand is a question: the answer plates are on it."""
-    return any(re.fullmatch(r"[A-D]", (n[0] or "").strip()) for n in nodes or [])
+    return any(plate_letter(n[0]) for n in nodes or [])
 
 
 def open_room(title):
@@ -816,7 +831,7 @@ def tap_answer():
     nodes, _ = dump()
     h = (size() or (0, 0))[1] or 1
     for text, x1, y1, x2, y2, _cl in (nodes or []):
-        if re.match(r"^[A-D]\b", text or "") and (y1 + y2) / 2 > h * 0.3:
+        if plate_letter(text) and (y1 + y2) / 2 > h * 0.3:
             tap_xy((x1 + x2) // 2, (y1 + y2) // 2, "answer")
             time.sleep(2)
             return True
