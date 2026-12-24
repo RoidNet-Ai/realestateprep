@@ -10,14 +10,14 @@ name: Store captures from the real build (emulator)
 #
 # Nothing is uploaded to a store, and the artifact is not the set: the frames are
 # inspected at full size first, and only then copied into store/screenshots/en.
+#
+# Phone only, and that is a decision: the tablet job failed every run with
+# "gate control: no display size, cannot run the control" and the 2048x2732 AVD
+# puts the launcher's taskbar across the bottom of the frame - the same finding
+# that took the tablet job out of asvabprep and pmpprep.
 on:
   workflow_dispatch:
     inputs:
-      surface:
-        description: 'both | phone | tablet'
-        type: string
-        required: false
-        default: 'both'
   push:
     branches:
       - 'store/**'
@@ -29,7 +29,6 @@ on:
 
 jobs:
   phone:
-    if: ${{ inputs.surface == '' || inputs.surface == 'both' || inputs.surface == 'phone' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -91,45 +90,5 @@ jobs:
         if: always()
         with:
           name: store-captures-phone
-          path: store-shots/
-          if-no-files-found: warn
-
-  tablet:
-    if: ${{ inputs.surface == '' || inputs.surface == 'both' || inputs.surface == 'tablet' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-      - uses: subosito/flutter-action@v2
-        with:
-          channel: stable
-          cache: true
-      - run: flutter pub get
-      - name: Build release APK for emulator (x86_64, same code)
-        run: flutter build apk --release --target-platform android-x64
-      - name: Enable KVM
-        run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules
-          sudo udevadm trigger --name-match=kvm
-      - name: Capture on emulator (tablet)
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
-          profile: pixel_tablet
-          disable-animations: true
-          emulator-options: -no-window -no-audio -no-boot-anim -no-snapshot -gpu off
-          script: |
-            SIZES="2048x2732:320" python3 tool/store_shots.py build/app/outputs/flutter-apk/app-release.apk
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: store-captures-tablet
           path: store-shots/
           if-no-files-found: warn

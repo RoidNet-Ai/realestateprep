@@ -589,21 +589,34 @@ def capture_size(px, dpi, tag):
     # when it is not. Nudging the scroll instead was tried and it either hides
     # more of the question or pushes Next off the bottom of the frame.
     got_feedback = False
-    for attempt in range(3):
+    for attempt in range(6):
         if not tap_answer():
             break
-        if not sliced_line():
+        # Revealing the explanation scrolls the question stem out of view, and a
+        # frame of four plates with nothing asking anything reads as a broken
+        # screen (the author's ruling). Scroll back until the stem's first line is
+        # below the counter, then take the frame only if it reads and nothing is
+        # sliced. Next may run past the bottom edge; that is expected.
+        w, h = size() or (0, 0)
+        for _ in range(3):
+            if stem_readable() and not sliced_line():
+                break
+            if w and h:
+                adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.35)),
+                    str(w // 2), str(int(h * 0.44)), "250")
+                time.sleep(2)
+        if stem_readable() and not sliced_line():
             got_feedback = True
             shot(f"{tag}_04_feedback", "Correct", "Incorrect", "Explanation")
             tap_clickable("Next", "Finish", timeout=4)
             time.sleep(2)
             break
-        print(f"  feedback: question {attempt + 1} left a line sliced under the "
+        print(f"  feedback: question {attempt + 1} does not read whole above the "
               f"counter; trying the next question")
         tap_clickable("Next", "Finish", timeout=4)
         time.sleep(2)
     if not got_feedback:
-        print("::warning::no clean answered frame after three questions")
+        print("::warning::no answered frame with a readable stem after six questions")
     # Six more answers, the first option each time, which is what a user does
     # when they are working quickly. Whatever mix of right and wrong comes out is
     # the app's own doing: wrong ones land in Review, and all of them count in
@@ -875,6 +888,31 @@ def counter_cut():
             return y2 + 2
     w, h = size() or (0, 0)
     return int(h * 0.115) if h else 0
+
+
+def stem_readable():
+    """True when the question reads from its first line and nothing is sliced.
+
+    The author's ruling on the answered frame: four plates with no question above
+    them reads as a screen that lost its content, which is worse than a cut line,
+    and Next running past the bottom edge is fine. So the frame needs the stem's
+    lines whole, and the app scrolls the stem out of view when it reveals the
+    explanation - so the walk scrolls back until the stem is readable."""
+    cut = counter_cut()
+    nodes, _ = dump()
+    plates = [n for n in nodes or [] if plate_letter(n[0])]
+    if not plates:
+        return False
+    top = min(p[2] for p in plates)
+    # The stem is the long text above the first plate. It reads only if it starts
+    # below the counter - a node whose top is under the counter is the case this
+    # frame was refused for.
+    stems = [n for n in nodes or []
+             if len((n[0] or "").strip()) > 25
+             and not plate_letter(n[0])
+             and n[2] >= cut - 4
+             and n[4] <= top + 8]
+    return bool(stems)
 
 
 def sliced_line():
