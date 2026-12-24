@@ -614,7 +614,11 @@ def clear_sliced_text():
     cut = int(h * 0.115)
     for _ in range(3):
         nodes, _ = dump()
-        sliced = any(y1 < cut < y2 and (y2 - y1) > h * 0.02
+        # Containers straddle every line on the screen: the root view starts at
+        # y=0 and ends at the bottom, so a test that counts it fires on a good
+        # frame. Only a node that starts below the top edge and is shorter than
+        # 40% of the screen can be a line of text sliced by the scroll.
+        sliced = any(0 < y1 < cut < y2 and h * 0.02 < (y2 - y1) < h * 0.4
                      for _t, _x1, y1, _x2, y2, _c in (nodes or []))
         if not sliced:
             return
