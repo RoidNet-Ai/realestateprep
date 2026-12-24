@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import 'package:clock/clock.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -129,7 +130,9 @@ class ProgressData {
       totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
 
   static String _today() {
-    final d = DateTime.now();
+    // clock.now(), not the wall clock: a store frame is rendered at a pinned instant so the
+    // date it draws cannot age. With nothing pinned clock.now() is the wall clock exactly.
+    final d = clock.now();
     return '${d.year.toString().padLeft(4, '0')}-'
         '${d.month.toString().padLeft(2, '0')}-'
         '${d.day.toString().padLeft(2, '0')}';
@@ -145,7 +148,7 @@ class ProgressData {
 
   int get streak {
     var n = 0;
-    var day = DateTime.now();
+    var day = clock.now();
     if ((daily[_today()] ?? 0) == 0) {
       day = day.subtract(const Duration(days: 1));
     }

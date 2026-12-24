@@ -9,6 +9,8 @@ library;
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:clock/clock.dart';
+
 import 'package:realestateprep/core/l10n/strings.dart';
 import 'package:realestateprep/features/exam/exam_page.dart';
 import 'package:realestateprep/features/home/home_page.dart';
@@ -146,13 +148,19 @@ Future<void> _pumpScreen(
 }
 
 
+/// The instant every frame is drawn at. These frames print today's count and a streak, so a
+/// capture taken on the wall clock asserts the day it was shot: the frame goes red the next
+/// day and the store page carries a date that ages. Pinned, both problems go away at once.
+final DateTime kShotAt = DateTime.utc(2026, 12, 21, 9, 30);
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  testWidgets('generate store screenshots', (tester) async {
+  testWidgets('generate store screenshots',
+      (tester) => withClock(Clock.fixed(kShotAt), () async {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
-    final today = DateTime.now().toIso8601String().substring(0, 10);
+    final today = kShotAt.toIso8601String().substring(0, 10);
     // Real question ids: every category prefix, seven answered each, six of
     // them right, and one more answered wrong. Per-category accuracy on the
     // stats screen comes from these, so invented prefixes leave the table at
@@ -338,5 +346,5 @@ void main() {
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('08_dark_home');
     }
-  });
+  }));
 }

@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:clock/clock.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -90,7 +91,7 @@ class HomePage extends ConsumerWidget {
                               .unlockedOnly(
                                   allAsync.value ?? const <Question>[]);
                           if (all.isEmpty) return;
-                          final now = DateTime.now();
+                          final now = clock.now();
                           final day = DateTime(now.year, now.month, now.day)
                                   .millisecondsSinceEpoch ~/
                               86400000;
