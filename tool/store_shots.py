@@ -404,6 +404,7 @@ def pro_control():
         # walk waits for the card itself, and with it on it requires the home
         # content up and the card absent on three consecutive reads.
         card = False
+        saw_home = False
         home = ("Walk through the rooms", "Exam simulator", "Missed questions",
                 "Question of the day")
         deadline = time.time() + (40 if not enabled else 25)
@@ -412,13 +413,41 @@ def pro_control():
             _, xml = dump()
             if "Golden key" in xml:
                 card = True
+                saw_home = True
                 break
-            if enabled and any(t in xml for t in home):
-                clean += 1
-                if clean >= 3:
+            if any(t in xml for t in home):
+                saw_home = True
+                if enabled:
+                    clean += 1
+                    if clean >= 3:
+                        card = False
+                        break
+            time.sleep(2)
+        # Run 51473554383 read this pass as "the card does not follow the
+        # entitlement" when the app had hit an ANR on launch and never drew the
+        # tour screen at all: the reading was about a stuck device, not the seed.
+        # Say which of the two it was, and give a device that never got there one
+        # relaunch before the control is called broken.
+        if not saw_home:
+            print(f"  pro control: entitlement {'on' if enabled else 'off'} never "
+                  f"reached the home screen; relaunching that pass once")
+            launch()
+            walk_in()
+            for _ in range(20):
+                _, xml = dump()
+                if "Golden key" in xml:
+                    card = True
+                    saw_home = True
+                    break
+                if any(t in xml for t in home):
+                    saw_home = True
                     card = False
                     break
-            time.sleep(2)
+                time.sleep(2)
+            if not saw_home:
+                print(f"::error::pro control: entitlement {'on' if enabled else 'off'} "
+                      f"never reached the home screen on two launches, so this pass "
+                      f"proves nothing either way")
         seen[enabled] = card
         open(f"{OUT}/pro_control_{'on' if enabled else 'off'}.xml", "w").write(xml)
         print(f"  pro control: entitlement {'on' if enabled else 'off'} -> "
@@ -578,11 +607,13 @@ def capture_size(px, dpi, tag):
     # marks correct is what a learner who studied does. Nothing is written into
     # storage - every count on the stats screen is the app's tally of taps made
     # here.
-    right = wrong = 0
+    global BAD
+    right = wrong = rooms = 0
     for title in CATEGORIES:
         tap_nav("Rooms")
         if not open_room(title):
             continue
+        rooms += 1
         for _ in range(3):
             got = tap_correct()
             if got is None:
@@ -592,7 +623,14 @@ def capture_size(px, dpi, tag):
             tap_clickable("Next", "Finish", timeout=4)
             time.sleep(2)
         back_to_tabs()
-    print(f"  aimed practice: {right} right, {wrong} wrong across the rooms")
+    print(f"  aimed practice: {right} right, {wrong} wrong across {rooms} rooms")
+    # The author's ruling is an outcome, not a count: at least five categories
+    # carrying a real bar. A set that cannot show that is the wall of dashes he
+    # ruled out, so the run refuses to publish rather than shipping it.
+    if rooms < 5:
+        print(f"::error::only {rooms} of {len(CATEGORIES)} rooms opened a question; "
+              f"the stats frame would be the wall of dashes the author ruled out")
+        BAD += 1
     # Stats is the Tour screen's own app-bar action, so the walk goes to that tab
     # first rather than assuming which tab it was left on.
     tap_nav("Tour")
@@ -705,6 +743,11 @@ def tap_correct():
     return "wrong" if "Incorrect" in (xml or "") else "right"
 
 
+def room_opened(nodes):
+    """True when the screen in hand is a question: the answer plates are on it."""
+    return any(re.fullmatch(r"[A-D]", (n[0] or "").strip()) for n in nodes or [])
+
+
 def open_room(title):
     """Tap a room card on the Rooms screen, scrolling the list to reach it.
 
@@ -728,7 +771,25 @@ def open_room(title):
             if 0 < cy < h * 0.90:
                 tap_xy((x1 + x2) // 2, cy, f"room {title!r}")
                 time.sleep(3)
-                return True
+                nodes2, xml2 = dump()
+                if room_opened(nodes2):
+                    return True
+                # Run 51473554383 tapped all seven room cards and opened no
+                # question in any of them, and the walk then reported "no bank
+                # row for this stem" as if the question were merely unknown. One
+                # more tap at the same point, and the screen that came back is
+                # kept so the reason is inspectable instead of guessed at.
+                tap_xy((x1 + x2) // 2, cy, f"room {title!r} (retry)")
+                time.sleep(3)
+                nodes2, xml2 = dump()
+                if room_opened(nodes2):
+                    return True
+                os.makedirs(f"{OUT}/rejected", exist_ok=True)
+                slug = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
+                open(f"{OUT}/rejected/ROOM_{slug}.xml", "w").write(xml2 or "")
+                print(f"::error::room {title!r} opened no question; the screen is "
+                      f"saved as rejected/ROOM_{slug}.xml")
+                return False
         adb("shell", "input", "swipe", str(w // 2), str(int(h * 0.80)),
             str(w // 2), str(int(h * 0.45)), "250")
         time.sleep(2)
