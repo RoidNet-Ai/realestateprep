@@ -595,9 +595,14 @@ def capture_size(px, dpi, tag):
     for _ in range(6):
         if not answer_one():
             break
-    # The quiz is a pushed route with no bottom navigation, so the walk comes
-    # back out of it before reaching for a tab.
-    back_to_tabs()
+    # The quiz is a pushed route with no bottom navigation. Run 51493666497
+    # tried the ladder - the app bar's Back, then the end-session dialog's own
+    # End button four times - and never got back to the tabs, so every room was
+    # then looked for on a screen that had none. The app writes each answer as it
+    # is given, so the session is left the blunt way instead: stop the app and
+    # start it again, which lands on the tabs with the progress already saved.
+    launch()
+    walk_in()
     # Stats is only worth a frame when it shows a learner rather than a blank
     # dashboard: six of seven categories with no bar and three on a bare 0% read
     # as a broken page, not as a new account (the author's ruling, 2026-12-24).
@@ -622,7 +627,9 @@ def capture_size(px, dpi, tag):
             wrong += got == "wrong"
             tap_clickable("Next", "Finish", timeout=4)
             time.sleep(2)
-        back_to_tabs()
+        # Same reason as above: a live session is left by relaunching.
+        launch()
+        walk_in()
     print(f"  aimed practice: {right} right, {wrong} wrong across {rooms} rooms")
     # The author's ruling is an outcome, not a count: at least five categories
     # carrying a real bar. A set that cannot show that is the wall of dashes he
