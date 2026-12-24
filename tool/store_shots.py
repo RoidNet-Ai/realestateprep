@@ -65,12 +65,20 @@ def adb(*args):
 
 
 def size():
-    out = adb("shell", "wm", "size")
-    m = re.search(r"Override size:\s*(\d+)x(\d+)", out) or \
-        re.search(r"Physical size:\s*(\d+)x(\d+)", out)
-    if not m:
-        return None
-    return int(m.group(1)), int(m.group(2))
+    """The display size, asked three times.
+
+    Run 51523021306's tablet job read "display 2048x2732" one step earlier and
+    then reported "no display size, cannot run the control" in the gate control:
+    on a slow emulator a single `wm size` can come back empty, and a gate that
+    cannot measure the display is not a gate. Ask again before giving up."""
+    for _ in range(3):
+        out = adb("shell", "wm", "size")
+        m = re.search(r"Override size:\s*(\d+)x(\d+)", out) or \
+            re.search(r"Physical size:\s*(\d+)x(\d+)", out)
+        if m:
+            return int(m.group(1)), int(m.group(2))
+        time.sleep(2)
+    return None
 
 
 def dump():
