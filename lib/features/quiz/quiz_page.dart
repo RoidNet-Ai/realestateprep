@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:clock/clock.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -144,7 +145,11 @@ class _QuizPageState extends ConsumerState<QuizPage> {
         passed: outcome.correctCount >=
             (config.questions.length * AppConfig.passScore).ceil(),
         secondsUsed: outcome.secondsUsed,
-        dateIso: DateTime.now().toIso8601String(),
+        // clock.now(), not the wall clock: the attempt date was the last day-read in
+        // the app still reading DateTime.now(), and a half-converted app is the one
+        // where nobody can tell from a row whether it is right. With nothing pinned
+        // this is the wall clock exactly.
+        dateIso: clock.now().toIso8601String(),
       ));
     }
     if (!mounted) return;
