@@ -228,7 +228,7 @@ SETS = [
     # folder, count, tablet, canvas, frame_w, head, sub, top_head, frame_top
     ("apple-iphone", 10, False, (1290, 2796), 1040, 104, 44, 96, 560),
     ("apple-ipad", 10, True, (2048, 2732), 1640, 112, 48, 96, 560),
-    ("play-phone", 8, False, (1080, 1920), 780, 70, 34, 58, 380),
+    ("play-phone", 8, False, (1080, 1920), 680, 70, 34, 54, 356),
     ("play-7in", 8, True, (1200, 1920), 980, 72, 36, 56, 384),
     ("play-10in", 8, True, (1600, 2560), 1320, 94, 44, 80, 500),
 ]
@@ -253,7 +253,10 @@ def main():
         assert img.size == size, (fname, img.size)
         img.save(os.path.join(OUT, fname), optimize=True)
         print(fname, img.size)
-    ic = Image.open(ICON).convert("RGB").resize((512, 512), Image.LANCZOS)
+    ic = Image.open(ICON).convert("RGB")
+    inset = int(ic.width * 0.035)
+    ic = ic.crop((inset, inset, ic.width - inset, ic.height - inset))
+    ic = ic.resize((512, 512), Image.LANCZOS)
     ic.save(os.path.join(OUT, "icon-512.png"), optimize=True)
     print("icon-512.png", ic.size)
 
