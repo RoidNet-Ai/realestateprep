@@ -26,16 +26,16 @@ DARK = (13, 32, 27)
 
 # screen, headline lines, subline, crop-bottom fraction (phone, tablet)
 SCREENS = [
-    ("01_home", ["Get the keys", "to your license"], "588 questions, room by room", (0.79, 0.855)),
+    ("01_home", ["Get the keys", "to your license"], "588 questions, room by room", (0.765, 0.855)),
     ("02_quiz", ["Every answer", "explained"], "With the source behind it", (1.00, 0.58)),
-    ("03_practice", ["7 rooms, one for", "each section"], "Ownership to settlement", (0.795, 0.86)),
-    ("04_exam", ["Timed mock", "exams"], "50 questions at real exam pace", (0.885, 0.70)),
+    ("03_practice", ["7 rooms, one for", "each section"], "Ownership to settlement", (0.775, 0.86)),
+    ("04_exam", ["Timed mock", "exams"], "50 questions at real exam pace", (0.875, 0.70)),
     ("05_stats", ["See where", "you stand"], "Accuracy in every section", (0.98, 0.72)),
-    ("06_cheatsheet", ["Terms and", "formulas"], "The cheat sheet in your pocket", (0.805, 0.455)),
+    ("06_cheatsheet", ["Terms and", "formulas"], "The cheat sheet in your pocket", (0.805, 0.42)),
     ("07_dark_quiz", ["Fair housing,", "made clear"], "Easy on the eyes at night", (1.00, 0.58)),
-    ("08_review", ["Save the", "hard ones"], "Bookmarks for later review", (0.62, 0.50)),
+    ("08_review", ["Save the", "hard ones"], "Bookmarks for later review", (0.52, 0.50)),
     ("09_math", ["Real estate math,", "step by step"], "Every formula worked out", (1.00, 0.58)),
-    ("10_results", ["Results that", "teach you"], "See every missed answer", (0.80, 0.80)),
+    ("10_results", ["Results that", "teach you"], "See every missed answer", (0.765, 0.80)),
 ]
 for _, lines, sub, _ in SCREENS:
     text = " ".join(lines + [sub]).lower()
@@ -155,6 +155,8 @@ def framed(w, h, name, lines, sub, crop, tablet, frame_w, head_size,
            sub_size, top_head, frame_top):
     img = canvas(w, h)
     headline(img, lines, sub, w // 2, top_head, head_size, sub_size)
+    if tablet and crop < 0.5:
+        frame_w = int(w * 0.88)
     bottom = device(img, screen_path(name, tablet), w // 2, frame_top,
                     frame_w, crop, tablet=tablet, max_bottom=h - int(h * 0.035))
     if h - bottom > int(h * 0.075):
@@ -185,7 +187,7 @@ def feature():
            font=font(FONT_B, 32), fill=GOLD_L)
     d.text((300, 342), "Every answer explained",
            font=font(FONT_B, 30), fill=IVORY)
-    device(img, screen_path("01_home", False), 934, 56, 168, 0.79,
+    device(img, screen_path("01_home", False), 934, 56, 168, 0.765,
            max_bottom=h + 260)
     return img.convert("RGB")
 
