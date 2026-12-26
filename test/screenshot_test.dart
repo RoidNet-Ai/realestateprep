@@ -356,6 +356,10 @@ void main() {
                   secondsUsed: 1500)),
           prefs);
       await shot('10_results');
+
+      // Results leaves a timer running; park on home so the test can end.
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await tester.pump(const Duration(seconds: 2));
     }
   }));
 }
