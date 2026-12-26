@@ -5,7 +5,7 @@ Status: **contract only, no composer yet.** Dated 2026-12-26.
 The five panels in `store/screenshots/en/` are a draft. They were framed from
 release-build emulator screens on 2026-12-17, before this app had its own AdMob
 app, and the ad slot at the foot of every card is therefore a Google test ad
-(`store/screenshots/README.md`, `docs/admob-blocker.md`). The repo says to
+(`store/screenshots/README.md`, `docs/admob-blocker-history.md`). The repo says to
 regenerate the whole set once real ad ids exist, and the ids have since landed
 (`lib/core/ads/ad_config.dart`, pinned 2026-12-18). So the set is due to be
 redone, and a composer written against the draft would automate art that is
@@ -23,6 +23,12 @@ Per `store/screenshots/README.md`:
 
 The composer writes the frame directory and the manifest. The manifest is never
 written by hand.
+
+## Why there is no composer yet
+
+The panels need a release-build emulator capture with real ads on screen, and that
+needs a device. Until one exists there is nothing for a composer to draw from, so
+its absence here is the agreed stopping point, not an oversight.
 
 ## Inputs
 

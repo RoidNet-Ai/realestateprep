@@ -70,6 +70,6 @@ Bank is 588 questions (doubled from 294 on 2026-12-17); rivals carry 600-1,500+,
   created until the apps are created in the consoles; public SDK keys
   still need to be added as repo secrets RC_ANDROID_KEY / RC_IOS_KEY.
 - Ads: all 5 formats wired. AdMob app does not exist yet and API
-  create returns 403; test ids until created. See docs/admob-blocker.md.
+  create returned 403 on 2026-12-17; real ids were pinned 2026-12-18. See docs/admob-blocker-history.md.
 - Competitor study: docs/competitor-study.md. Review notes:
   docs/store/app-review-notes.txt. Not submitted to any store.
