@@ -37,10 +37,13 @@ Future<void> _loadFonts() async {
   final roboto = FontLoader('Roboto')
     ..addFont(b('test/fonts/Roboto-Regular.ttf'))
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
-    ..addFont(b('test/fonts/Roboto-Bold.ttf'))
-    // Check/cross glyphs on the results screen (Roboto has neither).
-    ..addFont(b('test/fonts/NotoSansSymbols2-Regular.ttf'));
+    ..addFont(b('test/fonts/Roboto-Bold.ttf'));
   await roboto.load();
+  // Check/cross glyphs on the results screen (Roboto has neither): a
+  // separate family, reached through fontFamilyFallback in _storeTheme.
+  final symbols = FontLoader('Symbols')
+    ..addFont(b('test/fonts/NotoSansSymbols2-Regular.ttf'));
+  await symbols.load();
   // The icon glyphs live in the engine's own Material font, which a widget
   // test does not load for you: without this every icon renders as an empty
   // box and the frames misrepresent the screens. The path comes from the SDK
@@ -84,8 +87,10 @@ ButtonStyle? _familyButton(ButtonStyle? style) => style?.copyWith(
 ThemeData _storeTheme(Brightness brightness) {
   final base = AppTheme.build(brightness);
   return base.copyWith(
-    textTheme: base.textTheme.apply(fontFamily: 'Roboto'),
-    primaryTextTheme: base.primaryTextTheme.apply(fontFamily: 'Roboto'),
+    textTheme: base.textTheme
+        .apply(fontFamily: 'Roboto', fontFamilyFallback: ['Symbols']),
+    primaryTextTheme: base.primaryTextTheme
+        .apply(fontFamily: 'Roboto', fontFamilyFallback: ['Symbols']),
     appBarTheme: base.appBarTheme.copyWith(
       titleTextStyle:
           base.appBarTheme.titleTextStyle?.copyWith(fontFamily: 'Roboto'),
@@ -200,7 +205,7 @@ void main() {
         'attempts': demoAttempts,
         'correct': demoCorrect,
         'missedStreak': demoMissed,
-        'bookmarks': <String>['ow-035', 'lw-028', 'ma-026'],
+        'bookmarks': <String>['ow-035', 'lw-019', 'ma-026'],
         'exams': <dynamic>[
           {
             'categoryId': 'mixed',
@@ -246,7 +251,7 @@ void main() {
       // of the question under the app bar. Ease back a little: the picked
       // questions are short enough that the whole stem and the whole source
       // line then fit in one frame.
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 50));
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 85));
       await tester.pumpAndSettle();
     }
 
@@ -299,7 +304,7 @@ void main() {
       await shot('06_cheatsheet');
 
       _bright = Brightness.dark;
-      final hq = run(hazmat, 'lw-028'); // zoning
+      final hq = run(hazmat, 'lw-019'); // steering, fair housing
       await _pumpScreen(
           tester,
           QuizPage(
