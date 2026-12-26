@@ -205,7 +205,7 @@ void main() {
         'attempts': demoAttempts,
         'correct': demoCorrect,
         'missedStreak': demoMissed,
-        'bookmarks': <String>['ow-035', 'lw-019', 'ma-026'],
+        'bookmarks': <String>['ow-035', 'lw-028', 'ma-026'],
         'exams': <dynamic>[
           {
             'categoryId': 'mixed',
@@ -251,7 +251,7 @@ void main() {
       // of the question under the app bar. Ease back a little: the picked
       // questions are short enough that the whole stem and the whole source
       // line then fit in one frame.
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 85));
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 50));
       await tester.pumpAndSettle();
     }
 
@@ -281,7 +281,7 @@ void main() {
       await _pumpScreen(tester, const StatsPage(), prefs);
       await shot('05_stats');
 
-      final qs = run(general, 'ow-035'); // eminent domain
+      final qs = run(general, 'ow-028'); // lien priority, short choices
       await _pumpScreen(
           tester,
           QuizPage(
