@@ -290,6 +290,13 @@ void main() {
       await answered(qs, 'ownership', false);
       await showSource();
       await shot('02_quiz');
+      // 04_exam and 06_practice photograph the same screen: both pages open on a
+      // question with its four options, and the two frames came out 0.43% of the
+      // screen apart. The store set carried both, under two different captions,
+      // until the frame check refused the pair on 26 December and 04 was dropped
+      // from the set. One of these two shots should become a screen the set does
+      // not have - the exam's timer, or a results screen - the next time the shots
+      // change, rather than being regenerated as a second copy.
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
 
