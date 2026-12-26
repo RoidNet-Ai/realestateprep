@@ -37,7 +37,9 @@ Future<void> _loadFonts() async {
   final roboto = FontLoader('Roboto')
     ..addFont(b('test/fonts/Roboto-Regular.ttf'))
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
-    ..addFont(b('test/fonts/Roboto-Bold.ttf'));
+    ..addFont(b('test/fonts/Roboto-Bold.ttf'))
+    // Check/cross glyphs on the results screen (Roboto has neither).
+    ..addFont(b('test/fonts/NotoSansSymbols2-Regular.ttf'));
   await roboto.load();
   // The icon glyphs live in the engine's own Material font, which a widget
   // test does not load for you: without this every icon renders as an empty
@@ -244,7 +246,7 @@ void main() {
       // of the question under the app bar. Ease back a little: the picked
       // questions are short enough that the whole stem and the whole source
       // line then fit in one frame.
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 140));
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 50));
       await tester.pumpAndSettle();
     }
 
@@ -267,6 +269,13 @@ void main() {
             ...qs.where((q) => q.id != firstId).take(4),
           ];
 
+      // Home and stats first, before answering moves the seeded counts, so
+      // every frame shows the same progress numbers.
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('01_home');
+      await _pumpScreen(tester, const StatsPage(), prefs);
+      await shot('05_stats');
+
       final qs = run(general, 'ow-035'); // eminent domain
       await _pumpScreen(
           tester,
@@ -285,9 +294,6 @@ void main() {
 
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
-
-      await _pumpScreen(tester, const StatsPage(), prefs);
-      await shot('05_stats');
 
       await _pumpScreen(tester, const CheatSheetPage(), prefs);
       await shot('06_cheatsheet');
@@ -308,6 +314,8 @@ void main() {
 
       _bright = Brightness.light;
       await _pumpScreen(tester, const ReviewPage(), prefs);
+      await tester.tap(find.textContaining('Bookmarked'));
+      await tester.pumpAndSettle();
       await shot('08_review');
 
       final mq = run(math, 'ma-026'); // acres
@@ -348,9 +356,6 @@ void main() {
                   secondsUsed: 1500)),
           prefs);
       await shot('10_results');
-
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('01_home');
     }
   }));
 }
