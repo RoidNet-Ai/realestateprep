@@ -18,8 +18,9 @@ import 'package:realestateprep/features/quiz/quiz_page.dart';
 import 'package:realestateprep/features/quiz/session.dart';
 import 'package:realestateprep/features/stats/stats_page.dart';
 import 'package:realestateprep/features/practice/practice_page.dart';
-import 'package:realestateprep/features/search/search_page.dart';
-import 'package:realestateprep/features/settings/settings_page.dart';
+import 'package:realestateprep/features/cheatsheet/cheatsheet_page.dart';
+import 'package:realestateprep/features/review/review_page.dart';
+import 'package:realestateprep/features/quiz/results_page.dart';
 import 'package:realestateprep/core/models/question.dart';
 import 'package:realestateprep/core/data/question_repository.dart';
 import 'package:realestateprep/core/state/app_state.dart';
@@ -189,18 +190,15 @@ void main() {
     demoAttempts['td-008'] = 1; // the fiftieth answer, also wrong
     demoMissed['td-008'] = 0;
     SharedPreferences.setMockInitialValues({
-      // Store frames show the app a reader will actually see: the free tier,
-      // as it is before they have bought anything. The one thing a store set
-      // must not do is promise a screen the buyer cannot reach without paying.
-      // If the free tier looks thin in the art, the fix is a richer free tier
-      // or a line that says plainly what is behind the upgrade - not a photo of
-      // the upgrade.
-      'pro_cached': false,
+      // Store frames seed Pro (owner order 2026-12-26): no price, free or
+      // discount wording may appear in store art, in-screen included, and
+      // the golden-key card and locked counts only render for free users.
+      'pro_cached': true,
       'progress_v1': jsonEncode({
         'attempts': demoAttempts,
         'correct': demoCorrect,
         'missedStreak': demoMissed,
-        'bookmarks': <String>[],
+        'bookmarks': <String>['ow-035', 'lw-028', 'ma-026'],
         'exams': <dynamic>[
           {
             'categoryId': 'mixed',
@@ -226,6 +224,7 @@ void main() {
     final repo = QuestionRepository();
     final general = (await tester.runAsync(() => repo.questionsFor('ownership')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('law')))!;
+    final math = (await tester.runAsync(() => repo.questionsFor('math')))!;
 
     Future<void> shot(String name) async {
       _expectRealFont(tester);
@@ -235,32 +234,17 @@ void main() {
       );
     }
 
-    // Answering scrolls the page so the explanation is visible, which pushes
-    // the stem off the top of the screen. Bring it back before the shot so the
-    // frame shows the whole question.
-    Future<void> backToTop() async {
-      await tester.drag(find.byType(Scrollable).first, const Offset(0, 900));
-      await tester.pumpAndSettle();
-    }
-
-    // The frame promises the source behind the answer, so scroll until the
-    // source line is inside the frame, not below the fold.
-    Future<void> showSource() async {
-      final source = find.textContaining('Source');
-      if (source.evaluate().isEmpty) return;
-      await tester.scrollUntilVisible(
-        source.first,
-        200,
-        scrollable: find.byType(Scrollable).first,
-      );
-      await tester.pumpAndSettle();
-    }
-
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
       // One tap answers and shows the explanation immediately.
       await tester.tap(find.text(q.choices[pick]));
+      await tester.pumpAndSettle();
+      // Answering scrolls to the explanation, which can push the first line
+      // of the question under the app bar. Ease back a little: the picked
+      // questions are short enough that the whole stem and the whole source
+      // line then fit in one frame.
+      await tester.drag(find.byType(Scrollable).first, const Offset(0, 140));
       await tester.pumpAndSettle();
     }
 
@@ -272,39 +256,44 @@ void main() {
       _lang = lang;
       _bright = Brightness.light;
 
-      // A short stem and a short explanation, so the frame can hold the
-      // question, the explanation and its source line at once. The frame
-      // claims "every answer explained, with the source behind it", so the
-      // source line has to be inside it.
-      final shortQs = general
-          .where((q) => q.explanation.length <= 110 && q.question.length <= 95)
-          .toList();
-      final qs = (shortQs.length >= 5 ? shortQs : general).take(5).toList();
-      final quiz = QuizConfig(
-        title: Strings.debugTable[lang]!['cat_ownership']!,
-        questions: qs,
-        mode: QuizMode.practice,
-        categoryId: 'ownership',
-      );
-      await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-      await answered(qs, 'ownership', false);
-      await showSource();
+      // Short stems, short explanations and short sources, picked by id, so
+      // each quiz frame holds the whole question, the explanation and the
+      // whole source line at once with no scrolling. No choice or explanation
+      // below carries price, free or discount wording.
+      Question byId(List<Question> qs, String id) =>
+          qs.firstWhere((q) => q.id == id);
+      List<Question> run(List<Question> qs, String firstId) => [
+            byId(qs, firstId),
+            ...qs.where((q) => q.id != firstId).take(4),
+          ];
+
+      final qs = run(general, 'ow-035'); // eminent domain
+      await _pumpScreen(
+          tester,
+          QuizPage(
+              config: QuizConfig(
+                  title: Strings.debugTable[lang]!['cat_ownership']!,
+                  questions: qs,
+                  mode: QuizMode.practice,
+                  categoryId: 'ownership')),
+          prefs);
+      await answered(qs, 'ownership', true);
       await shot('02_quiz');
-      // 04_exam and 06_practice photograph the same screen: both pages open on a
-      // question with its four options, and the two frames came out 0.43% of the
-      // screen apart. The store set carried both, under two different captions,
-      // until the frame check refused the pair on 26 December and 04 was dropped
-      // from the set. One of these two shots should become a screen the set does
-      // not have - the exam's timer, or a results screen - the next time the shots
-      // change, rather than being regenerated as a second copy.
+
+      await _pumpScreen(tester, const PracticePage(), prefs);
+      await shot('03_practice');
+
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
 
-      await _pumpScreen(tester, const PracticePage(), prefs);
-      await shot('06_practice');
+      await _pumpScreen(tester, const StatsPage(), prefs);
+      await shot('05_stats');
+
+      await _pumpScreen(tester, const CheatSheetPage(), prefs);
+      await shot('06_cheatsheet');
 
       _bright = Brightness.dark;
-      final hq = hazmat.take(5).toList();
+      final hq = run(hazmat, 'lw-028'); // zoning
       await _pumpScreen(
           tester,
           QuizPage(
@@ -315,43 +304,53 @@ void main() {
                   categoryId: 'law')),
           prefs);
       await answered(hq, 'law', true);
-      await backToTop();
       await shot('07_dark_quiz');
 
       _bright = Brightness.light;
-      await _pumpScreen(tester, const SearchPage(), prefs);
-      await tester.enterText(find.byType(TextField), 'mortgage');
-      await tester.runAsync(
-          () => Future<void>.delayed(const Duration(milliseconds: 400)));
-      await tester.pumpAndSettle();
-      await shot('09_search');
-      await _pumpScreen(tester, const SettingsPage(), prefs);
-      await shot('10_settings');
+      await _pumpScreen(tester, const ReviewPage(), prefs);
+      await shot('08_review');
 
-      final dq = general.skip(7).take(5).toList();
+      final mq = run(math, 'ma-026'); // acres
       await _pumpScreen(
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: Strings.debugTable[lang]!['cat_ownership']!,
-                  questions: dq,
+                  title: Strings.debugTable[lang]!['cat_math']!,
+                  questions: mq,
                   mode: QuizMode.practice,
-                  categoryId: 'daily')),
+                  categoryId: 'math')),
           prefs);
-      await answered(dq, 'daily', true);
-      await backToTop();
-      await shot('11_daily');
+      await answered(mq, 'math', true);
+      await shot('09_math');
 
-      // Stats and both home frames come from the same finished state, so no
-      // two frames can show a different total for the same app.
-      _bright = Brightness.light;
-      await _pumpScreen(tester, const StatsPage(), prefs);
-      await shot('05_stats');
+      // A passed 20-question exam: 17 right, 3 missed, and the first missed
+      // card is the short eminent-domain question so its source line is whole.
+      final examQs = <Question>[
+        byId(general, 'ow-035'),
+        ...general.where((q) => q.id != 'ow-035').take(19),
+      ];
+      final answers = <int, int>{
+        for (var i = 0; i < examQs.length; i++)
+          i: (i == 0 || i == 5 || i == 11)
+              ? (examQs[i].answerIndex + 1) % examQs[i].choices.length
+              : examQs[i].answerIndex,
+      };
+      await _pumpScreen(
+          tester,
+          ResultsPage(
+              outcome: QuizOutcome(
+                  config: QuizConfig(
+                      title: 'All categories mixed',
+                      questions: examQs,
+                      mode: QuizMode.exam,
+                      categoryId: 'mixed'),
+                  answers: answers,
+                  secondsUsed: 1500)),
+          prefs);
+      await shot('10_results');
+
       await _pumpScreen(tester, const HomePage(), prefs);
       await shot('01_home');
-      _bright = Brightness.dark;
-      await _pumpScreen(tester, const HomePage(), prefs);
-      await shot('08_dark_home');
     }
   }));
 }
