@@ -95,6 +95,13 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
+      // Name the family the app already draws with. With no fontFamily at all
+      // the widget tree has no family to resolve, so the Flutter test binding
+      // falls back to Ahem: every glyph a solid block, and the store captures
+      // were composed with bars where the labels should be. Roboto is Android's
+      // own default and iOS falls back to the system face, so the device is
+      // unchanged; the harness already loads Roboto, so captures now render.
+      fontFamily: 'Roboto',
       scaffoldBackgroundColor: scheme.surface,
       cardTheme: CardThemeData(
         elevation: 0,
