@@ -1,0 +1,100 @@
+name: Store art en-US (capture + compose)
+# Captures the real screens from the current build (Pro seeded, so no
+# price/free/discount wording renders in-screen), composes the full en-US
+# set, and commits captures + art back to this branch for visual review.
+# Upload to the stores is a separate, later step.
+on:
+  workflow_dispatch:
+  push:
+    branches: [store-art/en-us-pro-20261226]
+    paths:
+      - 'test/screenshot_test.dart'
+      - 'tool/compose_store_art.py'
+      - '.github/workflows/store-art.yml'
+permissions:
+  contents: write
+concurrency:
+  group: store-art-en-us
+  cancel-in-progress: false
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: store-art/en-us-pro-20261226
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Capture phone screens
+        env:
+          STORE_SHOTS: '1'
+        run: flutter test test/screenshot_test.dart --update-goldens
+      - name: Capture tablet screens
+        env:
+          STORE_SHOTS: '1'
+          SHOT_SIZE: ipad
+        run: flutter test test/screenshot_test.dart --update-goldens
+      - name: Drop superseded captures
+        run: |
+          rm -f test/screenshots/en/06_practice.png \
+            test/screenshots/en/08_dark_home.png test/screenshots/en/09_search.png \
+            test/screenshots/en/10_settings.png test/screenshots/en/11_daily.png \
+            test/screenshots/en/ipad/06_practice.png \
+            test/screenshots/en/ipad/08_dark_home.png test/screenshots/en/ipad/09_search.png \
+            test/screenshots/en/ipad/10_settings.png test/screenshots/en/ipad/11_daily.png
+          ls -R test/screenshots
+      - run: pip install --quiet pillow
+      - name: Compose store art
+        run: python3 tool/compose_store_art.py
+      - name: Verify dimensions and counts
+        run: |
+          python3 - <<'PY'
+          from PIL import Image
+          import glob, os, sys
+          want = {
+              "apple-iphone": (10, (1290, 2796)),
+              "apple-ipad": (10, (2048, 2732)),
+              "play-phone": (8, (1080, 1920)),
+              "play-7in": (8, (1200, 1920)),
+              "play-10in": (8, (1600, 2560)),
+          }
+          bad = []
+          for folder, (count, size) in want.items():
+              fs = sorted(glob.glob(f"store/art/en-US/{folder}/*.png"))
+              print(folder, len(fs), size)
+              if len(fs) != count:
+                  bad.append((folder, len(fs)))
+              for f in fs:
+                  if Image.open(f).size != size:
+                      bad.append((f, Image.open(f).size))
+          for f, size in [("feature.png", (1024, 500)),
+                          ("header.png", (3840, 1646)),
+                          ("search.png", (3840, 2560)),
+                          ("icon-512.png", (512, 512))]:
+              p = f"store/art/en-US/{f}"
+              print(p, Image.open(p).size)
+              if Image.open(p).size != size:
+                  bad.append((p, Image.open(p).size))
+          for f in sorted(glob.glob("test/screenshots/en/**/*.png", recursive=True)):
+              print("capture", f, Image.open(f).size)
+          sys.exit(1 if bad else 0)
+          PY
+      - name: Commit captures and art back to the branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test/screenshots store/art
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "store art: en-US set from current build, Pro seeded"
+            git push origin HEAD:store-art/en-us-pro-20261226
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: store-art-en-us
+          path: store/art/en-US/
