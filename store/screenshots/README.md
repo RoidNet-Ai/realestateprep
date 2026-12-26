@@ -7,3 +7,10 @@ not exist yet (docs/admob-blocker.md). Regenerate the full set
 English only, phone + iPad; show the clear top bar and the
 instant correct/wrong explanation, 588 questions) after real AdMob ids land, in Omar/skills
 style, before any store submission.
+
+2026-12-26: the AdMob blocker behind this draft is closed in code - the app has
+its own AdMob app and units, pinned 2026-12-18 in lib/core/ads/ad_config.dart,
+android/gradle.properties and ios/Flutter/AdMob.xcconfig. The five panels here
+predate that and still show the test ad, so they remain a draft. The regenerate
+step above is now unblocked and its contract is store/art_contract.md, whose
+gate is store/check_ads_ready.py.
