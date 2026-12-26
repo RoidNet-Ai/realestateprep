@@ -26,16 +26,16 @@ DARK = (13, 32, 27)
 
 # screen, headline lines, subline, crop-bottom fraction (phone, tablet)
 SCREENS = [
-    ("01_home", ["Get the keys", "to your license"], "588 questions, room by room", (0.86, 0.90)),
-    ("02_quiz", ["Every answer", "explained"], "With the source behind it", (1.00, 0.74)),
-    ("03_practice", ["7 rooms, one for", "each section"], "Ownership to settlement", (0.84, 0.86)),
-    ("04_exam", ["Timed mock", "exams"], "50 questions at real exam pace", (0.91, 0.92)),
-    ("05_stats", ["See where", "you stand"], "Accuracy in every section", (0.98, 0.94)),
-    ("06_cheatsheet", ["Terms and", "formulas"], "The cheat sheet in your pocket", (0.82, 0.84)),
-    ("07_dark_quiz", ["Fair housing,", "made clear"], "Easy on the eyes at night", (1.00, 0.74)),
-    ("08_review", ["Review what", "you missed"], "Turn weak spots into strengths", (0.86, 0.88)),
-    ("09_math", ["Real estate math,", "step by step"], "Every formula worked out", (1.00, 0.74)),
-    ("10_results", ["Results that", "teach you"], "See every missed answer", (0.92, 0.86)),
+    ("01_home", ["Get the keys", "to your license"], "588 questions, room by room", (0.79, 0.855)),
+    ("02_quiz", ["Every answer", "explained"], "With the source behind it", (1.00, 0.58)),
+    ("03_practice", ["7 rooms, one for", "each section"], "Ownership to settlement", (0.795, 0.86)),
+    ("04_exam", ["Timed mock", "exams"], "50 questions at real exam pace", (0.885, 0.70)),
+    ("05_stats", ["See where", "you stand"], "Accuracy in every section", (0.98, 0.72)),
+    ("06_cheatsheet", ["Terms and", "formulas"], "The cheat sheet in your pocket", (0.805, 0.455)),
+    ("07_dark_quiz", ["Fair housing,", "made clear"], "Easy on the eyes at night", (1.00, 0.58)),
+    ("08_review", ["Save the", "hard ones"], "Bookmarks for later review", (0.62, 0.50)),
+    ("09_math", ["Real estate math,", "step by step"], "Every formula worked out", (1.00, 0.58)),
+    ("10_results", ["Results that", "teach you"], "See every missed answer", (0.80, 0.80)),
 ]
 for _, lines, sub, _ in SCREENS:
     text = " ".join(lines + [sub]).lower()
@@ -176,16 +176,16 @@ def icon_img(size):
 def feature():
     w, h = 1024, 500
     img = canvas(w, h)
-    img.alpha_composite(icon_img(240), (56, 130))
+    img.alpha_composite(icon_img(220), (48, 140))
     d = ImageDraw.Draw(img)
-    d.text((336, 108), "House Tour:", font=font(FONT_XB, 62), fill=IVORY)
-    d.text((336, 182), "Real Estate Exam", font=font(FONT_XB, 62), fill=IVORY)
-    d.rounded_rectangle([340, 272, 500, 284], radius=6, fill=GOLD)
-    d.text((336, 302), "588 questions, room by room",
-           font=font(FONT_B, 34), fill=GOLD_L)
-    d.text((336, 352), "Every answer explained, with its source",
+    d.text((300, 112), "House Tour:", font=font(FONT_XB, 54), fill=IVORY)
+    d.text((300, 178), "Real Estate Exam", font=font(FONT_XB, 54), fill=IVORY)
+    d.rounded_rectangle([304, 262, 464, 274], radius=6, fill=GOLD)
+    d.text((300, 292), "588 questions, room by room",
+           font=font(FONT_B, 32), fill=GOLD_L)
+    d.text((300, 342), "Every answer explained",
            font=font(FONT_B, 30), fill=IVORY)
-    device(img, screen_path("01_home", False), 918, 64, 196, 0.86,
+    device(img, screen_path("01_home", False), 934, 56, 168, 0.79,
            max_bottom=h + 260)
     return img.convert("RGB")
 
@@ -216,7 +216,7 @@ def search():
              "588 questions  ·  7 sections  ·  timed mock exams",
              w // 2, 150, 150, 68)
     for i, name in enumerate(["01_home", "02_quiz", "05_stats"]):
-        device(img, screen_path(name, False), 820 + i * 1100, 620, 940,
+        device(img, screen_path(name, False), 820 + i * 1100, 600, 860,
                SCREENS[[s[0] for s in SCREENS].index(name)][3][0],
                max_bottom=h - 90)
     return img.convert("RGB")
@@ -225,10 +225,10 @@ def search():
 SETS = [
     # folder, count, tablet, canvas, frame_w, head, sub, top_head, frame_top
     ("apple-iphone", 10, False, (1290, 2796), 1040, 104, 44, 96, 560),
-    ("apple-ipad", 10, True, (2048, 2732), 1500, 112, 48, 100, 580),
+    ("apple-ipad", 10, True, (2048, 2732), 1640, 112, 48, 96, 560),
     ("play-phone", 8, False, (1080, 1920), 780, 70, 34, 58, 380),
-    ("play-7in", 8, True, (1200, 1920), 920, 72, 36, 60, 400),
-    ("play-10in", 8, True, (1600, 2560), 1260, 94, 44, 84, 520),
+    ("play-7in", 8, True, (1200, 1920), 980, 72, 36, 56, 384),
+    ("play-10in", 8, True, (1600, 2560), 1320, 94, 44, 80, 500),
 ]
 
 
