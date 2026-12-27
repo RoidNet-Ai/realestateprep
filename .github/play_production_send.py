@@ -76,7 +76,7 @@ try:
     r.raise_for_status()
     r = show("PRODUCTION_PUT", s.put(f"{B}/edits/{eid}/tracks/production", json={
         "track": "production",
-        "releases": [{"name": NAME, "status": "completed", "versionCodes": [CODE],
+        "releases": [{"name": NAME, "status": "draft", "versionCodes": [CODE],  # draft app: Google rejects completed ("Only releases with status draft may be created on draft app", run 52082982701); commit changesNotSentForReview=false sends it for review, approval flips it to completed
                       "releaseNotes": [{"language": "en-US", "text": notes}]}]}))
     r.raise_for_status()
     r = show("VALIDATE", s.post(f"{B}/edits/{eid}:validate", json={}))
@@ -109,10 +109,10 @@ try:
     prod = [t for t in tr if t["track"] == "production"]
     assert prod and prod[0].get("releases"), prod
     rel = prod[0]["releases"][0]
-    assert rel.get("status") == "completed", rel
+    assert rel.get("status") in ("draft", "completed"), rel  # draft = first-release sent-for-review appearance
     assert [str(v) for v in rel.get("versionCodes", [])] == [CODE], rel
     rn = rel.get("releaseNotes", [])
     assert rn and rn[0].get("language") == "en-US" and rn[0].get("text") == notes, rn
-    print("READBACK_OK production completed code", CODE, "name", rel.get("name"))
+    print("READBACK_OK production release status", rel.get("status"), "code", CODE, "name", rel.get("name"))
 finally:
     print("READBACK_EDIT_DELETE", s.delete(f"{B}/edits/{eid}").status_code)
